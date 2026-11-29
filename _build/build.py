@@ -564,13 +564,14 @@ def hreflang(en, ru):
 
 
 CHANGED = set()   # pages whose HTML differs from the previous build: only they get a new <lastmod>
+PREV_HTML = {}    # HTML of generated pages read before their folder is wiped (blog), so CHANGED stays accurate
 
 
 def build(data, out):
     html = render(data, out)
     path = os.path.join(ROOT, out)
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    old = open(path, encoding="utf-8").read() if os.path.exists(path) else None
+    old = open(path, encoding="utf-8").read() if os.path.exists(path) else PREV_HTML.get(out)
     if old != html:
         CHANGED.add(out)
     open(path, "w", encoding="utf-8").write(html)
@@ -831,6 +832,11 @@ def html_escape(s):
 
 def build_blog():
     for d in ("blog", "ru/blog", "_preview"):            # generated output only: rebuilt from _content every time
+        for dp, _, fs in os.walk(os.path.join(ROOT, d)):
+            for f in fs:
+                if f.endswith(".html"):
+                    full = os.path.join(dp, f)
+                    PREV_HTML[os.path.relpath(full, ROOT)] = open(full, encoding="utf-8").read()
         shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
     for lang in ("en", "ru"):
         if any(p["language"] == lang for p in PUBLISHED):
