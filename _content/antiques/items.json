@@ -52,11 +52,11 @@
     },
     {
       "n": 10, "slug": "dragon-bone-jade-bracelets", "group": "jade", "price": 5940, "currency": "THB", "photos": 5, "video": true,
-      "en": {"name": "«Dragon bone» Hetian jade bracelets, set of 2", "alt": "Green Hetian jade dragon bone bracelet with a carved dragon head and red agate bead",
-             "note": "Price for the set of two bracelets.",
+      "en": {"name": "«Dragon bone» Hetian jade bracelets", "alt": "Green Hetian jade dragon bone bracelet with a carved dragon head and red agate bead",
+             "note": "Price per bracelet. Two are available.",
              "desc": "Green Hetian jade from Xinjiang, made of separate moving segments like dragon scales. The bracelet ends in a carved dragon head holding a red agate bead – the dragon's pearl."},
-      "ru": {"name": "Браслеты «Драконий скелет» из нефрита Хэтянь, 2 шт.", "alt": "Браслет «Драконий скелет» из зелёного нефрита Хэтянь с головой дракона и красной бусиной агата",
-             "note": "Цена за комплект из двух браслетов.",
+      "ru": {"name": "Браслеты «Драконий скелет» из нефрита Хэтянь", "alt": "Браслет «Драконий скелет» из зелёного нефрита Хэтянь с головой дракона и красной бусиной агата",
+             "note": "Цена за один браслет. В наличии два.",
              "desc": "Зелёный нефрит Хэтянь из Синьцзяна, браслет из отдельных подвижных сегментов, похожих на драконью чешую. Его венчает резная голова дракона с красной бусиной агата в пасти – жемчужиной дракона."}
     },
     {
