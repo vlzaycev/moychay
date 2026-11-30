@@ -1,0 +1,175 @@
+{
+  "_readme": "Antiques page data (/antiques/). Order inside each group = order on the page. show:false hides an item. photos = number of files img/antiques/<slug>-N-600/1200.webp; video = img/antiques/<slug>.mp4 + <slug>-poster.webp. Source: Google Sheet «Съёмка» + Dzen articles.",
+  "items": [
+    {
+      "n": 2, "slug": "scrolls-silent-music", "group": "art", "price": 2300, "currency": "USD", "photos": 5, "video": true,
+      "en": {"name": "Pair of scrolls «Calligraphy is silent music»", "alt": "Pair of calligraphy scrolls by Andrey Danilov on the wall of the tea house",
+             "desc": "Two scrolls by calligrapher Andrey Danilov: «Calligraphy is silent music» and «The Dao is the gateway to all wonders». The first line gave its name to the calligraphy exhibition held at our tea house. Sealed with the master's two red seals."},
+      "ru": {"name": "Пара свитков «Каллиграфия – беззвучная музыка»", "alt": "Пара каллиграфических свитков Андрея Данилова на стене чайной",
+             "desc": "Два свитка каллиграфа Андрея Данилова: «Каллиграфия – беззвучная музыка» и «Дао – врата ко всем чудесам». Первая строка дала название выставке каллиграфии, которая проходила в нашей чайной. Работа завершена двумя красными печатями мастера."}
+    },
+    {
+      "n": 4, "slug": "scroll-ten-eyes-one-heart", "group": "art", "price": 1500, "currency": "USD", "photos": 3, "video": true,
+      "en": {"name": "Scroll «Ten eyes – one heart»", "alt": "Calligraphy scroll «Ten eyes – one heart» in the tea house",
+             "desc": "Calligraphy by Andrey Danilov, the third scroll of our series. The large characters read «Ten eyes – one heart», and the smaller column is a tea verse: «Not a day without tea – its pure aroma nourishes the spirit». Four seals of the master."},
+      "ru": {"name": "Свиток «Десять глаз – одно сердце»", "alt": "Каллиграфический свиток «Десять глаз – одно сердце» в чайной",
+             "desc": "Каллиграфия Андрея Данилова, третий свиток нашей серии. Крупные иероглифы – «Десять глаз – одно сердце», малый столбец – чайная строка «Ни дня без чая – чистый аромат питает дух». Четыре печати мастера."}
+    },
+    {
+      "n": 5, "slug": "scroll-tea-hearth-charcoal", "group": "art", "price": 1500, "currency": "USD", "photos": 4, "video": true,
+      "en": {"name": "Scroll «Tea. Hearth. Charcoal»", "alt": "Calligraphy scroll with the tea brewing character on dark blue silk",
+             "desc": "A character you won't find in any dictionary: Andrey Danilov joined «tea», «hearth» and «charcoal» into one sign. Around it, written in ink, are the old names for the sounds of boiling water – «shrimp eyes», «crab eyes», «fish eyes», «wind in the pines». Mounted on dark blue silk."},
+      "ru": {"name": "Свиток «Чай. Очаг. Уголь»", "alt": "Каллиграфический свиток с иероглифом заваривания чая на тёмно-синем шёлке",
+             "desc": "Иероглиф, которого нет ни в одном словаре: Андрей Данилов соединил в одном знаке «чай», «очаг» и «уголь». Вокруг тушью записаны старые названия звуков кипящей воды – «глаза креветки», «глаза краба», «глаза рыбы», «ветер в соснах». Оформлен на тёмно-синем шёлке."}
+    },
+    {
+      "n": 6, "slug": "lu-yu-figure", "group": "art", "price": 25000, "currency": "THB", "photos": 6, "video": true,
+      "en": {"name": "Lu Yu figure", "alt": "Glazed ceramic figure of Lu Yu with a cup of tea on a carved wooden base",
+             "desc": "Lu Yu, the author of «The Classic of Tea», sits with a cup of tea in one hand and a scroll in the other. The glazed ceramic figure rests on a carved dark wooden base with books and a small teapot beside him."},
+      "ru": {"name": "Композиция «Лу Юй»", "alt": "Керамическая фигура Лу Юя с чашкой чая на резной деревянной подставке",
+             "desc": "Лу Юй, автор «Канона чая», сидит с чашкой чая в одной руке и свитком в другой. Керамическая фигура в глазури стоит на резном основании из тёмного дерева, рядом – книги и маленький чайник."}
+    },
+    {
+      "n": 17, "slug": "golden-lacquer-screen", "group": "art", "price": 100000, "currency": "THB", "photos": 0, "show": false,
+      "en": {"name": "Golden lacquer screen «Along the River During the Qingming Festival»",
+             "desc": "A large folding screen in gold and lacquer with a version of the famous 12th-century Song dynasty scroll: hundreds of figures, boats, camels and the wooden Rainbow Bridge."},
+      "ru": {"name": "Золотая лаковая ширма «По реке в День поминовения»",
+             "desc": "Большая складная ширма в золоте и лаке с версией знаменитого свитка эпохи Сун XII века: сотни фигур, лодки, верблюды и деревянный Радужный мост."}
+    },
+    {
+      "n": 7, "slug": "white-jade-cong-bracelet", "group": "jade", "price": 370, "currency": "USD", "photos": 5,
+      "en": {"name": "White jade bracelet with «cong» beads", "alt": "White Hetian jade bracelet with cong beads and a carved round bead",
+             "desc": "White Hetian jade, the kind called «mutton fat», alternates with dark agate beads bearing the six-syllable mantra in gold. The light segments repeat the shape of the cong – a square with a round core, one of China's oldest ritual objects. The only one we have."},
+      "ru": {"name": "Браслет с «цзун» из белого нефрита", "alt": "Браслет из белого нефрита Хэтянь с бусинами цзун и резной круглой бусиной",
+             "desc": "Белый нефрит Хэтянь, тот самый «бараний жир», чередуется с тёмными бусинами из агата с шестислоговой мантрой золотом. Светлые сегменты повторяют форму цзун – квадрата с круглой сердцевиной, одного из древнейших ритуальных предметов Китая. Такой браслет у нас один."}
+    },
+    {
+      "n": 8, "slug": "black-jade-walnut-bracelet", "group": "jade", "price": 260, "currency": "USD", "photos": 5, "video": true,
+      "en": {"name": "Black jade «walnut» bracelet", "alt": "Black Hetian jade bracelet with walnut-shaped beads",
+             "desc": "Black Hetian jade from Xinjiang, made after old Taoist meditation beads – «walnuts of the immortals». Large beads carved by hand with a walnut-shell texture alternate with small smooth ones. Heavy, with a deep oily lustre."},
+      "ru": {"name": "Браслет из чёрного нефрита «грецкий орех»", "alt": "Браслет из чёрного нефрита Хэтянь с бусинами в форме грецкого ореха",
+             "desc": "Чёрный нефрит Хэтянь из Синьцзяна, по мотивам старых даосских чёток для медитации – «орехов бессмертных». Крупные бусины с вручную прорезанной текстурой скорлупы чередуются с мелкими гладкими. Тяжёлый, с глубоким маслянистым блеском."}
+    },
+    {
+      "n": 10, "slug": "dragon-bone-jade-bracelets", "group": "jade", "price": 5940, "currency": "THB", "photos": 5, "video": true,
+      "en": {"name": "«Dragon bone» Hetian jade bracelets, set of 2", "alt": "Green Hetian jade dragon bone bracelet with a carved dragon head and red agate bead",
+             "note": "Price for the set of two bracelets.",
+             "desc": "Green Hetian jade from Xinjiang, made of separate moving segments like dragon scales. The bracelet ends in a carved dragon head holding a red agate bead – the dragon's pearl."},
+      "ru": {"name": "Браслеты «Драконий скелет» из нефрита Хэтянь, 2 шт.", "alt": "Браслет «Драконий скелет» из зелёного нефрита Хэтянь с головой дракона и красной бусиной агата",
+             "note": "Цена за комплект из двух браслетов.",
+             "desc": "Зелёный нефрит Хэтянь из Синьцзяна, браслет из отдельных подвижных сегментов, похожих на драконью чешую. Его венчает резная голова дракона с красной бусиной агата в пасти – жемчужиной дракона."}
+    },
+    {
+      "n": 11, "slug": "pixiu-jade-bracelet", "group": "jade", "price": 165, "currency": "USD", "photos": 4, "video": true,
+      "en": {"name": "Pixiu bracelet in Qinghai jade", "alt": "Dark green Qinghai jade bracelet with carved Pixiu links",
+             "desc": "Every link is a carved Pixiu, the mythical guardian with a lion's body that is said to attract wealth. Deep green Qinghai jade from north-west China, with small light beads in between. The only one we have."},
+      "ru": {"name": "Браслет «Пи Сю» из цинхайского нефрита", "alt": "Браслет из тёмно-зелёного цинхайского нефрита с резными звеньями Пи Сю",
+             "desc": "Каждое звено – резной Пи Сю, мифический страж с телом льва, который, по поверью, притягивает богатство. Глубокий тёмно-зелёный цинхайский нефрит с северо-запада Китая, между звеньями – светлые бусины. Такой браслет у нас один."}
+    },
+    {
+      "n": 9, "slug": "jade-dragon-bixie", "group": "jade", "price": 230, "currency": "USD", "photos": 0,
+      "en": {"name": "Jade dragon Bixie",
+             "desc": "A small, heavy guardian dragon in dense grey-green jade, likely from Xinjiang. Coins and a peanut are carved into its body. It has a through-hole, so it can be worn on a cord or kept in the hand to grow a soft lustre."},
+      "ru": {"name": "Нефритовый дракон Бицзе",
+             "desc": "Небольшой тяжёлый дракон-охранник из плотного серо-зелёного нефрита, скорее всего синьцзянского. На теле вырезаны монеты и арахис. Есть сквозное отверстие – его можно носить на шнурке или держать в руке, чтобы камень набирал мягкий блеск."}
+    },
+    {
+      "n": 16, "slug": "bi-disc-dragon-phoenix", "group": "jade", "price": 2000, "currency": "THB", "photos": 5,
+      "en": {"name": "Jade «Bi» disc with dragon and phoenix", "alt": "Carved jade Bi disc with the Double Happiness character in a red frame with a dragon and phoenix",
+             "desc": "The Bi disc is an ancient symbol of heaven. In the centre is the «Double Happiness» character, framed in red with a carved dragon and phoenix meeting face to face. Such discs were once given to brides. Brought from Chiang Mai, comes with a stand."},
+      "ru": {"name": "Нефритовый диск «Би» с драконом и фениксом", "alt": "Нефритовый диск Би с иероглифом «Двойное счастье» в красной раме с драконом и фениксом",
+             "desc": "Диск «Би» – древний символ неба. В центре иероглиф «Двойное счастье», вокруг – красная рама с резными драконом и фениксом, которые встречаются мордами. Такие диски когда-то дарили невестам. Привезён из Чиангмая, на подставке."}
+    },
+    {
+      "n": 15, "slug": "purple-fluorite", "group": "jade", "price": 3500, "currency": "THB", "photos": 0,
+      "en": {"name": "Purple fluorite «Guardian of the tea house»",
+             "desc": "A large crystal of purple fluorite brought from the Altai, a little over 700 grams. It has stood on our tea table for years, and in the evening light its faces shimmer."},
+      "ru": {"name": "Фиолетовый флюорит «Страж чайной»",
+             "desc": "Крупный кристалл фиолетового флюорита, привезённый с Алтая, чуть больше 700 граммов. Много лет стоял на нашем чайном столе, а в вечернем свете его грани переливаются."}
+    },
+    {
+      "n": 3, "slug": "hibachi-iron-kettle", "group": "ware", "price": 70000, "currency": "THB", "photos": 4, "video": true,
+      "en": {"name": "Hibachi with a hanger and an old cast iron kettle", "alt": "Old cast iron kettle hanging over a lacquered hibachi brazier at the tea house",
+             "desc": "A round hibachi brazier painted with golden flowers, a hanger and an old cast iron kettle with a rough, rust-touched surface. The set greets guests at the entrance to our tea house. The kettle no longer boils water – it is a piece for the interior."},
+      "ru": {"name": "Хибачи с подвесом и старый чугунный чайник", "alt": "Старый чугунный чайник на подвесе над лакированной жаровней хибачи в чайной",
+             "desc": "Круглая жаровня хибачи с росписью золотыми цветами, подвес и старый чугунный чайник с шероховатой фактурой и следами ржавчины. Этот комплект встречает гостей у входа в нашу чайную. Чайник уже не кипятит воду – это предмет для интерьера."}
+    },
+    {
+      "n": 14, "slug": "lonely-sail-vessel", "group": "ware", "price": 2000, "currency": "THB", "photos": 6, "video": true,
+      "en": {"name": "Chinese vessel «Lonely sail»", "alt": "Chinese porcelain vessel with a landscape painting and an embossed metal mount",
+             "desc": "A white porcelain vessel with a blue-green landscape of mountains, water, pavilions and boats, and four lines by the Tang poet Li Bai on the other side. The lid, neck and bands are embossed metal, with an openwork carrying handle and a red seal mark on the base. Vintage, with natural patina.",
+             "size": "18 × 11 cm"},
+      "ru": {"name": "Китайский сосуд «Одинокий парус»", "alt": "Китайский фарфоровый сосуд с пейзажной росписью в металлической оправе с рельефом",
+             "desc": "Белый фарфор с сине-зелёным пейзажем – горы, вода, павильоны и лодки, а с другой стороны четыре строки поэта эпохи Тан Ли Бо. Крышка, горловина и пояса – из металла с рельефным орнаментом, ручка ажурная, на дне красное клеймо. Винтаж с естественной патиной.",
+             "size": "18 × 11 см"}
+    },
+    {
+      "n": 20, "slug": "yellow-teapot", "group": "ware", "price": 3000, "currency": "THB", "photos": 5, "video": true,
+      "en": {"name": "Yellow teapot", "alt": "Yellow Chinese porcelain teapot with red flowers and a metal mount",
+             "desc": "A lobed teapot in yellow glaze with red flowers and medallions with the longevity character. The lid, rim, spout and base are set in dark metal with an engraved pattern, and it has a tall wire handle. A decorative piece for a tea shelf."},
+      "ru": {"name": "Жёлтый чайник", "alt": "Жёлтый китайский чайник с красными цветами в металлической оправе",
+             "desc": "Фигурный чайник в жёлтой глазури с красными цветами и медальонами с иероглифом долголетия. Крышка, край, носик и основание оправлены в тёмный металл с гравировкой, ручка – высокая проволочная. Декоративный предмет для чайной полки."}
+    },
+    {
+      "n": 19, "slug": "seven-lucky-gods-plate", "group": "ware", "price": 1500, "currency": "THB", "photos": 5, "video": true,
+      "en": {"name": "Plate «Seven Gods of Fortune»", "alt": "Decorative plate with the Seven Gods of Fortune in relief on a stand",
+             "desc": "The seven Japanese gods of fortune, Shichifukujin, in deep relief: Ebisu with a fish, Daikoku with his mallet, laughing Hotei and the others, each with his own attributes. Signed by the master. Bought from an elderly Japanese collector here on the island. Comes with a stand."},
+      "ru": {"name": "Блюдо «Семь богов счастья»", "alt": "Декоративное блюдо с рельефом семи богов счастья на подставке",
+             "desc": "Семь японских богов счастья, Ситифукудзин, в глубоком рельефе: Эбису с рыбой, Дайкоку с молотом, смеющийся Хотэй и остальные – каждого можно узнать по атрибутам. Есть подпись мастера. Куплено у пожилого японца здесь, на острове. На подставке."}
+    },
+    {
+      "n": 13, "slug": "matcha-chawan", "group": "ware", "price": 3000, "currency": "THB", "photos": 0,
+      "en": {"name": "Chawan – a bowl for matcha",
+             "desc": "A Japanese tea bowl for whisking matcha. Its painting looks like a small landscape: a grey sky, still water, thin grasses and a white bird. Like a true chawan, it is not meant to be perfect."},
+      "ru": {"name": "Тяван – чаша для матчи",
+             "desc": "Японская чаша для взбивания матчи. Её роспись похожа на маленький пейзаж: серое небо, тихая вода, тонкие травы и белая птица. Как и положено тявану, она не стремится быть идеальной."}
+    },
+    {
+      "n": 18, "slug": "myott-royal-mail-cups", "group": "ware", "price": 1200, "currency": "THB", "photos": 0,
+      "en": {"name": "Myott «Royal Mail» cups and saucers, 3 pairs", "note": "1,200 ฿ for all three pairs, or 500 ฿ per pair.",
+             "desc": "English Staffordshire ironstone by Myott, Son &amp; Co., most likely from the 1960s–1980s. The transferware pattern shows mail coaches, horses and old English countryside."},
+      "ru": {"name": "Чайные пары Myott «Royal Mail», 3 шт.", "note": "1200 ฿ за все три пары или 500 ฿ за одну пару.",
+             "desc": "Английский стаффордширский железистый фарфор Myott, Son &amp; Co., скорее всего 1960–1980-х годов. Рисунок в технике трансферware: почтовые кареты, лошади и пейзажи старой Англии."}
+    },
+    {
+      "n": 12, "slug": "crystal-glasses-holders", "group": "ware", "price": 5000, "currency": "THB", "photos": 0,
+      "en": {"name": "Crystal glasses with tea glass holders",
+             "desc": "Crystal tea glasses in metal holders – a classic way to serve tea. Ask us for photos and details."},
+      "ru": {"name": "Хрустальные стаканы с подстаканниками из ЛЮМ",
+             "desc": "Хрустальные стаканы в подстаканниках – классическая подача чая. Фото и подробности пришлём по запросу."}
+    },
+    {
+      "n": 23, "slug": "vintage-tea-tray", "group": "ware", "price": 1000, "currency": "THB", "photos": 0,
+      "en": {"name": "Vintage tea tray (chaban) No. 1",
+             "desc": "A vintage chaban – the tray on which tea is brewed gong fu cha style and water drains away. Ask us for photos and size."},
+      "ru": {"name": "Чабань винтаж №1",
+             "desc": "Винтажный чабань – чайная доска, на которой заваривают чай методом гунфу ча и куда стекает вода. Фото и размеры пришлём по запросу."}
+    },
+    {
+      "n": 1, "slug": "dansu-chests", "group": "decor", "price": 100000, "currency": "THB", "photos": 0,
+      "en": {"name": "«Dansu» chests of drawers",
+             "desc": "Chests of drawers from the tea house interior. Ask us for photos, sizes and condition."},
+      "ru": {"name": "Комоды «Дансу»",
+             "desc": "Комоды из интерьера чайной. Фото, размеры и состояние пришлём по запросу."}
+    },
+    {
+      "n": 21, "slug": "stone-ganesha", "group": "decor", "price": 3000, "currency": "THB", "photos": 0,
+      "en": {"name": "Stone Ganesha",
+             "desc": "A stone figure of Ganesha, the elephant-headed remover of obstacles. Ask us for photos and size."},
+      "ru": {"name": "Каменный Ганеша",
+             "desc": "Каменная фигура Ганеши – божества с головой слона, которое устраняет препятствия. Фото и размеры пришлём по запросу."}
+    },
+    {
+      "n": 22, "slug": "buddha-mucalinda", "group": "decor", "price": 3000, "currency": "THB", "photos": 0,
+      "en": {"name": "Buddha with Mucalinda",
+             "desc": "A figure of the Buddha sheltered by the serpent king Mucalinda – a beloved image in Thailand. Ask us for photos and size."},
+      "ru": {"name": "Будда с Мучалиндой",
+             "desc": "Фигура Будды под защитой царя змей Мучалинды – образ, который очень любят в Таиланде. Фото и размеры пришлём по запросу."}
+    },
+    {
+      "n": 24, "slug": "stone-lantern", "group": "decor", "price": 7000, "currency": "THB", "photos": 0, "show": false,
+      "en": {"name": "Stone lantern", "desc": "A stone garden lantern."},
+      "ru": {"name": "Каменный фонарик", "desc": "Каменный садовый фонарик."}
+    }
+  ]
+}

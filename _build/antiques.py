@@ -1,0 +1,198 @@
+"""Antiques from the tea house collection (/antiques/, /ru/antiques/).
+
+A catalogue, not a shop: prices in THB or USD, no online payment. Guests buy at the tea house or ask for delivery:
+EN buttons go to WhatsApp (with the item named in the message), RU buttons go to Telegram.
+
+Data: _content/antiques/items.json (one entry per item, texts EN/RU, price, media).
+Media: img/antiques/<slug>-<n>-600.webp / -1200.webp, video img/antiques/<slug>.mp4 with poster <slug>-poster.webp.
+"show": false keeps an item off the site (e.g. until the owner confirms it is for sale).
+"""
+import json
+import os
+from html import escape
+from urllib.parse import quote
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(HERE, "..", "_content", "antiques", "items.json")
+WA = "https://wa.me/66817959110"
+TG = "https://t.me/moychay_phuket"
+
+ITEMS = [i for i in json.load(open(DATA, encoding="utf-8"))["items"] if i.get("show", True)]
+
+GROUPS = [
+    ("art", dict(en="Scrolls and art", ru="Свитки и искусство")),
+    ("jade", dict(en="Jade, stones and amulets", ru="Нефрит, камни и обереги")),
+    ("ware", dict(en="Teaware and ceramics", ru="Чайная посуда и керамика")),
+    ("decor", dict(en="Furniture and decor", ru="Мебель и декор")),
+]
+
+ARROW = '<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>'
+
+
+def price(item, lang):
+    """'100,000 ฿' / '$2,300' – with a note for sets."""
+    n = f'{item["price"]:,}'
+    if lang == "ru":
+        n = n.replace(",", " ")
+    return f"${n}" if item["currency"] == "USD" else f"{n} ฿"
+
+
+def plain(s):
+    return s.replace("&nbsp;", " ").replace("«", '"').replace("»", '"')
+
+
+def msg_url(item, lang):
+    if lang == "ru":
+        return TG
+    T = item["en"]
+    return f"{WA}?text={quote('Hi! I am interested in the antique item: ' + plain(T['name']) + ' (' + price(item, 'en') + ')')}"
+
+
+def media(item, lang, alt):
+    slug = item["slug"]
+    figs = []
+    for k in range(1, item.get("photos", 0) + 1):
+        load = 'loading="lazy" ' if k > 1 or not item.get("_first") else ""
+        figs.append(f'<li><img src="{{{{root}}}}img/antiques/{slug}-{k}-600.webp" '
+                    f'srcset="{{{{root}}}}img/antiques/{slug}-{k}-600.webp 600w, {{{{root}}}}img/antiques/{slug}-{k}-1200.webp 1200w" '
+                    f'sizes="(min-width:1000px) 30vw, (min-width:640px) 46vw, 92vw" {load}decoding="async" '
+                    f'width="1200" height="1500" alt="{escape(alt)}{"" if k == 1 else f" – {k}"}"></li>')
+    if item.get("video"):
+        figs.append(f'<li><video src="{{{{root}}}}img/antiques/{slug}.mp4" poster="{{{{root}}}}img/antiques/{slug}-poster.webp" '
+                    f'controls muted playsinline preload="none" width="720" height="1280" '
+                    f'aria-label="{escape(alt)} – video"></video></li>')
+    if not figs:
+        return f'<div class="aq-none"><span>{"Фото скоро" if lang == "ru" else "Photos coming soon"}</span></div>'
+    n, v = item.get("photos", 0), item.get("video")
+    if lang == "ru":
+        what = f"{n}&nbsp;фото" + (" и видео" if v else "")
+    else:
+        what = f"{n}&nbsp;photo{'s' if n != 1 else ''}" + (" and a video" if v else "")
+    hint = f'<p class="aq-count" aria-hidden="true">{what} →</p>' if len(figs) > 1 else ""
+    return f'<ul class="aq-media" tabindex="0" aria-label="{escape(alt)}">{"".join(figs)}</ul>{hint}'
+
+
+def card(item, L, P):
+    lang = L["lang"]
+    T = item[lang]
+    alt = T.get("alt") or plain(T["name"])
+    note = f'<p class="aq-note">{T["note"]}</p>' if T.get("note") else ""
+    size = f'<p class="aq-size">{T["size"]}</p>' if T.get("size") else ""
+    label = P["ask"]
+    return f'''      <li class="aq-card" id="{item["slug"]}">
+        {media(item, lang, alt)}
+        <div class="aq-body">
+          <h3>{T["name"]}</h3>
+          <p class="aq-price">{price(item, lang)}</p>{note}
+          <p>{T["desc"]}</p>{size}
+          <a class="tlink" href="{msg_url(item, lang)}" target="_blank" rel="noopener" data-track="{L["msg_event"]}" data-place="antiques_{item["slug"]}"><svg class="bi" aria-hidden="true"><use href="#{L["msg_icon"]}"/></svg>{label}</a>
+        </div>
+      </li>'''
+
+
+def jsonld(lang, page_url):
+    """ItemList of Products with Offers: price and currency only (no online checkout)."""
+    els = []
+    for pos, it in enumerate(ITEMS, 1):
+        T = it[lang]
+        prod = {"@type": "Product", "name": plain(T["name"]), "description": plain(T["desc"]),
+                "url": f"{page_url}#{it['slug']}",
+                "offers": {"@type": "Offer", "price": str(it["price"]), "priceCurrency": it["currency"],
+                           "availability": "https://schema.org/InStock",
+                           "url": f"{page_url}#{it['slug']}",
+                           "seller": {"@type": "Organization", "name": "Moychay Phuket"}}}
+        if it.get("photos"):
+            prod["image"] = f"https://teaphuket.com/img/antiques/{it['slug']}-1-1200.webp"
+        els.append({"@type": "ListItem", "position": pos, "item": prod})
+    return {"@type": "ItemList", "name": PAGE[lang]["h1"], "numberOfItems": len(ITEMS), "itemListElement": els}
+
+
+def builder(L, P, cfg):
+    lang = L["lang"]
+    crumbs = (f'<ol class="crumbs"><li><a href="{L["lp"]}">Moychay Phuket</a></li>'
+              f'<li aria-current="page">{P["crumb"]}</li></ol>')
+    msg = (f'<a class="btn" href="{L["msg_order_url"] if lang == "ru" else WA + "?text=" + quote(P["wa_text"])}" target="_blank" rel="noopener" '
+           f'data-track="{L["msg_event"]}" data-place="antiques_hero"><svg class="bi" aria-hidden="true"><use href="#{L["msg_icon"]}"/></svg>{P["cta"]}</a>')
+    toc = "".join(f'<a href="#{g}">{n[lang]}</a>' for g, n in GROUPS if any(i["group"] == g for i in ITEMS))
+    sections = []
+    first = True
+    for g, names in GROUPS:
+        items = [i for i in ITEMS if i["group"] == g]
+        if not items:
+            continue
+        if first:
+            items[0] = {**items[0], "_first": True}
+            first = False
+        cards = "\n".join(card(i, L, P) for i in items)
+        sections.append(f'''<section class="sec aq-sec" id="{g}" aria-labelledby="{g}-h">
+  <div class="wrap">
+    <h2 id="{g}-h">{names[lang]}</h2>
+    <ul class="aq-grid">
+{cards}
+    </ul>
+  </div>
+</section>''')
+    how = "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in P["how"])
+    return f'''<section class="phero phero-text" id="home">
+  <div class="wrap">
+    <div>
+      <nav aria-label="{L["crumbs_label"]}">{crumbs}</nav>
+      <h1 class="long">{P["h1"]}</h1>
+      <p class="lead">{P["lead"]}</p>
+      <div class="actions">
+        {msg}
+      </div>
+      <nav class="aq-toc" aria-label="{P["toc_label"]}">{toc}</nav>
+    </div>
+  </div>
+</section>
+
+{chr(10).join(sections)}
+
+<section class="sec aq-how" id="how-to-buy">
+  <div class="wrap split">
+    <h2 class="rv">{P["how_h2"]}</h2>
+    <div class="copy">
+      <dl class="info">{how}</dl>
+      <div class="actions more">
+        {msg}
+      </div>
+    </div>
+  </div>
+</section>'''
+
+
+PAGE = dict(
+    en=dict(
+        title="Antiques for Sale in Phuket – Tea House Collection | Moychay Phuket",
+        desc="Antiques and collectibles from the Moychay Phuket tea house in Bang Tao: calligraphy scrolls, jade bracelets, Japanese and Chinese ceramics, cast iron. Prices in baht and dollars, buy at the tea house or with delivery.",
+        crumb="Antiques", h1="Antiques from our tea house",
+        lead="Scrolls, jade, old teaware and things that have lived in our tea house on Boat Avenue. Each piece is one of a kind. Come and see it in person or message us to reserve it and arrange delivery.",
+        cta="Ask on WhatsApp", ask="Ask about this item on WhatsApp",
+        wa_text="Hi! I'd like to ask about the antiques on teaphuket.com",
+        toc_label="Sections",
+        how_h2="How to buy",
+        how=[
+            ("See it in person", "Every item is at Moychay Phuket, 2nd floor of Boat Avenue, Bang Tao. Open daily 11:00–22:00 – ask the tea master to show you the piece."),
+            ("Reserve or order delivery", "Message us on WhatsApp with the item you like. We'll answer your questions, send more photos and agree on delivery."),
+            ("Prices", "Prices are in Thai baht or US dollars, as listed for each item. Every piece is one of a kind."),
+            ("Payment", "There is no online payment on the site. You pay at the tea house or as agreed with us when you order."),
+        ],
+    ),
+    ru=dict(
+        title="Антиквариат на Пхукете – коллекция чайной | Moychay Phuket",
+        desc="Антиквариат и коллекционные вещи из чайной Moychay Phuket на Бангтао: каллиграфические свитки, нефритовые браслеты, японская и китайская керамика, чугун. Цены в батах и долларах, покупка в чайной или с доставкой.",
+        crumb="Антиквариат", h1="Антиквариат из нашей чайной",
+        lead="Свитки, нефрит, старая чайная посуда и вещи, которые жили в нашей чайной на Boat Avenue. Каждый предмет – в единственном экземпляре. Приходите посмотреть вживую или напишите нам, чтобы отложить предмет и договориться о доставке.",
+        cta="Написать в Telegram", ask="Спросить о предмете в Telegram",
+        wa_text="",
+        toc_label="Разделы",
+        how_h2="Как купить",
+        how=[
+            ("Посмотреть вживую", "Все предметы находятся в Moychay Phuket, на втором этаже Boat Avenue на Бангтао. Открыто каждый день с 11:00 до 22:00 – попросите чайного мастера показать предмет."),
+            ("Отложить или заказать доставку", "Напишите нам в Telegram, какой предмет вам понравился. Ответим на вопросы, пришлём дополнительные фото и договоримся о доставке."),
+            ("Цены", "Цены указаны в тайских батах или долларах США – так, как отмечено у каждого предмета. Все предметы в единственном экземпляре."),
+            ("Оплата", "Онлайн-оплаты на сайте нет. Оплатить можно в чайной или по договорённости при заказе."),
+        ],
+    ),
+)

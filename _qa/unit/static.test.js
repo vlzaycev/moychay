@@ -75,8 +75,8 @@ test('robots.txt, sitemap.xml and CNAME are valid', () => {
   const locs = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
   const posts = fs.readdirSync(path.join(ROOT, '_content', 'blog')).filter(f => /\nstatus:\s*published/.test(read('_content/blog/' + f)));
   const indexes = new Set(posts.map(f => f.split('.')[1])).size;
-  assert.equal(locs.length, 16 + posts.length + indexes);   // 7 pages × EN/RU + privacy EN/RU + published articles + blog indexes
-  for (const u of ['https://teaphuket.com/privacy/', 'https://teaphuket.com/ru/privacy/']) assert.ok(locs.includes(u), u);
+  assert.equal(locs.length, 18 + posts.length + indexes);   // 7 pages × EN/RU + privacy + antiques EN/RU + published articles + blog indexes
+  for (const u of ['https://teaphuket.com/privacy/', 'https://teaphuket.com/ru/privacy/', 'https://teaphuket.com/antiques/', 'https://teaphuket.com/ru/antiques/']) assert.ok(locs.includes(u), u);
   for (const s of SLUGS) for (const u of ['https://teaphuket.com/' + s, 'https://teaphuket.com/ru/' + s]) assert.ok(locs.includes(u), u);
   assert.doesNotMatch(sm, /404/);
   assert.equal(read('CNAME').trim(), 'teaphuket.com');
@@ -346,4 +346,23 @@ test('blog: product cards link to the online shop and use local photos that exis
     }
   }
   assert.ok(cards >= 20, 'product cards rendered: ' + cards);
+});
+
+test('antiques: every shown item has texts, a price and its media files', () => {
+  const data = JSON.parse(read('_content/antiques/items.json')).items.filter(i => i.show !== false);
+  for (const lang of ['en', 'ru']) {
+    const html = read((lang === 'ru' ? 'ru/' : '') + 'antiques/index.html');
+    for (const it of data) {
+      assert.ok(it[lang].name && it[lang].desc && it.price > 0 && ['THB', 'USD'].includes(it.currency), it.slug);
+      assert.match(html, new RegExp(`id="${it.slug}"`), it.slug);
+      for (let k = 1; k <= (it.photos || 0); k++)
+        for (const w of [600, 1200]) assert.ok(fs.existsSync(path.join(ROOT, 'img/antiques', `${it.slug}-${k}-${w}.webp`)), `${it.slug}-${k}-${w}`);
+      if (it.video) for (const f of [it.slug + '.mp4', it.slug + '-poster.webp']) assert.ok(fs.existsSync(path.join(ROOT, 'img/antiques', f)), f);
+    }
+    // EN asks on WhatsApp, RU on Telegram; no checkout
+    assert.ok(html.includes(lang === 'en' ? 'https://wa.me/' : 'https://t.me/moychay_phuket'), lang);
+    assert.doesNotMatch(html, lang === 'en' ? /data-place="antiques_[^"]*"[^>]*>[^<]*<svg[^>]*><use href="#i-tg"/ : /wa\.me\/[^"]*"[^>]*data-place="antiques_/);
+  }
+  for (const it of JSON.parse(read('_content/antiques/items.json')).items.filter(i => i.show === false))
+    assert.doesNotMatch(read('antiques/index.html'), new RegExp(`id="${it.slug}"`), 'hidden item is on the page: ' + it.slug);
 });

@@ -294,13 +294,13 @@ for (const lang of ['en', 'ru']) {
 
 /* Nothing sticks out of the screen. overflow-x:clip hides overflow instead of scrolling it,
    so the page-width check alone misses buttons cut off at the edge. */
-for (const path of ['/', '/ru/', '/ceremonies/', '/ru/ceremonies/', '/tea/', '/matcha/', '/events/', '/contact/', '/wholesale/', '/ru/wholesale/']) {
+for (const path of ['/', '/ru/', '/ceremonies/', '/ru/ceremonies/', '/tea/', '/matcha/', '/events/', '/contact/', '/wholesale/', '/ru/wholesale/', '/antiques/', '/ru/antiques/']) {
   test(`${path}: no element wider than the screen; base CSS intact`, async ({ page }) => {
     await page.route(/docs\.google\.com/, r => r.abort());
     await page.goto(path);
     const res = await page.evaluate(() => {
       const W = document.documentElement.clientWidth;
-      const skip = '.phero-ph,.cer-ph,.teas-ph,.shop-ph,.about-ph,.gallery,.map,.master-ph,.tbl,.hero-bg';
+      const skip = '.phero-ph,.cer-ph,.teas-ph,.shop-ph,.about-ph,.gallery,.aq-media,.map,.master-ph,.tbl,.hero-bg';
       const bad = [...document.querySelectorAll('main *, footer *, #bar *')]
         .filter(e => { const r = e.getBoundingClientRect(); return r.width && r.right > W + 1 && !e.closest(skip); })
         .map(e => e.tagName + '.' + e.className);

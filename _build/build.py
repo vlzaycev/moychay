@@ -309,7 +309,7 @@ EN = dict(
     ftr_about="Tea house and tea ceremonies in Bangtao, Phuket. Part of Moychay, an international tea culture company.",
     ftr_h_explore="Explore", ftr_h_partners="Partnerships", ftr_h_visit="Visit us",
     ftr_ceremonies="Tea ceremonies", ftr_tea="Chinese tea", ftr_matcha="Matcha", ftr_events="Events", ftr_contact="Contact",
-    ftr_wholesale="Wholesale &amp; partnerships", ftr_shop="Online shop",
+    ftr_wholesale="Wholesale &amp; partnerships", ftr_shop="Online shop", ftr_antiques="Antiques",
     more_cer="All ceremony formats", more_tea="More about our teas", more_contact="Contact page and form",
     crumbs_label="Breadcrumbs", home_name="Home",
     form=dict(name="Name", company="Company / Business name", btype="Business type", btype_none="Choose…",
@@ -442,7 +442,7 @@ RU = dict(
     ftr_about="Чайная и чайные церемонии на Бангтао, Пхукет. Часть Moychay, международной компании чайной культуры.",
     ftr_h_explore="Разделы", ftr_h_partners="Сотрудничество", ftr_h_visit="Как нас найти",
     ftr_ceremonies="Чайные церемонии", ftr_tea="Китайский чай", ftr_matcha="Матча", ftr_events="Мероприятия", ftr_contact="Контакты",
-    ftr_wholesale="Оптовые поставки", ftr_shop="Интернет-магазин",
+    ftr_wholesale="Оптовые поставки", ftr_shop="Интернет-магазин", ftr_antiques="Антиквариат",
     more_cer="Все форматы церемоний", more_tea="Подробнее о нашем чае", more_contact="Страница контактов и форма",
     crumbs_label="Навигационная цепочка", home_name="Главная",
     form=dict(name="Имя", company="Название компании", btype="Тип бизнеса", btype_none="Выберите…",
@@ -536,6 +536,8 @@ def inner_page(data, slug):
         {"@type": "ListItem", "position": 1, "name": "Moychay Phuket", "item": url(lang)},
         {"@type": "ListItem", "position": 2, "name": P["crumb"], "item": url(lang, slug)}]}
     graph = [crumbs] + ([business(d)] if slug == "contact" else [])
+    if slug == "antiques":
+        graph.append(PG._antiques.jsonld(lang, url(lang, slug)))
     if slug == "wholesale":   # what we offer, without invented prices or offers
         graph.append({"@type": "Service", "name": re.sub("<[^>]+>", "", P["h1"]).replace("&amp;", "&"),
                       "description": P["desc"], "url": url(lang, slug), "areaServed": {"@type": "AdministrativeArea", "name": "Phuket"},

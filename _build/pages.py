@@ -471,8 +471,9 @@ def wholesale(L, P, cfg):
 
 
 import privacy as _privacy  # noqa: E402  (/privacy/ – PDPA privacy policy, texts in _build/privacy.py)
+import antiques as _antiques  # noqa: E402  (/antiques/ – collection for sale, data in _content/antiques/items.json)
 
-BUILDERS = dict(ceremonies=ceremonies, tea=tea, matcha=matcha, events=events, contact=contact, wholesale=wholesale, privacy=_privacy.builder)
+BUILDERS = dict(ceremonies=ceremonies, tea=tea, matcha=matcha, events=events, contact=contact, wholesale=wholesale, antiques=_antiques.builder, privacy=_privacy.builder)
 
 
 def _social(items):
@@ -925,5 +926,6 @@ PAGES = dict(
 )
 
 # Page order (footer, sitemap)
-SLUGS = ["ceremonies", "tea", "matcha", "events", "contact", "wholesale", "privacy"]
+SLUGS = ["ceremonies", "tea", "matcha", "events", "contact", "wholesale", "antiques", "privacy"]
 PAGES["privacy"] = _privacy.PAGE
+PAGES["antiques"] = _antiques.PAGE
