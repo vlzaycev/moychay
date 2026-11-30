@@ -30,11 +30,11 @@
              "desc": "Лу Юй, автор «Канона чая», сидит с чашкой чая в одной руке и свитком в другой. Керамическая фигура в глазури стоит на резном основании из тёмного дерева, рядом – книги и маленький чайник."}
     },
     {
-      "n": 17, "slug": "golden-lacquer-screen", "group": "art", "price": 100000, "currency": "THB", "photos": 0,
-      "en": {"name": "Golden lacquer screen «Along the River During the Qingming Festival»",
-             "desc": "A large folding screen in gold and lacquer with a version of the famous 12th-century Song dynasty scroll: hundreds of figures, boats, camels and the wooden Rainbow Bridge. It stands along the wall of our tea house. Ask us for photos."},
-      "ru": {"name": "Золотая лаковая ширма «По реке в День поминовения»",
-             "desc": "Большая складная ширма в золоте и лаке с версией знаменитого свитка эпохи Сун XII века: сотни фигур, лодки, верблюды и деревянный Радужный мост. Стоит вдоль стены в нашей чайной. Фото пришлём по запросу."}
+      "n": 17, "slug": "golden-lacquer-screen", "group": "art", "price": 100000, "currency": "THB", "photos": 1,
+      "en": {"name": "Golden lacquer screen «Along the River During the Qingming Festival»", "alt": "Golden lacquer screen with a Song dynasty city scene",
+             "desc": "A large folding screen in gold and lacquer with a version of the famous 12th-century Song dynasty scroll: hundreds of figures, boats, camels and the wooden Rainbow Bridge. It stands along the wall of our tea house. Ask us for more photos."},
+      "ru": {"name": "Золотая лаковая ширма «По реке в День поминовения»", "alt": "Золотая лаковая ширма с видами города эпохи Сун",
+             "desc": "Большая складная ширма в золоте и лаке с версией знаменитого свитка эпохи Сун XII века: сотни фигур, лодки, верблюды и деревянный Радужный мост. Стоит вдоль стены в нашей чайной. Больше фото пришлём по запросу."}
     },
     {
       "n": 7, "slug": "white-jade-cong-bracelet", "group": "jade", "price": 370, "currency": "USD", "photos": 5,
@@ -67,10 +67,10 @@
              "desc": "Каждое звено – резной Пи Сю, мифический страж с телом льва, который, по поверью, притягивает богатство. Глубокий тёмно-зелёный цинхайский нефрит с северо-запада Китая, между звеньями – светлые бусины. Такой браслет у нас один."}
     },
     {
-      "n": 9, "slug": "jade-dragon-bixie", "group": "jade", "price": 230, "currency": "USD", "photos": 0,
-      "en": {"name": "Jade dragon Bixie",
+      "n": 9, "slug": "jade-dragon-bixie", "group": "jade", "price": 230, "currency": "USD", "photos": 1,
+      "en": {"name": "Jade dragon Bixie", "alt": "Grey-green jade Bixie dragon in the palm of a hand",
              "desc": "A small, heavy guardian dragon in dense grey-green jade, likely from Xinjiang. Coins and a peanut are carved into its body. It has a through-hole, so it can be worn on a cord or kept in the hand to grow a soft lustre."},
-      "ru": {"name": "Нефритовый дракон Бицзе",
+      "ru": {"name": "Нефритовый дракон Бицзе", "alt": "Нефритовый дракон Бицзе из серо-зелёного нефрита на ладони",
              "desc": "Небольшой тяжёлый дракон-охранник из плотного серо-зелёного нефрита, скорее всего синьцзянского. На теле вырезаны монеты и арахис. Есть сквозное отверстие – его можно носить на шнурке или держать в руке, чтобы камень набирал мягкий блеск."}
     },
     {
@@ -81,10 +81,10 @@
              "desc": "Диск «Би» – древний символ неба. В центре иероглиф «Двойное счастье», вокруг – красная рама с резными драконом и фениксом, которые встречаются мордами. Такие диски когда-то дарили невестам. Привезён из Чиангмая, на подставке."}
     },
     {
-      "n": 15, "slug": "purple-fluorite", "group": "jade", "price": 3500, "currency": "THB", "photos": 0,
-      "en": {"name": "Purple fluorite «Guardian of the tea house»",
+      "n": 15, "slug": "purple-fluorite", "group": "jade", "price": 3500, "currency": "THB", "photos": 1,
+      "en": {"name": "Purple fluorite «Guardian of the tea house»", "alt": "Purple fluorite crystal held in two hands",
              "desc": "A large crystal of purple fluorite brought from the Altai, a little over 700 grams. It stands on our tea table, and in the evening light its faces shimmer."},
-      "ru": {"name": "Фиолетовый флюорит «Страж чайной»",
+      "ru": {"name": "Фиолетовый флюорит «Страж чайной»", "alt": "Кристалл фиолетового флюорита в руках",
              "desc": "Крупный кристалл фиолетового флюорита, привезённый с Алтая, чуть больше 700 граммов. Стоит на нашем чайном столе, а в вечернем свете его грани переливаются."}
     },
     {
@@ -118,17 +118,17 @@
              "desc": "Семь японских богов счастья, Ситифукудзин, в глубоком рельефе: Эбису с рыбой, Дайкоку с молотом, смеющийся Хотэй и остальные – каждого можно узнать по атрибутам. Есть подпись мастера. Куплено у пожилого японца здесь, на острове. На подставке."}
     },
     {
-      "n": 13, "slug": "matcha-chawan", "group": "ware", "price": 3000, "currency": "THB", "photos": 0,
-      "en": {"name": "Chawan – a bowl for matcha",
+      "n": 13, "slug": "matcha-chawan", "group": "ware", "price": 3000, "currency": "THB", "photos": 4,
+      "en": {"name": "Chawan – a bowl for matcha", "alt": "Japanese chawan painted with grasses and a white heron",
              "desc": "A Japanese tea bowl for whisking matcha. Its painting looks like a small landscape: a grey sky, still water, thin grasses and a white bird. Like a true chawan, it is not meant to be perfect."},
-      "ru": {"name": "Тяван – чаша для матчи",
+      "ru": {"name": "Тяван – чаша для матчи", "alt": "Японский тяван с росписью: травы и белая цапля",
              "desc": "Японская чаша для взбивания матчи. Её роспись похожа на маленький пейзаж: серое небо, тихая вода, тонкие травы и белая птица. Как и положено тявану, она не стремится быть идеальной."}
     },
     {
-      "n": 18, "slug": "myott-royal-mail-cups", "group": "ware", "price": 1200, "currency": "THB", "photos": 0,
-      "en": {"name": "Myott «Royal Mail» cups and saucers, 3 pairs", "note": "1200 ฿ for all three pairs, or 500 ฿ per pair.",
+      "n": 18, "slug": "myott-royal-mail-cups", "group": "ware", "price": 1200, "currency": "THB", "photos": 3,
+      "en": {"name": "Myott «Royal Mail» cups and saucers, 3 pairs", "alt": "Myott Royal Mail cup and saucer with a mail coach on a tea house shelf", "note": "1200 ฿ for all three pairs, or 500 ฿ per pair.",
              "desc": "English Staffordshire ironstone by Myott, Son &amp; Co., most likely from the 1960s–1980s. The transferware pattern shows mail coaches, horses and old English countryside."},
-      "ru": {"name": "Чайные пары Myott «Royal Mail», 3 шт.", "note": "1200 ฿ за все три пары или 500 ฿ за одну пару.",
+      "ru": {"name": "Чайные пары Myott «Royal Mail», 3 шт.", "alt": "Чайная пара Myott «Royal Mail» с почтовой каретой на полке чайной", "note": "1200 ฿ за все три пары или 500 ฿ за одну пару.",
              "desc": "Английский стаффордширский железистый фарфор Myott, Son &amp; Co., скорее всего 1960–1980-х годов. Рисунок в технике трансферware: почтовые кареты, лошади и пейзажи старой Англии."}
     },
     {

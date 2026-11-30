@@ -25,7 +25,7 @@ SHOP = "https://phuket.moychay.asia/"
 FIELDS = {"title", "slug", "description", "language", "author", "reviewer", "published_at", "updated_at", "hero_image",
           "image_alt", "category", "related_pages", "seo_title", "seo_description", "status", "verify", "photos"}
 PAGES = {"home": "", "ceremonies": "ceremonies/", "tea": "tea/", "matcha": "matcha/", "events": "events/",
-         "contact": "contact/", "wholesale": "wholesale/"}
+         "contact": "contact/", "wholesale": "wholesale/", "antiques": "antiques/"}
 
 
 # ── loading ─────────────────────────────────────────────────────
@@ -122,6 +122,30 @@ def shop_cards(handles, ctx):
     return f'<div class="shop-cards">{"".join(cards)}</div>'
 
 
+def antique_card(slug, ctx):
+    """[[antique: slug]] → the item from the antiques catalogue: its photos (swipe), name, price, a link to the catalogue
+    and the messenger button. Prices and photos come from _content/antiques/items.json, so the article never goes stale."""
+    import antiques as AQ
+    item = next((i for i in AQ.ITEMS if i["slug"] == slug), None)
+    if not item:
+        raise SystemExit(f"{ctx['slug']}: unknown antique {slug}")
+    lang = ctx["lang"]
+    T = item[lang]
+    alt = T.get("alt") or AQ.plain(T["name"])
+    note = f'<p class="art-aq-note">{T["note"]}</p>' if T.get("note") else ""
+    size = f'<p class="art-aq-note">{T["size"]}</p>' if T.get("size") else ""
+    many = item.get("photos", 0) + (1 if item.get("video") else 0) > 1
+    hint = f'<p class="aq-count" aria-hidden="true">{AQ.PAGE[lang]["swipe"]}</p>' if many else ""
+    cat = "Смотреть в каталоге антиквариата" if lang == "ru" else "See it in our antiques catalogue"
+    ev, icon = ("telegram", "i-tg") if lang == "ru" else ("whatsapp", "i-wa")
+    return (f'<figure class="art-aq">{AQ.media(item, lang, alt)}{hint}<figcaption>'
+            f'<p class="art-aq-n">{T["name"]}</p><p class="art-aq-p">{AQ.price(item, lang)}</p>{note}{size}'
+            f'<p class="art-aq-l"><a href="{lp(lang)}antiques/#{slug}" data-track="blog_cta_click" data-place="{ctx["slug"]}">{cat}</a></p>'
+            f'<p class="art-aq-l"><a href="{AQ.msg_url(item, lang)}" target="_blank" rel="noopener" data-track="{ev}" data-place="blog_{ctx["slug"]}">'
+            f'<svg class="bi" aria-hidden="true"><use href="#{icon}"/></svg>{AQ.PAGE[lang]["ask"]}</a></p>'
+            f'</figcaption></figure>')
+
+
 def markdown(text, ctx):
     out, lines, i = [], text.strip().split("\n"), 0
     while i < len(lines):
@@ -132,6 +156,11 @@ def markdown(text, ctx):
         m = re.fullmatch(r"\[\[shop:\s*(.+?)\s*\]\]", line.strip())
         if m:
             out.append(shop_cards([h.strip() for h in m.group(1).split("|") if h.strip()], ctx))
+            i += 1
+            continue
+        m = re.fullmatch(r"\[\[antique:\s*(.+?)\s*\]\]", line.strip())
+        if m:
+            out.append(antique_card(m.group(1), ctx))
             i += 1
             continue
         if line.startswith("### "):
@@ -166,7 +195,7 @@ def markdown(text, ctx):
             out.append(f'<aside class="note"><p>{_inline(" ".join(quote), ctx)}</p></aside>')
         else:
             para = []
-            while i < len(lines) and lines[i].strip() and not re.match(r"(#{2,3} |\||- |\d+\. |> |\[\[shop:)", lines[i]):
+            while i < len(lines) and lines[i].strip() and not re.match(r"(#{2,3} |\||- |\d+\. |> |\[\[(shop|antique):)", lines[i]):
                 para.append(lines[i].strip())
                 i += 1
             out.append(f"<p>{_inline(' '.join(para), ctx)}</p>")

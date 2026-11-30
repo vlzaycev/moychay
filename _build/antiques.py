@@ -64,6 +64,23 @@ def media(item, lang, alt):
     return f'<ul class="aq-media" tabindex="0" aria-label="{escape(alt)}">{"".join(figs)}</ul>'
 
 
+_STORIES = None
+
+
+def story(slug, lang):
+    """Published blog article about this item (the one with [[antique: slug]] in its text), or None."""
+    global _STORIES
+    if _STORIES is None:
+        import re
+        import blog
+        _STORIES = {}
+        for p in blog.load():
+            if p["published"]:
+                for s in re.findall(r"^\[\[antique:\s*(.+?)\s*\]\]", p["body"], re.M):
+                    _STORIES.setdefault((p["language"], s), p["slug"])
+    return _STORIES.get((lang, slug))
+
+
 def card(item, L, P):
     lang = L["lang"]
     T = item[lang]
@@ -71,6 +88,8 @@ def card(item, L, P):
     note = f'<p class="aq-note">{T["note"]}</p>' if T.get("note") else ""
     size = f'<p class="aq-size">{T["size"]}</p>' if T.get("size") else ""
     label = P["ask"]
+    st = story(item["slug"], lang)
+    st = f'<p class="aq-story"><a href="{L["lp"]}blog/{st}/">{P["story"]}</a></p>' if st else ""
     many = item.get("photos", 0) + (1 if item.get("video") else 0) > 1
     hint = f'<p class="aq-count" aria-hidden="true">{P["swipe"] if many else ""}</p>'
     # fixed row structure (media, hint, title, price, body) – rows line up across a grid row via subgrid
@@ -80,7 +99,7 @@ def card(item, L, P):
         <h3>{T["name"]}</h3>
         <div class="aq-price"><p>{price(item, lang)}</p>{note}</div>
         <div class="aq-body">
-          <p>{T["desc"]}</p>{size}
+          <p>{T["desc"]}</p>{size}{st}
           <a class="tlink" href="{msg_url(item, lang)}" target="_blank" rel="noopener" data-track="{L["msg_event"]}" data-place="antiques_{item["slug"]}"><svg class="bi" aria-hidden="true"><use href="#{L["msg_icon"]}"/></svg>{label}</a>
         </div>
       </li>'''
@@ -165,6 +184,7 @@ PAGE = dict(
         crumb="Antiques", h1="Antiques from our tea house",
         lead="Scrolls, jade, old teaware and things that live in our tea house on Boat Avenue. Each piece is one of a kind. Come and see it in person or message us to reserve it and arrange delivery.",
         cta="Ask on WhatsApp", ask="Ask about this item on WhatsApp", swipe="Swipe for more photos →",
+        story="Read the story of this piece",
         wa_text="Hi! I'd like to ask about the antiques on teaphuket.com",
         toc_label="Sections",
         how_h2="How to buy",
@@ -181,6 +201,7 @@ PAGE = dict(
         crumb="Антиквариат", h1="Антиквариат из нашей чайной",
         lead="Свитки, нефрит, старая чайная посуда и вещи, которые живут в нашей чайной на Boat Avenue. Каждый предмет – в единственном экземпляре. Приходите посмотреть вживую или напишите нам, чтобы отложить предмет и договориться о доставке.",
         cta="Написать в Telegram", ask="Спросить о предмете в Telegram", swipe="Листайте, чтобы увидеть больше →",
+        story="Читать историю предмета",
         wa_text="",
         toc_label="Разделы",
         how_h2="Как купить",

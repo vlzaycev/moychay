@@ -677,10 +677,11 @@ BLOG_T = dict(
             next_h2="Where to go next", more_h2="More from Tea Knowledge", all="All articles", draft_label="Draft",
             draft="Draft – not published. This preview is visible only on your computer.",
             verify_h="To check with the tea master", photos_h="Photos needed",
-            cats={"ceremony": "Tea ceremony", "guide": "Tea guide", "business": "For business"},
+            cats={"ceremony": "Tea ceremony", "guide": "Tea guide", "business": "For business", "antiques": "Antiques"},
             related=dict(ceremonies="Tea ceremonies at Moychay Phuket", tea="Chinese tea at our tea house", matcha="Matcha at Moychay Phuket",
                          events="Upcoming tea events", contact="Address and directions", wholesale="Tea for your business",
-                         home="Visit Moychay Phuket", shop="Online shop with delivery across Thailand")),
+                         home="Visit Moychay Phuket", shop="Online shop with delivery across Thailand",
+                         antiques="Antiques from our tea house")),
     ru=dict(title="Блог о чае – Moychay Phuket", crumb="Блог",
             h1="Блог о чае Moychay Phuket",
             desc="Материалы о китайском чае от чайной Moychay Phuket на Бангтао: чайные церемонии, пуэр, заваривание дома и выбор чая для кафе и ресторанов.",
@@ -689,10 +690,11 @@ BLOG_T = dict(
             next_h2="Что дальше", more_h2="Ещё в блоге", all="Все статьи", draft_label="Черновик",
             draft="Черновик – не опубликован. Этот предпросмотр виден только на вашем компьютере.",
             verify_h="Проверить с чайным мастером", photos_h="Нужные фотографии",
-            cats={"ceremony": "Чайная церемония", "guide": "О чае", "business": "Для бизнеса"},
+            cats={"ceremony": "Чайная церемония", "guide": "О чае", "business": "Для бизнеса", "antiques": "Антиквариат"},
             related=dict(ceremonies="Чайные церемонии в Moychay Phuket", tea="Китайский чай в нашей чайной", matcha="Матча в Moychay Phuket",
                          events="Ближайшие чайные мероприятия", contact="Адрес и маршрут", wholesale="Чай для вашего бизнеса",
-                         home="Приходите в Moychay Phuket", shop="Интернет-магазин с доставкой по Таиланду")),
+                         home="Приходите в Moychay Phuket", shop="Интернет-магазин с доставкой по Таиланду",
+                         antiques="Весь антиквариат нашей чайной")),
 )
 POSTS = B.load()
 PUBLISHED = [p for p in POSTS if p["published"]]

@@ -21,8 +21,9 @@ async function mockEvents(page, csv = CSV_FIXTURE, status = 200) {
 /** Collect uncaught page errors and console errors (third-party noise filtered). */
 function watchErrors(page) {
   const errors = [];
+  // WebKit's own video controls: 'Button failed to load, iconName = pip-placard …' comes from the browser, not the site
   // Turnstile error 110200 = 'domain not allowed': the widget is registered for teaphuket.com only, so it fires on localhost runs
-const noise = /googletagmanager|mc\.yandex|facebook|fonts\.g|maps\.google|google\.com\/maps|gstatic|doubleclick|challenges\.cloudflare\.com\/cdn-cgi|ERR_BLOCKED_BY_CLIENT|favicon|Turnstile\] Error: 110200/i;
+const noise = /googletagmanager|mc\.yandex|facebook|fonts\.g|maps\.google|google\.com\/maps|gstatic|doubleclick|challenges\.cloudflare\.com\/cdn-cgi|ERR_BLOCKED_BY_CLIENT|favicon|Turnstile\] Error: 110200|Button failed to load, iconName = /i;
   page.on('pageerror', (e) => { if (!noise.test(e.message)) errors.push('pageerror: ' + e.message); });
   // messages from inside the Turnstile frame (its own CSP and bot probes) are Cloudflare's, not the site's
   const fromTurnstile = (m) => /challenges\.cloudflare\.com/.test((m.location() || {}).url || '');

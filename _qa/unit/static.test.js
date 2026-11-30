@@ -366,3 +366,23 @@ test('antiques: every shown item has texts, a price and its media files', () => 
   for (const it of JSON.parse(read('_content/antiques/items.json')).items.filter(i => i.show === false))
     assert.doesNotMatch(read('antiques/index.html'), new RegExp(`id="${it.slug}"`), 'hidden item is on the page: ' + it.slug);
 });
+
+test('antiques: item articles show the item card, and the catalogue links back to them', () => {
+  const dir = path.join(ROOT, '_content/blog');
+  const shown = new Set(JSON.parse(read('_content/antiques/items.json')).items.filter(i => i.show !== false).map(i => i.slug));
+  let n = 0;
+  for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.md'))) {
+    const src = fs.readFileSync(path.join(dir, f), 'utf8');
+    const m = src.match(/^\[\[antique:\s*(.+?)\s*\]\]/m);
+    if (!m || !/^status: published/m.test(src)) continue;
+    n++;
+    const [slug, lang] = f.replace(/\.md$/, '').split('.');
+    assert.ok(shown.has(m[1]), `${f}: unknown or hidden item ${m[1]}`);
+    const lp = lang === 'ru' ? 'ru/' : '';
+    const page = read(`${lp}blog/${slug}/index.html`);
+    assert.match(page, new RegExp(`class="art-aq"[\\s\\S]*href="/${lp}antiques/#${m[1]}"`), `${f}: card links to the catalogue`);
+    assert.ok(page.includes(lang === 'ru' ? 'https://t.me/moychay_phuket' : 'https://wa.me/66817959110'), `${f}: messenger`);
+    assert.ok(read(`${lp}antiques/index.html`).includes(`href="/${lp}blog/${slug}/"`), `${f}: catalogue links to the article`);
+  }
+  assert.ok(n >= 2, 'antique articles found');
+});
