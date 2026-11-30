@@ -9,7 +9,7 @@ Media: img/antiques/<slug>-<n>-600.webp / -1200.webp, video img/antiques/<slug>.
 """
 import json
 import os
-from html import escape
+from html import escape, unescape
 from urllib.parse import quote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -36,7 +36,7 @@ def price(item, lang):
 
 
 def plain(s):
-    return s.replace("&nbsp;", " ").replace("«", '"').replace("»", '"')
+    return unescape(s).replace("\u00a0", " ").replace("«", '"').replace("»", '"')
 
 
 def msg_url(item, lang):
@@ -87,9 +87,10 @@ def card(item, L, P):
 
 
 def jsonld(lang, page_url):
-    """ItemList of Products with Offers: price and currency only (no online checkout)."""
+    """ItemList of Products with Offers: price and currency only (no online checkout).
+    Only items with photos: Google requires an image for product results, and a stand-in photo would be misleading."""
     els = []
-    for pos, it in enumerate(ITEMS, 1):
+    for pos, it in enumerate([i for i in ITEMS if i.get("photos")], 1):
         T = it[lang]
         prod = {"@type": "Product", "name": plain(T["name"]), "description": plain(T["desc"]),
                 "url": f"{page_url}#{it['slug']}",
@@ -97,10 +98,9 @@ def jsonld(lang, page_url):
                            "availability": "https://schema.org/InStock",
                            "url": f"{page_url}#{it['slug']}",
                            "seller": {"@type": "Organization", "name": "Moychay Phuket"}}}
-        if it.get("photos"):
-            prod["image"] = f"https://teaphuket.com/img/antiques/{it['slug']}-1-1200.webp"
+        prod["image"] = [f"https://teaphuket.com/img/antiques/{it['slug']}-{k}-1200.webp" for k in range(1, min(it["photos"], 3) + 1)]
         els.append({"@type": "ListItem", "position": pos, "item": prod})
-    return {"@type": "ItemList", "name": PAGE[lang]["h1"], "numberOfItems": len(ITEMS), "itemListElement": els}
+    return {"@type": "ItemList", "name": PAGE[lang]["h1"], "numberOfItems": len(els), "itemListElement": els}
 
 
 def builder(L, P, cfg):
@@ -161,7 +161,7 @@ def builder(L, P, cfg):
 PAGE = dict(
     en=dict(
         title="Antiques for Sale in Phuket – Tea House Collection | Moychay Phuket",
-        desc="Antiques and collectibles from the Moychay Phuket tea house in Bang Tao: calligraphy scrolls, jade bracelets, Japanese and Chinese ceramics, cast iron. Prices in baht and dollars, buy at the tea house or with delivery.",
+        desc="Antiques from the Moychay Phuket tea house in Bang Tao: calligraphy scrolls, jade bracelets, Chinese and Japanese ceramics. Buy in person or with delivery.",
         crumb="Antiques", h1="Antiques from our tea house",
         lead="Scrolls, jade, old teaware and things that have lived in our tea house on Boat Avenue. Each piece is one of a kind. Come and see it in person or message us to reserve it and arrange delivery.",
         cta="Ask on WhatsApp", ask="Ask about this item on WhatsApp", swipe="Swipe for more photos →",
@@ -177,7 +177,7 @@ PAGE = dict(
     ),
     ru=dict(
         title="Антиквариат на Пхукете – коллекция чайной | Moychay Phuket",
-        desc="Антиквариат и коллекционные вещи из чайной Moychay Phuket на Бангтао: каллиграфические свитки, нефритовые браслеты, японская и китайская керамика, чугун. Цены в батах и долларах, покупка в чайной или с доставкой.",
+        desc="Антиквариат из чайной Moychay Phuket на Бангтао: каллиграфические свитки, нефритовые браслеты, китайская и японская керамика. Купить в чайной или с доставкой.",
         crumb="Антиквариат", h1="Антиквариат из нашей чайной",
         lead="Свитки, нефрит, старая чайная посуда и вещи, которые жили в нашей чайной на Boat Avenue. Каждый предмет – в единственном экземпляре. Приходите посмотреть вживую или напишите нам, чтобы отложить предмет и договориться о доставке.",
         cta="Написать в Telegram", ask="Спросить о предмете в Telegram", swipe="Листайте, чтобы увидеть больше →",
