@@ -30,11 +30,11 @@
              "desc": "Лу Юй, автор «Канона чая», сидит с чашкой чая в одной руке и свитком в другой. Керамическая фигура в глазури стоит на резном основании из тёмного дерева, рядом – книги и маленький чайник."}
     },
     {
-      "n": 17, "slug": "golden-lacquer-screen", "group": "art", "price": 100000, "currency": "THB", "photos": 0, "show": false,
+      "n": 17, "slug": "golden-lacquer-screen", "group": "art", "price": 100000, "currency": "THB", "photos": 0,
       "en": {"name": "Golden lacquer screen «Along the River During the Qingming Festival»",
-             "desc": "A large folding screen in gold and lacquer with a version of the famous 12th-century Song dynasty scroll: hundreds of figures, boats, camels and the wooden Rainbow Bridge."},
+             "desc": "A large folding screen in gold and lacquer with a version of the famous 12th-century Song dynasty scroll: hundreds of figures, boats, camels and the wooden Rainbow Bridge. It stands along the wall of our tea house. Ask us for photos."},
       "ru": {"name": "Золотая лаковая ширма «По реке в День поминовения»",
-             "desc": "Большая складная ширма в золоте и лаке с версией знаменитого свитка эпохи Сун XII века: сотни фигур, лодки, верблюды и деревянный Радужный мост."}
+             "desc": "Большая складная ширма в золоте и лаке с версией знаменитого свитка эпохи Сун XII века: сотни фигур, лодки, верблюды и деревянный Радужный мост. Стоит вдоль стены в нашей чайной. Фото пришлём по запросу."}
     },
     {
       "n": 7, "slug": "white-jade-cong-bracelet", "group": "jade", "price": 370, "currency": "USD", "photos": 5,
@@ -83,9 +83,9 @@
     {
       "n": 15, "slug": "purple-fluorite", "group": "jade", "price": 3500, "currency": "THB", "photos": 0,
       "en": {"name": "Purple fluorite «Guardian of the tea house»",
-             "desc": "A large crystal of purple fluorite brought from the Altai, a little over 700 grams. It has stood on our tea table for years, and in the evening light its faces shimmer."},
+             "desc": "A large crystal of purple fluorite brought from the Altai, a little over 700 grams. It stands on our tea table, and in the evening light its faces shimmer."},
       "ru": {"name": "Фиолетовый флюорит «Страж чайной»",
-             "desc": "Крупный кристалл фиолетового флюорита, привезённый с Алтая, чуть больше 700 граммов. Много лет стоял на нашем чайном столе, а в вечернем свете его грани переливаются."}
+             "desc": "Крупный кристалл фиолетового флюорита, привезённый с Алтая, чуть больше 700 граммов. Стоит на нашем чайном столе, а в вечернем свете его грани переливаются."}
     },
     {
       "n": 3, "slug": "hibachi-iron-kettle", "group": "ware", "price": 70000, "currency": "THB", "photos": 4, "video": true,
@@ -167,9 +167,9 @@
              "desc": "Фигура Будды под защитой царя змей Мучалинды – образ, который очень любят в Таиланде. Фото и размеры пришлём по запросу."}
     },
     {
-      "n": 24, "slug": "stone-lantern", "group": "decor", "price": 7000, "currency": "THB", "photos": 0, "show": false,
-      "en": {"name": "Stone lantern", "desc": "A stone garden lantern."},
-      "ru": {"name": "Каменный фонарик", "desc": "Каменный садовый фонарик."}
+      "n": 24, "slug": "stone-lantern", "group": "decor", "price": 7000, "currency": "THB", "photos": 0,
+      "en": {"name": "Stone lantern", "desc": "A stone garden lantern from the tea house. Ask us for photos and size."},
+      "ru": {"name": "Каменный фонарик", "desc": "Каменный садовый фонарик из чайной. Фото и размеры пришлём по запросу."}
     }
   ]
 }
