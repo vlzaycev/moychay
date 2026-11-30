@@ -31,9 +31,7 @@ ARROW = '<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>'
 
 def price(item, lang):
     """'100,000 ฿' / '$2,300' – with a note for sets."""
-    n = f'{item["price"]:,}'
-    if lang == "ru":
-        n = n.replace(",", " ")
+    n = str(item["price"])   # no thousands separators: 2000 ฿, $2300
     return f"${n}" if item["currency"] == "USD" else f"{n} ฿"
 
 
@@ -63,13 +61,7 @@ def media(item, lang, alt):
                     f'aria-label="{escape(alt)} – video"></video></li>')
     if not figs:
         return f'<div class="aq-none"><span>{"Фото скоро" if lang == "ru" else "Photos coming soon"}</span></div>'
-    n, v = item.get("photos", 0), item.get("video")
-    if lang == "ru":
-        what = f"{n}&nbsp;фото" + (" и видео" if v else "")
-    else:
-        what = f"{n}&nbsp;photo{'s' if n != 1 else ''}" + (" and a video" if v else "")
-    hint = f'<p class="aq-count" aria-hidden="true">{what} →</p>' if len(figs) > 1 else ""
-    return f'<ul class="aq-media" tabindex="0" aria-label="{escape(alt)}">{"".join(figs)}</ul>{hint}'
+    return f'<ul class="aq-media" tabindex="0" aria-label="{escape(alt)}">{"".join(figs)}</ul>'
 
 
 def card(item, L, P):
@@ -79,11 +71,15 @@ def card(item, L, P):
     note = f'<p class="aq-note">{T["note"]}</p>' if T.get("note") else ""
     size = f'<p class="aq-size">{T["size"]}</p>' if T.get("size") else ""
     label = P["ask"]
+    many = item.get("photos", 0) + (1 if item.get("video") else 0) > 1
+    hint = f'<p class="aq-count" aria-hidden="true">{P["swipe"] if many else ""}</p>'
+    # fixed row structure (media, hint, title, price, body) – rows line up across a grid row via subgrid
     return f'''      <li class="aq-card" id="{item["slug"]}">
         {media(item, lang, alt)}
+        {hint}
+        <h3>{T["name"]}</h3>
+        <div class="aq-price"><p>{price(item, lang)}</p>{note}</div>
         <div class="aq-body">
-          <h3>{T["name"]}</h3>
-          <p class="aq-price">{price(item, lang)}</p>{note}
           <p>{T["desc"]}</p>{size}
           <a class="tlink" href="{msg_url(item, lang)}" target="_blank" rel="noopener" data-track="{L["msg_event"]}" data-place="antiques_{item["slug"]}"><svg class="bi" aria-hidden="true"><use href="#{L["msg_icon"]}"/></svg>{label}</a>
         </div>
@@ -168,7 +164,7 @@ PAGE = dict(
         desc="Antiques and collectibles from the Moychay Phuket tea house in Bang Tao: calligraphy scrolls, jade bracelets, Japanese and Chinese ceramics, cast iron. Prices in baht and dollars, buy at the tea house or with delivery.",
         crumb="Antiques", h1="Antiques from our tea house",
         lead="Scrolls, jade, old teaware and things that have lived in our tea house on Boat Avenue. Each piece is one of a kind. Come and see it in person or message us to reserve it and arrange delivery.",
-        cta="Ask on WhatsApp", ask="Ask about this item on WhatsApp",
+        cta="Ask on WhatsApp", ask="Ask about this item on WhatsApp", swipe="Swipe for more photos →",
         wa_text="Hi! I'd like to ask about the antiques on teaphuket.com",
         toc_label="Sections",
         how_h2="How to buy",
@@ -184,7 +180,7 @@ PAGE = dict(
         desc="Антиквариат и коллекционные вещи из чайной Moychay Phuket на Бангтао: каллиграфические свитки, нефритовые браслеты, японская и китайская керамика, чугун. Цены в батах и долларах, покупка в чайной или с доставкой.",
         crumb="Антиквариат", h1="Антиквариат из нашей чайной",
         lead="Свитки, нефрит, старая чайная посуда и вещи, которые жили в нашей чайной на Boat Avenue. Каждый предмет – в единственном экземпляре. Приходите посмотреть вживую или напишите нам, чтобы отложить предмет и договориться о доставке.",
-        cta="Написать в Telegram", ask="Спросить о предмете в Telegram",
+        cta="Написать в Telegram", ask="Спросить о предмете в Telegram", swipe="Листайте, чтобы увидеть больше →",
         wa_text="",
         toc_label="Разделы",
         how_h2="Как купить",
