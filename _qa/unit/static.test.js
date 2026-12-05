@@ -219,8 +219,13 @@ test('privacy policy: EN/RU pages, linked from every footer, covers the chat, PD
     // recipients are named by category (what PDPA asks for), not by company: no map of our infrastructure in public
     const rec = h.slice(h.indexOf('<h2 id="recipients">'), h.indexOf('<h2 id="transfers">'));
     assert.equal((rec.match(/<li>/g) || []).length, 7, `${f}: 7 categories of recipients`);
-    const text = h.slice(h.indexOf('<h2 id="controller">'), h.indexOf('</main>'));
+    // section 15 (Threads) is the owner's wording for the Meta app review and names its own services on purpose
+    const text = h.slice(h.indexOf('<h2 id="controller">'), h.indexOf('<h2 id="threads">'));
     assert.doesNotMatch(text, /Anthropic|Cloudflare|GitHub|Google|Yandex|Яндекс|Meta Pixel|Meta Platforms|Turnstile|Telegram-чат|staff Telegram/, f);
+    const threads = h.slice(h.indexOf('<h2 id="threads">'), h.indexOf('</main>'));
+    assert.match(threads, /^<h2 id="threads">15\. Threads \(@moychay_phuket\)<\/h2>/, `${f}: Threads section`);
+    for (const n of ['15.1', '15.2', '15.3', '15.4', '15.5', '24(5)', '30']) assert.ok(threads.includes(n), `${f}: Threads ${n}`);
+    assert.doesNotMatch(threads, /Anthropic|Cloudflare|GitHub|Yandex|Turnstile/, `${f}: Threads names only the services from the owner's text`);
     // internal company data from the registration certificate stays private
     assert.doesNotMatch(h, /วิกันดา|ชูใหม|4,000,000|ทุนจดทะเบียน|registered capital|уставн/i, f);
     assert.match(h, new RegExp(`<link rel="canonical" href="https://teaphuket.com${lp}privacy/">`));

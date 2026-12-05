@@ -4,7 +4,7 @@ Recipients are named by category (PDPA s.23 asks for categories): no provider na
 (directors, capital, internal processes) – only the public registration details of the controller.
 Update UPDATED and both language versions together; have the final wording reviewed by a lawyer."""
 
-UPDATED = {"en": "18 October 2026", "ru": "18 октября 2026"}
+UPDATED = {"en": "5 December 2026", "ru": "5 декабря 2026"}
 
 EN = """
 <p>This Privacy Policy explains how Moychay Thai Co., Ltd. collects, uses, discloses and protects personal data on the website teaphuket.com, in the chat with our virtual tea guide Cha and when you contact us through the website. It is our privacy notice under section 23 of Thailand's Personal Data Protection Act B.E. 2562 (2019) ("PDPA").</p>
@@ -106,6 +106,29 @@ EN = """
 
 <h2 id="changes">14. Changes to this policy</h2>
 <p>We may update this policy when the site, our services or the law change. The date of the last update is shown at the top of this page; significant changes will also be highlighted on the site.</p>
+
+<h2 id="threads">15. Threads (@moychay_phuket)</h2>
+<p>We run our Threads account @moychay_phuket through our own app, "Threads Moychay Phuket", connected to Meta's official Threads API. This section explains what data this involves.</p>
+<h3>15.1 What data we process</h3>
+<ul>
+<li>Replies and mentions under our own Threads posts: the public username, the text, the time and the post ID.</li>
+<li>Public Threads posts that mention Phuket, Bangtao, tea or topics related to our tea house and events, found through Threads keyword search: the public username, the text, the time, the link and the post ID.</li>
+<li>Statistics of our own posts (views, likes, replies, reposts), which do not identify individual people.</li>
+</ul>
+<p>We do not access private messages, private profiles, follower lists, passwords or any data that is not public on Threads.</p>
+<h3>15.2 Why we use it</h3>
+<ul>
+<li>To answer people who reply to our posts or ask us questions.</li>
+<li>To find public posts where a reply from our tea house may be helpful (for example, someone asks where to have tea or what to do in Bangtao) and to reply publicly. A member of our team approves every reply to a person who has not contacted us before.</li>
+<li>To understand which of our posts are useful and interesting.</li>
+</ul>
+<p>Legal basis: our legitimate interest in communicating with people about our tea house (PDPA, section 24(5)). We never use this data for advertising, never sell it and never build profiles of individual people.</p>
+<h3>15.3 Automated processing</h3>
+<p>Draft replies are prepared with the help of an AI provider (see <a href="#recipients">section 7</a>), which receives only the text of the post and the public username. Complaints, questions about health or money, and questions about whether you are talking to a person are always passed to our staff.</p>
+<h3>15.4 Storage and retention</h3>
+<p>The data is stored in our internal workspace (Google Workspace) and our automation service (n8n). Replies to our posts and our answers are kept for up to 12 months. Posts found through search that we did not reply to are deleted within 30 days. Post statistics are kept without personal data.</p>
+<h3>15.5 How to delete your data</h3>
+<p>Send us your Threads username by email to the privacy address in <a href="#controller">section 1</a>, by message to <a href="https://t.me/moychay_phuket">t.me/moychay_phuket</a>, or by phone or WhatsApp <a href="tel:+66817959110">+66 81 795 9110</a>. We will delete your data from our records within 30 days and confirm when it is done. You can also delete your own posts and replies on Threads at any time and ask us to remove our reply to your post. Meta processes data on Threads under its own privacy policy.</p>
 """
 
 RU = """
@@ -208,6 +231,29 @@ RU = """
 
 <h2 id="changes">14. Изменения политики</h2>
 <p>Мы можем обновлять политику, если меняются сайт, наши услуги или закон. Дата последнего обновления указана в начале страницы; о существенных изменениях мы также сообщим на сайте.</p>
+
+<h2 id="threads">15. Threads (@moychay_phuket)</h2>
+<p>Наш аккаунт Threads @moychay_phuket работает через наше собственное приложение «Threads Moychay Phuket», подключённое к официальному Threads API компании Meta. В этом разделе описано, какие данные при этом обрабатываются.</p>
+<h3>15.1 Какие данные мы обрабатываем</h3>
+<ul>
+<li>Ответы и упоминания под нашими постами в Threads: публичное имя пользователя, текст, время и ID публикации.</li>
+<li>Публичные посты в Threads, в которых упоминаются Пхукет, Бангтао, чай или темы, связанные с нашей чайной и мероприятиями, найденные через поиск Threads: публичное имя пользователя, текст, время, ссылка и ID публикации.</li>
+<li>Статистика наших собственных постов (просмотры, лайки, ответы, репосты), по которой нельзя определить конкретного человека.</li>
+</ul>
+<p>Мы не получаем доступ к личным сообщениям, закрытым профилям, спискам подписчиков, паролям и любым данным, которые не являются публичными в Threads.</p>
+<h3>15.2 Зачем мы их используем</h3>
+<ul>
+<li>Чтобы отвечать людям, которые комментируют наши посты или задают нам вопросы.</li>
+<li>Чтобы находить публичные посты, где ответ нашей чайной может быть полезен (например, человек спрашивает, где выпить чаю или чем заняться на Бангтао), и отвечать на них публично. Каждый ответ человеку, который раньше с нами не общался, одобряет сотрудник чайной.</li>
+<li>Чтобы понимать, какие наши посты полезны и интересны.</li>
+</ul>
+<p>Правовое основание: наш законный интерес в общении с людьми о нашей чайной (PDPA, раздел 24(5)). Мы не используем эти данные для рекламы, не продаём их и не составляем профили отдельных людей.</p>
+<h3>15.3 Автоматическая обработка</h3>
+<p>Черновики ответов готовятся с помощью поставщика ИИ (см. <a href="#recipients">раздел 7</a>), который получает только текст поста и публичное имя пользователя. Жалобы, вопросы о здоровье или деньгах и вопросы о том, общаетесь ли вы с человеком, всегда передаются сотрудникам.</p>
+<h3>15.4 Хранение и сроки</h3>
+<p>Данные хранятся в нашем рабочем пространстве (Google Workspace) и сервисе автоматизации (n8n). Ответы под нашими постами и наши ответы хранятся до 12 месяцев. Посты, найденные через поиск, на которые мы не ответили, удаляются в течение 30 дней. Статистика постов хранится без персональных данных.</p>
+<h3>15.5 Как удалить свои данные</h3>
+<p>Пришлите нам своё имя пользователя Threads: на почту для вопросов о персональных данных из <a href="#controller">раздела 1</a>, в Telegram <a href="https://t.me/moychay_phuket">t.me/moychay_phuket</a> или по телефону и в WhatsApp <a href="tel:+66817959110">+66 81 795 9110</a>. Мы удалим ваши данные из наших записей в течение 30 дней и подтвердим удаление. Вы также можете в любой момент удалить свои посты и ответы в Threads и попросить нас удалить наш ответ на ваш пост. Данные в самом Threads Meta обрабатывает по своей политике конфиденциальности.</p>
 """
 
 PAGE = dict(
