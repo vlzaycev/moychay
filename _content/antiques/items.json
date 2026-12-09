@@ -168,8 +168,8 @@
     },
     {
       "n": 24, "slug": "stone-lantern", "group": "decor", "price": 7000, "currency": "THB", "photos": 4, "shots": ["medium", "overall", "details", "details"],
-      "en": {"name": "Stone lantern", "alt": "Pagoda-shaped lantern with carved openwork panels", "desc": "A stone garden lantern from the tea house. Ask us for the size."},
-      "ru": {"name": "Каменный фонарик", "alt": "Фонарик в форме пагоды с резными ажурными стенками", "desc": "Каменный садовый фонарик из чайной. Размеры пришлём по запросу."}
+      "en": {"name": "Stone lantern", "alt": "Stone pagoda-shaped lantern with carved openwork panels", "desc": "A stone garden lantern from the tea house. Ask us for the size."},
+      "ru": {"name": "Каменный фонарик", "alt": "Каменный фонарик в форме пагоды с резными ажурными стенками", "desc": "Каменный садовый фонарик из чайной. Размеры пришлём по запросу."}
     }
   ]
 }
