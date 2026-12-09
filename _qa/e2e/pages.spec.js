@@ -227,6 +227,7 @@ for (const lang of ['en', 'ru']) {
   });
 
   test(`${lp}blog/: index and every article are published, indexable and linked`, async ({ page }) => {
+    test.setTimeout(240_000); // opens every article one by one (38+ per language), too slow for 45 s on the live site
     const errors = watchErrors(page);
     const r = await page.goto(lp + 'blog/');
     expect(r.status()).toBe(200);
