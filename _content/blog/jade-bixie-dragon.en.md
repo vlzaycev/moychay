@@ -12,7 +12,7 @@ image_alt: Grey-green jade Bixie dragon in the palm of a hand
 category: antiques
 related_pages: [antiques, tea, contact]
 seo_title: Jade Bixie Dragon – a Chinese Guardian Amulet | Moychay Phuket
-seo_description: A jade Bixie dragon at our tea house in Phuket: the meaning of the figure, the coins and the peanut carved on it, and how to wear it. Available to buy.
+seo_description: A jade Bixie dragon at our tea house in Phuket: the meaning of the figure, the coins and the peanut carved on it, and how to wear it.
 status: published
 verify: []
 photos: []
@@ -35,8 +35,6 @@ The dragon is carved from dense grey-green jade, most likely from Xinjiang. This
 
 The figure has a through-hole, so the dragon can be worn on a cord. Or you can simply hold it as a shou wan, a piece you roll in your palm to calm the mind. It is especially pleasant over tea: your hand holds the cool stone while the conversation flows on its own.
 
-## Meet it in person
+## The dragon has found its owner
 
-The dragon is waiting at Moychay Phuket on the 2nd floor of Boat Avenue, Bang Tao, open daily 11:00–22:00. You are welcome to hold it, and the tea master will be glad to show it to you.
-
-You can take the dragon home for $230: you pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) to reserve it or ask for more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).
+This dragon has been sold and went home with its new owner. Other jade and antique pieces from our collection are waiting at Moychay Phuket on the 2nd floor of Boat Avenue, Bang Tao, open daily 11:00–22:00. See them in the [antiques catalogue](/antiques/) or ask about similar pieces on [WhatsApp](https://wa.me/66817959110).

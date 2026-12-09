@@ -139,10 +139,10 @@ def antique_card(slug, ctx):
     cat = "Смотреть в каталоге антиквариата" if lang == "ru" else "See it in our antiques catalogue"
     ev, icon = ("telegram", "i-tg") if lang == "ru" else ("whatsapp", "i-wa")
     return (f'<figure class="art-aq">{AQ.media(item, lang, alt)}{hint}<figcaption>'
-            f'<p class="art-aq-n">{T["name"]}</p><p class="art-aq-p">{AQ.price(item, lang)}</p>{note}{size}'
+            f'<p class="art-aq-n">{T["name"]}</p>{AQ.price_html(item, lang, "art-aq-p")}{"" if item.get("sold") else note}{size}'
             f'<p class="art-aq-l"><a href="{lp(lang)}antiques/#{slug}" data-track="blog_cta_click" data-place="{ctx["slug"]}">{cat}</a></p>'
             f'<p class="art-aq-l"><a href="{AQ.msg_url(item, lang)}" target="_blank" rel="noopener" data-track="{ev}" data-place="blog_{ctx["slug"]}">'
-            f'<svg class="bi" aria-hidden="true"><use href="#{icon}"/></svg>{AQ.PAGE[lang]["ask"]}</a></p>'
+            f'<svg class="bi" aria-hidden="true"><use href="#{icon}"/></svg>{AQ.PAGE[lang]["ask_sold" if item.get("sold") else "ask"]}</a></p>'
             f'</figcaption></figure>')
 
 

@@ -35,6 +35,17 @@ def price(item, lang):
     return f"${n}" if item["currency"] == "USD" else f"{n}฿"
 
 
+SOLD = {"en": "Sold", "ru": "Продано"}
+
+
+def price_html(item, lang, cls=""):
+    """Price line, or the «Sold» label for items that found their owner ("sold": true in items.json)."""
+    c = f' class="{cls}"' if cls else ""
+    if item.get("sold"):
+        return f'<p{c}><span class="aq-sold">{SOLD[lang]}</span></p>'
+    return f'<p{c}>{price(item, lang)}</p>'
+
+
 def plain(s):
     return unescape(s).replace("\u00a0", " ").replace("«", '"').replace("»", '"')
 
@@ -107,17 +118,18 @@ def card(item, L, P):
     alt = T.get("alt") or plain(T["name"])
     note = f'<p class="aq-note">{T["note"]}</p>' if T.get("note") else ""
     size = f'<p class="aq-size">{T["size"]}</p>' if T.get("size") else ""
-    label = P["ask"]
+    sold = item.get("sold")
+    label = P["ask_sold"] if sold else P["ask"]
     st = story(item["slug"], lang)
     st = f'<p class="aq-story"><a href="{L["lp"]}blog/{st}/">{P["story"]}</a></p>' if st else ""
     many = item.get("photos", 0) > 1
     hint = f'<p class="aq-count" aria-hidden="true">{P["swipe"] if many else ""}</p>'
     # fixed row structure (media, hint, title, price, body) – rows line up across a grid row via subgrid
-    return f'''      <li class="aq-card" id="{item["slug"]}">
+    return f'''      <li class="aq-card{" is-sold" if sold else ""}" id="{item["slug"]}">
         {media(item, lang, alt)}
         {hint}
         <h3>{T["name"]}</h3>
-        <div class="aq-price"><p>{price(item, lang)}</p>{note}</div>
+        <div class="aq-price">{price_html(item, lang)}{"" if sold else note}</div>
         <div class="aq-body">
           <p>{T["desc"]}</p>{size}{st}
           <a class="tlink" href="{msg_url(item, lang)}" target="_blank" rel="noopener" data-track="{L["msg_event"]}" data-place="antiques_{item["slug"]}"><svg class="bi" aria-hidden="true"><use href="#{L["msg_icon"]}"/></svg>{label}</a>
@@ -134,7 +146,7 @@ def jsonld(lang, page_url):
         prod = {"@type": "Product", "name": plain(T["name"]), "description": plain(T["desc"]),
                 "url": f"{page_url}#{it['slug']}",
                 "offers": {"@type": "Offer", "price": str(it["price"]), "priceCurrency": it["currency"],
-                           "availability": "https://schema.org/InStock",
+                           "availability": "https://schema.org/" + ("SoldOut" if it.get("sold") else "InStock"),
                            "url": f"{page_url}#{it['slug']}",
                            "seller": {"@type": "Organization", "name": "Moychay Phuket"}}}
         prod["image"] = [f"https://teaphuket.com/img/antiques/{it['slug']}-{k}-1200.webp" for k in range(1, min(it["photos"], 3) + 1)]
@@ -203,7 +215,7 @@ PAGE = dict(
         desc="Antiques from the Moychay Phuket tea house in Bang Tao: calligraphy scrolls, jade bracelets, Chinese and Japanese ceramics. Buy in person or with delivery.",
         crumb="Antiques", h1="Antiques from our tea house",
         lead="Scrolls, jade, old teaware and things that live in our tea house on Boat Avenue. Each piece is one of a kind. Come and see it in person or message us to reserve it and arrange delivery.",
-        cta="Ask on WhatsApp", ask="Ask about this item on WhatsApp", swipe="Swipe for more photos →",
+        cta="Ask on WhatsApp", ask="Ask about this item on WhatsApp", ask_sold="Ask about similar pieces on WhatsApp", swipe="Swipe for more photos →",
         story="Read the story of this piece",
         wa_text="Hi! I'd like to ask about the antiques on teaphuket.com",
         toc_label="Sections",
@@ -220,7 +232,7 @@ PAGE = dict(
         desc="Антиквариат из чайной Moychay Phuket на Бангтао: каллиграфические свитки, нефритовые браслеты, китайская и японская керамика. Купить в чайной или с доставкой.",
         crumb="Антиквариат", h1="Антиквариат из нашей чайной",
         lead="Свитки, нефрит, старая чайная посуда и вещи, которые живут в нашей чайной на Boat Avenue. Каждый предмет – в единственном экземпляре. Приходите посмотреть вживую или напишите нам, чтобы отложить предмет и договориться о доставке.",
-        cta="Написать в Telegram", ask="Спросить о предмете в Telegram", swipe="Листайте, чтобы увидеть больше →",
+        cta="Написать в Telegram", ask="Спросить о предмете в Telegram", ask_sold="Спросить о похожих предметах в Telegram", swipe="Листайте, чтобы увидеть больше →",
         story="Читать историю предмета",
         wa_text="",
         toc_label="Разделы",
