@@ -49,4 +49,4 @@ In Chinese tradition two dragons are yin and yang, movement and stillness, sky a
 
 Come to Moychay Phuket on the 2nd floor of Boat Avenue, Bang Tao, open daily 11:00–22:00. The tea master will take out both bracelets and let you feel the segments move in your palm.
 
-The price is 5940 ฿ per bracelet, and two are available. You pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) to reserve a bracelet or ask for more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).
+The price is 5940฿ per bracelet, and two are available. You pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) to reserve a bracelet or ask for more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).

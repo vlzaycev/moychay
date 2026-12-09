@@ -37,4 +37,4 @@ We hear this question from almost everyone who walks past. You can. But it is no
 
 The hibachi with its hanger and kettle stands at the entrance of Moychay Phuket on the 2nd floor of Boat Avenue, Bang Tao, open daily 11:00–22:00. Come closer and look at the texture of the metal – in person it says more than any photo.
 
-The hibachi with hanger and the kettle are sold together for 70000 ฿. You pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) to reserve the set or ask for more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).
+The hibachi with hanger and the kettle are sold together for 70000฿. You pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) to reserve the set or ask for more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).

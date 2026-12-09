@@ -43,4 +43,4 @@ You don't choose it with your eyes alone. First you want to touch it, and only t
 
 Come to Moychay Phuket on the 2nd floor of Boat Avenue, Bang Tao, open daily 11:00–22:00. The tea master will show you the chawan and its front with the white bird.
 
-The price is 3000 ฿. You pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) to reserve the bowl or ask for more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).
+The price is 3000฿. You pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) to reserve the bowl or ask for more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).

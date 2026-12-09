@@ -30,9 +30,9 @@ ARROW = '<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>'
 
 
 def price(item, lang):
-    """'100,000 ฿' / '$2,300' – with a note for sets."""
-    n = str(item["price"])   # no thousands separators: 2000 ฿, $2300
-    return f"${n}" if item["currency"] == "USD" else f"{n} ฿"
+    """'100000฿' / '$2300' – house style, no space before ฿ (as commerce.thb)."""
+    n = str(item["price"])   # no thousands separators: 2000฿, $2300
+    return f"${n}" if item["currency"] == "USD" else f"{n}฿"
 
 
 def plain(s):

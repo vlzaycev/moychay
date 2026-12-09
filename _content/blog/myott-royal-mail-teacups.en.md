@@ -12,7 +12,7 @@ image_alt: Myott Royal Mail cup and saucer with a mail coach on a shelf at Moych
 category: antiques
 related_pages: [antiques, tea, contact]
 seo_title: Vintage Myott Royal Mail Teacups | Moychay Phuket
-seo_description: Vintage English Myott Royal Mail cups and saucers with mail coach scenes at our tea house in Phuket. 500 ฿ per pair or 1200 ฿ for all three.
+seo_description: Vintage English Myott Royal Mail cups and saucers with mail coach scenes at our tea house in Phuket. 500฿ per pair or 1200฿ for all three.
 status: published
 verify: []
 photos: []
@@ -45,4 +45,4 @@ These pairs first stood in an English sideboard. Then they probably moved to ano
 
 Come to Moychay Phuket on the 2nd floor of Boat Avenue, Bang Tao, open daily 11:00–22:00. Turn the cups in your hands and look at the coach, the horses and the road.
 
-One pair costs 500 ฿, all three pairs 1200 ฿. You pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) to reserve them or ask for more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).
+One pair costs 500฿, all three pairs 1200฿. You pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) to reserve them or ask for more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).

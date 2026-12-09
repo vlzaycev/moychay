@@ -392,3 +392,9 @@ test('antiques: item articles show the item card, and the catalogue links back t
   }
   assert.ok(n >= 2, 'antique articles found');
 });
+
+test('prices: house style 2000฿ – no space before the baht sign on any page', () => {
+  const files = execFileSync('git', ['ls-files', '*.html', '_content/*.md', '_content/*.json'], { cwd: ROOT }).toString().trim().split('\n')
+    .filter(f => !f.startsWith('_qa/') && !f.startsWith('_build/'));
+  for (const f of files) assert.doesNotMatch(read(f), /\d(?:\s|&nbsp;| )+฿/, f);
+});

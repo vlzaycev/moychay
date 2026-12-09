@@ -12,7 +12,7 @@ image_alt: Relief plate with the Seven Lucky Gods of Japan at Moychay Phuket
 category: antiques
 related_pages: [antiques, ceremonies, contact]
 seo_title: Seven Lucky Gods Plate – Japanese Relief | Moychay Phuket
-seo_description: A relief plate with Japan's Seven Lucky Gods, the Shichifukujin, at our tea house in Phuket: who is who on the plate. Price 1500 ฿.
+seo_description: A relief plate with Japan's Seven Lucky Gods, the Shichifukujin, at our tea house in Phuket: who is who on the plate. Price 1500฿.
 status: published
 verify: []
 photos: []
@@ -45,4 +45,4 @@ We bought the plate without bargaining and hung it in the tea house. Now the Sev
 
 The plate hangs at Moychay Phuket on the 2nd floor of Boat Avenue, Bang Tao, open daily 11:00–22:00. Come for tea and try to recognise all seven.
 
-We had not planned to sell the plate, but in our tea house every piece finds its owner sooner or later. The price is 1500 ฿; you pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) to reserve it or ask for more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).
+We had not planned to sell the plate, but in our tea house every piece finds its owner sooner or later. The price is 1500฿; you pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) to reserve it or ask for more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).

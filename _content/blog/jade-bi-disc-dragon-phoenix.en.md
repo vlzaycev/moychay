@@ -12,7 +12,7 @@ image_alt: Carved jade Bi disc with the Double Happiness character in a red fram
 category: antiques
 related_pages: [antiques, ceremonies, contact]
 seo_title: Jade Bi Disc with Dragon and Phoenix | Moychay Phuket
-seo_description: A jade Bi disc from Chiang Mai at our tea house in Phuket: a symbol of heaven with dragon, phoenix and Double Happiness. A wedding gift for 2000 ฿.
+seo_description: A jade Bi disc from Chiang Mai at our tea house in Phuket: a symbol of heaven with dragon, phoenix and Double Happiness. A wedding gift for 2000฿.
 status: published
 verify: []
 photos: []
@@ -52,4 +52,4 @@ The Bi disc makes a beautiful gift for a wedding or an anniversary, or simply fo
 
 Come to Moychay Phuket on the 2nd floor of Boat Avenue, Bang Tao, open daily 11:00–22:00. The tea master will show you the disc and let you hold it.
 
-The disc costs 2000 ฿ and comes with its stand. You pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) to reserve it or ask for more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).
+The disc costs 2000฿ and comes with its stand. You pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) to reserve it or ask for more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).

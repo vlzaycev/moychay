@@ -12,7 +12,7 @@ image_alt: Golden lacquer screen with a Song dynasty city scene at Moychay Phuke
 category: antiques
 related_pages: [antiques, ceremonies, contact]
 seo_title: Qingming Festival Golden Lacquer Screen | Moychay Phuket
-seo_description: A golden lacquer screen with a version of «Along the River During the Qingming Festival» at our tea house in Phuket: what it shows. Price 100000 ฿.
+seo_description: A golden lacquer screen with a version of «Along the River During the Qingming Festival» at our tea house in Phuket: what it shows. Price 100000฿.
 status: published
 verify: []
 photos: []
@@ -48,4 +48,4 @@ Try to find the boatman who is about to hit the pier. When you do, you will prob
 
 The screen stands at Moychay Phuket on the 2nd floor of Boat Avenue, Bang Tao, open daily 11:00–22:00. It is best enjoyed slowly, over tea: every time you look you find a scene you had not noticed before.
 
-The screen costs 100000 ฿. You pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) for details or more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).
+The screen costs 100000฿. You pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) for details or more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).

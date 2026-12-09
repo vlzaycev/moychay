@@ -12,7 +12,7 @@ image_alt: Purple fluorite crystal held in two hands at Moychay Phuket
 category: antiques
 related_pages: [antiques, tea, contact]
 seo_title: Purple Fluorite from the Altai – Tea House Guardian | Moychay Phuket
-seo_description: A purple fluorite crystal from the Altai on the tea table of Moychay Phuket: the stone and the tea house legend. Available to buy for 3500 ฿.
+seo_description: A purple fluorite crystal from the Altai on the tea table of Moychay Phuket: the stone and the tea house legend. Available to buy for 3500฿.
 status: published
 verify: []
 photos: []
@@ -45,4 +45,4 @@ Of course this is not magic. It is just that next to a stone like this you want 
 
 The fluorite stands on the tea table at Moychay Phuket on the 2nd floor of Boat Avenue, Bang Tao, open daily 11:00–22:00. Hold it in your hands over a cup of tea and feel the weight of the stone.
 
-The crystal is for sale at 3500 ฿: you pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) to reserve it or ask for more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).
+The crystal is for sale at 3500฿: you pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) to reserve it or ask for more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).

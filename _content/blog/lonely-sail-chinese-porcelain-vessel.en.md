@@ -50,4 +50,4 @@ The exact date and workshop would need an expert appraisal. The piece brings tog
 
 Come to Moychay Phuket on the 2nd floor of Boat Avenue, Bang Tao, open daily 11:00–22:00. The tea master will show you the vessel and Li Bai's lines on it.
 
-The price is 2000 ฿. You pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) to reserve the vessel or ask for more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).
+The price is 2000฿. You pay at the tea house or as agreed, and we can arrange delivery. Message us on [WhatsApp](https://wa.me/66817959110) to reserve the vessel or ask for more photos. More pieces from our collection are in the [antiques catalogue](/antiques/).
