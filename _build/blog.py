@@ -134,7 +134,7 @@ def antique_card(slug, ctx):
     alt = T.get("alt") or AQ.plain(T["name"])
     note = f'<p class="art-aq-note">{T["note"]}</p>' if T.get("note") else ""
     size = f'<p class="art-aq-note">{T["size"]}</p>' if T.get("size") else ""
-    many = item.get("photos", 0) + (1 if item.get("video") else 0) > 1
+    many = item.get("photos", 0) > 1
     hint = f'<p class="aq-count" aria-hidden="true">{AQ.PAGE[lang]["swipe"]}</p>' if many else ""
     cat = "Смотреть в каталоге антиквариата" if lang == "ru" else "See it in our antiques catalogue"
     ev, icon = ("telegram", "i-tg") if lang == "ru" else ("whatsapp", "i-wa")

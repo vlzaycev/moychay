@@ -4,7 +4,7 @@ A catalogue, not a shop: prices in THB or USD, no online payment. Guests buy at 
 EN buttons go to WhatsApp (with the item named in the message), RU buttons go to Telegram.
 
 Data: _content/antiques/items.json (one entry per item, texts EN/RU, price, media).
-Media: img/antiques/<slug>-<n>-600.webp / -1200.webp, video img/antiques/<slug>.mp4 with poster <slug>-poster.webp.
+Media: img/antiques/<slug>-<n>-600.webp / -1200.webp (4:5); "shots" says what each photo shows, for its alt text.
 "show": false keeps an item off the site (e.g. until the owner confirms it is for sale).
 """
 import json
@@ -46,19 +46,39 @@ def msg_url(item, lang):
     return f"{WA}?text={quote('Hi! I am interested in the antique item: ' + plain(T['name']) + ' (' + price(item, 'en') + ')')}"
 
 
+SHOTS = {
+    "overall": dict(en="general view", ru="общий вид"),
+    "medium": dict(en="closer view", ru="крупнее"),
+    "details": dict(en="detail", ru="деталь"),
+    "scale": dict(en="in hands, for scale", ru="в руках, для масштаба"),
+    "interior": dict(en="in the interior", ru="в интерьере"),
+}
+
+
+def photo_alts(item, lang, alt):
+    """One alt per photo: the item's alt plus what this shot shows, unique within the item."""
+    shots = item.get("shots") or []
+    out, seen = [], {}
+    for k in range(item.get("photos", 0)):
+        sh = shots[k] if k < len(shots) else None
+        if not sh:
+            out.append(alt if k == 0 else f"{alt} – {k + 1}")
+            continue
+        label = SHOTS[sh][lang]
+        seen[label] = seen.get(label, 0) + 1
+        out.append(f"{alt} – {label}" + (f" {seen[label]}" if seen[label] > 1 else ""))
+    return out
+
+
 def media(item, lang, alt):
     slug = item["slug"]
     figs = []
-    for k in range(1, item.get("photos", 0) + 1):
+    for k, a in enumerate(photo_alts(item, lang, alt), 1):
         load = 'loading="lazy" ' if k > 1 or not item.get("_first") else ""
         figs.append(f'<li><img src="{{{{root}}}}img/antiques/{slug}-{k}-600.webp" '
                     f'srcset="{{{{root}}}}img/antiques/{slug}-{k}-600.webp 600w, {{{{root}}}}img/antiques/{slug}-{k}-1200.webp 1200w" '
                     f'sizes="(min-width:1000px) 30vw, (min-width:640px) 46vw, 92vw" {load}decoding="async" '
-                    f'width="1200" height="1500" alt="{escape(alt)}{"" if k == 1 else f" – {k}"}"></li>')
-    if item.get("video"):
-        figs.append(f'<li><video src="{{{{root}}}}img/antiques/{slug}.mp4" poster="{{{{root}}}}img/antiques/{slug}-poster.webp" '
-                    f'controls muted playsinline preload="none" width="720" height="1280" '
-                    f'aria-label="{escape(alt)} – video"></video></li>')
+                    f'width="1200" height="1500" alt="{escape(a)}"></li>')
     if not figs:
         return f'<div class="aq-none"><span>{"Фото скоро" if lang == "ru" else "Photos coming soon"}</span></div>'
     return f'<ul class="aq-media" tabindex="0" aria-label="{escape(alt)}">{"".join(figs)}</ul>'
@@ -90,7 +110,7 @@ def card(item, L, P):
     label = P["ask"]
     st = story(item["slug"], lang)
     st = f'<p class="aq-story"><a href="{L["lp"]}blog/{st}/">{P["story"]}</a></p>' if st else ""
-    many = item.get("photos", 0) + (1 if item.get("video") else 0) > 1
+    many = item.get("photos", 0) > 1
     hint = f'<p class="aq-count" aria-hidden="true">{P["swipe"] if many else ""}</p>'
     # fixed row structure (media, hint, title, price, body) – rows line up across a grid row via subgrid
     return f'''      <li class="aq-card" id="{item["slug"]}">

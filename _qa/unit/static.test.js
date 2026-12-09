@@ -362,7 +362,8 @@ test('antiques: every shown item has texts, a price and its media files', () => 
       assert.match(html, new RegExp(`id="${it.slug}"`), it.slug);
       for (let k = 1; k <= (it.photos || 0); k++)
         for (const w of [600, 1200]) assert.ok(fs.existsSync(path.join(ROOT, 'img/antiques', `${it.slug}-${k}-${w}.webp`)), `${it.slug}-${k}-${w}`);
-      if (it.video) for (const f of [it.slug + '.mp4', it.slug + '-poster.webp']) assert.ok(fs.existsSync(path.join(ROOT, 'img/antiques', f)), f);
+      if (it.shots) assert.equal(it.shots.length, it.photos, it.slug + ': one shot per photo');
+      assert.ok(!it.video, it.slug + ': no videos in the catalogue');
     }
     // EN asks on WhatsApp, RU on Telegram; no checkout
     assert.ok(html.includes(lang === 'en' ? 'https://wa.me/' : 'https://t.me/moychay_phuket'), lang);
