@@ -19,8 +19,6 @@ photos: []
 ---
 An unusual guest lives in our tea house. Not a teapot or a cup, but a jade dragon: small, pleasantly heavy and cool to the touch. Sergey Shevelev brought it back from his travels in China. The main thing to know about this dragon is that you raise it in your hand.
 
-[[antique: jade-dragon-bixie]]
-
 ## Who Bixie is
 
 The stone shows a dragon, but not the long imperial kind. This is Bixie, a squat and powerful guardian. In Chinese tradition its job is not just to look good but to guard what has been gathered: luck, wealth, whatever has already come into the home.

@@ -67,13 +67,6 @@
              "desc": "Каждое звено – резной Пи Сю, мифический страж с телом льва, который, по поверью, притягивает богатство. Глубокий тёмно-зелёный цинхайский нефрит с северо-запада Китая, между звеньями – светлые бусины. Такой браслет у нас один."}
     },
     {
-      "n": 9, "slug": "jade-dragon-bixie", "group": "jade", "price": 230, "currency": "USD", "photos": 1, "sold": true,
-      "en": {"name": "Jade dragon Bixie", "alt": "Grey-green jade Bixie dragon in the palm of a hand",
-             "desc": "A small, heavy guardian dragon in dense grey-green jade, likely from Xinjiang. Coins and a peanut are carved into its body. It has a through-hole, so it can be worn on a cord or kept in the hand to grow a soft lustre."},
-      "ru": {"name": "Нефритовый дракон Бицзе", "alt": "Нефритовый дракон Бицзе из серо-зелёного нефрита на ладони",
-             "desc": "Небольшой тяжёлый дракон-охранник из плотного серо-зелёного нефрита, скорее всего синьцзянского. На теле вырезаны монеты и арахис. Есть сквозное отверстие – его можно носить на шнурке или держать в руке, чтобы камень набирал мягкий блеск."}
-    },
-    {
       "n": 16, "slug": "bi-disc-dragon-phoenix", "group": "jade", "price": 2000, "currency": "THB", "photos": 6, "shots": ["medium", "details", "details", "scale", "overall", "interior"],
       "en": {"name": "Jade «Bi» disc with dragon and phoenix", "alt": "Carved jade Bi disc with the Double Happiness character in a red frame with a dragon and phoenix",
              "desc": "The Bi disc is an ancient symbol of heaven. In the centre is the «Double Happiness» character, framed in red with a carved dragon and phoenix meeting face to face. Such discs were once given to brides. Brought from Chiang Mai, comes with a stand."},
