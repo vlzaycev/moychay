@@ -81,13 +81,16 @@ def photo_alts(item, lang, alt):
     return out
 
 
+PHOTO_V = "?v=2"   # bump when photos are replaced or reordered under the same names: Cloudflare caches images for a month
+
+
 def media(item, lang, alt):
     slug = item["slug"]
     figs = []
     for k, a in enumerate(photo_alts(item, lang, alt), 1):
         load = 'loading="lazy" ' if k > 1 or not item.get("_first") else ""
-        figs.append(f'<li><img src="{{{{root}}}}img/antiques/{slug}-{k}-600.webp" '
-                    f'srcset="{{{{root}}}}img/antiques/{slug}-{k}-600.webp 600w, {{{{root}}}}img/antiques/{slug}-{k}-1200.webp 1200w" '
+        figs.append(f'<li><img src="{{{{root}}}}img/antiques/{slug}-{k}-600.webp{PHOTO_V}" '
+                    f'srcset="{{{{root}}}}img/antiques/{slug}-{k}-600.webp{PHOTO_V} 600w, {{{{root}}}}img/antiques/{slug}-{k}-1200.webp{PHOTO_V} 1200w" '
                     f'sizes="(min-width:1000px) 30vw, (min-width:640px) 46vw, 92vw" {load}decoding="async" '
                     f'width="1200" height="1500" alt="{escape(a)}"></li>')
     if not figs:
@@ -149,7 +152,7 @@ def jsonld(lang, page_url):
                            "availability": "https://schema.org/" + ("SoldOut" if it.get("sold") else "InStock"),
                            "url": f"{page_url}#{it['slug']}",
                            "seller": {"@type": "Organization", "name": "Moychay Phuket"}}}
-        prod["image"] = [f"https://teaphuket.com/img/antiques/{it['slug']}-{k}-1200.webp" for k in range(1, min(it["photos"], 3) + 1)]
+        prod["image"] = [f"https://teaphuket.com/img/antiques/{it['slug']}-{k}-1200.webp{PHOTO_V}" for k in range(1, min(it["photos"], 3) + 1)]
         els.append({"@type": "ListItem", "position": pos, "item": prod})
     return {"@type": "ItemList", "name": PAGE[lang]["h1"], "numberOfItems": len(els), "itemListElement": els}
 
