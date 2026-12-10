@@ -97,7 +97,7 @@ The most valuable thing to take home is a memory. A gong fu cha ceremony at Moyc
 
 ### Buddha images and antiques
 
-Taking a Buddha image or an antique out of Thailand requires a licence from the Fine Arts Department of Thailand. Apply online at nsw.finearts.go.th or at an application point, one of which is Thalang National Museum in Phuket. You'll need your passport, the receipt and photos of the piece. You can check for free in advance whether a licence is needed by emailing a photo, the material and the size to ask.nswmuseum@hotmail.com.
+Taking a Buddha image or an antique out of Thailand requires a licence from the Fine Arts Department of Thailand. Apply online at nsw.finearts.go.th or at an application point, one of which is Thalang National Museum in Phuket. You'll need your passport, the receipt and photos of the piece. You can check for free in advance whether a licence is needed by emailing a photo, the material and the size to ask.nswmuseum@hotmail.com. Only buy a Buddha image if you're sure you can take it home.
 
 ### Arriving home
 

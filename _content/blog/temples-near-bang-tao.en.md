@@ -75,6 +75,8 @@ A monument to two sisters, Thao Thep Kasattri and Thao Si Sunthon, stands on a r
 
 Taking a Buddha image or an antique out of Thailand requires a licence from the Fine Arts Department of Thailand. Applications can be made online at nsw.finearts.go.th or at application points, one of which is Thalang National Museum in Phuket. You'll need your passport, the receipt and photos of the piece. Before buying, you can ask for free whether a licence is needed by emailing a photo, the material and the size to ask.nswmuseum@hotmail.com.
 
+The main rule: only buy a Buddha image if you can take it out of the country. Find out first whether you'll get a licence, and pay only after that.
+
 Our [antiques catalogue](/antiques/) includes a Buddha with Mucalinda, a stone Ganesha and a stone pagoda lantern.
 
 [[antique: buddha-mucalinda]]

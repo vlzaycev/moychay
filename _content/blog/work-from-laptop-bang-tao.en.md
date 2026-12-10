@@ -63,9 +63,9 @@ Cafés suit lighter tasks; for long calls and deep work, a coworking space is be
 
 If you work remotely for months at a time, look into long-stay visas such as the Destination Thailand Visa (DTV). Check the conditions on an official Thai embassy website.
 
-## A tea break
+## A tea house with Wi-Fi
 
-The best break after hours at a screen is time without your phone. Moychay Phuket is a traditional Chinese tea house on the 2nd floor of Boat Avenue, one of only two tea houses of this level on the island. It's quiet, there's no loud music, and a tea master brews your tea. It's a good place for a business meeting too: conversation over tea is calmer than in a noisy café.
+Moychay Phuket is a traditional Chinese tea house on the 2nd floor of Boat Avenue, one of only two tea houses of this level on the island. It's quiet, there's no loud music and there's Wi-Fi, so you can work for a couple of hours over a pot of good oolong or pu-erh. And the best break after hours at a screen is to put your phone down while the tea master brews. It's a good place for a business meeting too: conversation over tea is calmer than in a noisy café.
 
 - **Walk-in tasting** – 300฿ plus tea by weight.
 - **Gong fu cha ceremony** – 600฿ per person, booked on [WhatsApp](https://wa.me/66817959110).
@@ -80,7 +80,7 @@ Most coworking spaces in the area are membership-based. Check with HOMA and The 
 
 ### Where can I work quietly for a couple of hours in Bang Tao?
 
-At a café near Boat Avenue, such as Bartels or Im En Ville in Porto de Phuket. Go in the morning, before it gets busy.
+At a café near Boat Avenue, such as Bartels or Im En Ville in Porto de Phuket, or at our tea house on the 2nd floor of Boat Avenue: it's quiet and there's Wi-Fi.
 
 ### Which SIM card should I get in Phuket?
 
