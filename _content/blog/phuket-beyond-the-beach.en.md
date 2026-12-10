@@ -97,4 +97,4 @@ Want to recreate a tea ceremony at home? Here is where to start.
 
 [[shop: ice-white-bowl-gold | clay-teapot-93620 | tie-guanyin-70g | wild-trees-gaba-tea-spring-2023-gaba-tea-357g-cake-thailand-tea-forest-project]]
 
-All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 2000฿, and the code MOYCHAY gives 10% off your first order.
+All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 3000฿, and the code MOYCHAY gives 10% off your first order.

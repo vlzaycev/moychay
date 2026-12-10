@@ -119,7 +119,7 @@ At Moychay Phuket on the 2nd floor of Boat Avenue, Bang Tao. We're open daily, 1
 
 ## Order online
 
-Don't want to carry it? Have it delivered. Delivery across Thailand is free on orders from 2000฿, and we ship to other countries with DHL.
+Don't want to carry it? Have it delivered. Delivery across Thailand is free on orders from 3000฿, and we ship to other countries with DHL.
 
 [[shop: tie-guanyin-70g | zhong-huo-da-hong-pao-30g | wild-trees-sheng-puerh-tea-thai-tea-forest-project-spring-2023-357g-cake | hibiscus-pressed-80-g | ice-white-bowl-gold | china-white-8-travel]]
 

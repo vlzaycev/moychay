@@ -10,8 +10,8 @@ title: Online shop and delivery (checked against phuket.moychay.asia on 17.10.20
 
 # Delivery
 
-- Free delivery across Thailand for online orders over 2000 THB (stated on the shop's home page).
-- Below 2000 THB, the delivery cost is shown at checkout. (The shop's policy page currently has contradictory numbers, so do not quote a fee.)
+- Free delivery across Thailand for online orders over 3000 THB (stated on the shop's home page).
+- Below 3000 THB, the delivery cost is shown at checkout. (The shop's policy page currently has contradictory numbers, so do not quote a fee.)
 - International shipping is available ("we ship internationally with Track and Trace"). The owner states that worldwide shipping goes with DHL.
 - Delivery times are not confirmed here: the shop shows them at checkout; orders are usually processed within 1-3 working days (shop shipping policy). Do not promise a delivery date.
 - Discount and payment terms: see the document payment-and-offers (generated from the site's settings) – it is the only source for the promo code and SBP.

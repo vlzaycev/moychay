@@ -1,7 +1,7 @@
 ---
 title: Chinese tea delivery to Krabi, Koh Samui and Koh Phangan
 slug: chinese-tea-delivery-krabi-samui-phangan
-description: How to order real Chinese and Thai tea to Krabi, Koh Samui and Koh Phangan: pu-erh, oolong, white tea, GABA, teaware. Free delivery across Thailand from 2000฿ and help choosing.
+description: How to order real Chinese and Thai tea to Krabi, Koh Samui and Koh Phangan: pu-erh, oolong, white tea, GABA, teaware. Free delivery across Thailand from 3000฿ and help choosing.
 language: en
 author: Moychay Phuket
 reviewer:
@@ -12,7 +12,7 @@ image_alt: Shelves of teaware and teapots at Moychay Phuket
 category: guide
 related_pages: [shop, tea, wholesale]
 seo_title: Chinese Tea Delivery to Krabi, Koh Samui & Koh Phangan | Moychay
-seo_description: Buy Chinese and Thai tea online with delivery to Krabi, Koh Samui and Koh Phangan: pu-erh, oolong, GABA, teaware. Free delivery across Thailand from 2000฿.
+seo_description: Buy Chinese and Thai tea online with delivery to Krabi, Koh Samui and Koh Phangan: pu-erh, oolong, GABA, teaware. Free delivery across Thailand from 3000฿.
 status: published
 verify: []
 photos: []
@@ -53,9 +53,9 @@ Phangan is an island of retreats, meditation and a slower pace. A home tea pract
 
 ## Delivery and discount
 
-- **Free delivery across Thailand** on orders from 2000฿ – the islands included.
+- **Free delivery across Thailand** on orders from 3000฿ – the islands included.
 - **10% off your first order** in the online store with the code MOYCHAY.
-- Delivery time and cost for orders under 2000฿ are shown at checkout.
+- Delivery time and cost for orders under 3000฿ are shown at checkout.
 
 ## Storing tea in the tropics
 

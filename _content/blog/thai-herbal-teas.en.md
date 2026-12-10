@@ -108,4 +108,4 @@ Avoid roselle, lemongrass, safflower and jiaogulan, and ask your doctor about th
 
 [[shop: hibiscus-pressed-80-g | herbal-tea-cake-calming-80-g | moli-maofeng-jasmine-maofeng-green-tea | thai-white-tea-spring-2024-1-bud-1-leaf-wild-tea-trees-thailand-tea-forest-project]]
 
-All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 2000฿, and the code MOYCHAY gives 10% off your first order.
+All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 3000฿, and the code MOYCHAY gives 10% off your first order.

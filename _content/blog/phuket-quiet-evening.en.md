@@ -87,4 +87,4 @@ If you enjoyed the evening, take the tea home.
 
 [[shop: tie-guanyin-70g | herbal-tea-cake-calming-80-g | foxy-shu-puer-tea-moychay-harvest-2019-pressed-in-2023 | ice-white-bowl-gold]]
 
-All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 2000฿, and the code MOYCHAY gives 10% off your first order.
+All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 3000฿, and the code MOYCHAY gives 10% off your first order.

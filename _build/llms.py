@@ -13,7 +13,7 @@ INTRO = """# Moychay Phuket
 
 - Gong fu cha ceremony: 600฿ per person, about 60 minutes plus time to relax; booking on WhatsApp https://wa.me/66817959110 (Russian: Telegram https://t.me/moychay_phuket)
 - Walk-in tasting: 300฿ plus tea by weight
-- Online shop: https://phuket.moychay.asia/ – free delivery across Thailand from 2000฿, worldwide shipping by DHL
+- Online shop: https://phuket.moychay.asia/ – free delivery across Thailand from 3000฿, worldwide shipping by DHL
 - The site is in English and Russian; Russian pages are under /ru/
 """
 

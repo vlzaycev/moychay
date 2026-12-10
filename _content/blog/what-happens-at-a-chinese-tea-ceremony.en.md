@@ -67,4 +67,4 @@ To brew gongfu cha at home you need a gaiwan or a clay teapot and small cups –
 
 [[shop: ice-white-bowl-gold | clay-teapot-93620 | 10-head-gradient-blue-pot | china-white-8-travel]]
 
-All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 2000฿, and the code MOYCHAY gives 10% off your first order.
+All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 3000฿, and the code MOYCHAY gives 10% off your first order.

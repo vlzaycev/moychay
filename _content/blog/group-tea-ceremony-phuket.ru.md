@@ -91,6 +91,6 @@ photos: []
 
 [[shop: china-white-8-travel | ice-white-bowl-gold | tie-guanyin-70g | wild-trees-sheng-puerh-tea-thai-tea-forest-project-spring-2023-357g-cake]]
 
-Все чаи и посуда – в [интернет-магазине Moychay Phuket](https://phuket.moychay.asia/). Бесплатная доставка по Таиланду при заказе от 2000฿, промокод MOYCHAY даёт 10% скидки на первый заказ.
+Все чаи и посуда – в [интернет-магазине Moychay Phuket](https://phuket.moychay.asia/). Бесплатная доставка по Таиланду при заказе от 3000฿, промокод MOYCHAY даёт 10% скидки на первый заказ.
 
 > Оплатить можно в тайских батах, а в рублях – через СБП: в чайной на Boat Avenue и при заказе через [Telegram](https://t.me/moychay_phuket). В интернет-магазине оплата в батах.

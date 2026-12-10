@@ -71,4 +71,4 @@ Light and dark oolongs, gaiwans and clay teapots are in our store: [all oolongs]
 
 [[shop: tie-guanyin-70g | zhangping-shuixian-oolong-tea-36g | zhong-huo-da-hong-pao-30g | high-mountain-dancong-mi-lan-xiang | ice-white-bowl-gold | clay-teapot-93620]]
 
-All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 2000฿, and the code MOYCHAY gives 10% off your first order.
+All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 3000฿, and the code MOYCHAY gives 10% off your first order.

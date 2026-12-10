@@ -64,6 +64,6 @@ Sheng vs shou pu-erh: what's the difference?
 
 ## Buy tea online
 Explore Chinese tea, teaware and accessories at the official Moychay Phuket online store.
-Delivery across Thailand is free on orders from 2000฿. International orders are shipped via DHL.
+Delivery across Thailand is free on orders from 3000฿. International orders are shipped via DHL.
 Get 10% off your first order with code MOYCHAY.
 Shop tea online

@@ -123,7 +123,7 @@ photos: []
 
 ## Заказать онлайн
 
-Если не хочется везти – закажите с доставкой. По Таиланду доставляем бесплатно при заказе от 2000฿, в другие страны отправляем через DHL.
+Если не хочется везти – закажите с доставкой. По Таиланду доставляем бесплатно при заказе от 3000฿, в другие страны отправляем через DHL.
 
 [[shop: tie-guanyin-70g | zhong-huo-da-hong-pao-30g | wild-trees-sheng-puerh-tea-thai-tea-forest-project-spring-2023-357g-cake | hibiscus-pressed-80-g | ice-white-bowl-gold | china-white-8-travel]]
 

@@ -63,4 +63,4 @@ Order sheng and shu online: [sheng pu-erh](https://phuket.moychay.asia/collectio
 
 [[shop: under-the-stars-sheng-puer-moychay-harvest-2022-pressed-in-2023 | youle-mountain-raw-puer-tea-moychay-harvest-2022-pressed-in-2023-100g | foxy-shu-puer-tea-moychay-harvest-2019-pressed-in-2023 | gongfu-shu-cha-moychay-harvest-2019-pressed-in-2023]]
 
-All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 2000฿, and the code MOYCHAY gives 10% off your first order.
+All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 3000฿, and the code MOYCHAY gives 10% off your first order.

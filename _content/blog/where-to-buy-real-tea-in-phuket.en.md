@@ -62,7 +62,7 @@ If you want to brew at home, the shelves hold clay teapots, gaiwans, cups and an
 
 ## If you live far from Bangtao
 
-Tea, teaware and accessories are available in the [Moychay Phuket online store](https://phuket.moychay.asia/). Delivery across Thailand is free on orders from 2000฿, and international orders are shipped via DHL. The code MOYCHAY gives 10% off your first order.
+Tea, teaware and accessories are available in the [Moychay Phuket online store](https://phuket.moychay.asia/). Delivery across Thailand is free on orders from 3000฿, and international orders are shipped via DHL. The code MOYCHAY gives 10% off your first order.
 
 ## A tip for your first visit
 

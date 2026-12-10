@@ -7,7 +7,7 @@ discount size and its conditions are confirmed, then rebuild (python3 _build/bui
 """
 
 SHOP_URL = "https://phuket.moychay.asia/"
-FREE_SHIPPING_THB = 2000              # free delivery across Thailand from this order total (online shop)
+FREE_SHIPPING_THB = 3000              # free delivery across Thailand from this order total (online shop)
 WORLDWIDE_DHL = True                  # worldwide shipping with DHL (owner)
 
 PROMO_CODE = "MOYCHAY"

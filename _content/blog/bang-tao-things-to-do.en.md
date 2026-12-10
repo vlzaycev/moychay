@@ -129,4 +129,4 @@ Liked the tea in Bang Tao? Have it delivered anywhere in Thailand.
 
 [[shop: wild-trees-sheng-puerh-tea-thai-tea-forest-project-spring-2023-357g-cake | tie-guanyin-70g | foxy-shu-puer-tea-moychay-harvest-2019-pressed-in-2023 | china-white-8-travel]]
 
-All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 2000฿, and the code MOYCHAY gives 10% off your first order.
+All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 3000฿, and the code MOYCHAY gives 10% off your first order.

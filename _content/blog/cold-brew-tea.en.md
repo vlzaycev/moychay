@@ -102,4 +102,4 @@ Teas that open up beautifully in cold water.
 
 [[shop: yunnan-baihao-yinzhen-20g | moli-maofeng-jasmine-maofeng-green-tea | tie-guanyin-70g | moychay-mihuan-qilan-gaba-28-hours-vacuum-fermentation | hibiscus-pressed-80-g | yunnan-bilochun-green-tea-70g]]
 
-All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 2000฿, and the code MOYCHAY gives 10% off your first order.
+All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 3000฿, and the code MOYCHAY gives 10% off your first order.

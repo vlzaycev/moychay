@@ -90,4 +90,4 @@ Either of the big operators, AIS or True. SIM cards are registered with your pas
 
 [[shop: china-white-8-travel | ice-white-bowl-gold | tie-guanyin-70g | moli-maofeng-jasmine-maofeng-green-tea]]
 
-All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 2000฿, and the code MOYCHAY gives 10% off your first order.
+All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 3000฿, and the code MOYCHAY gives 10% off your first order.

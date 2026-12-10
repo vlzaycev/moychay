@@ -91,4 +91,4 @@ A gift for the birthday person or the team – tea and teaware from our store.
 
 [[shop: china-white-8-travel | ice-white-bowl-gold | tie-guanyin-70g | wild-trees-sheng-puerh-tea-thai-tea-forest-project-spring-2023-357g-cake]]
 
-All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 2000฿, and the code MOYCHAY gives 10% off your first order.
+All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 3000฿, and the code MOYCHAY gives 10% off your first order.

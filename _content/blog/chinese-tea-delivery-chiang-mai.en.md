@@ -1,7 +1,7 @@
 ---
 title: Chinese tea delivery to Chiang Mai
 slug: chinese-tea-delivery-chiang-mai
-description: How to order Chinese tea to Chiang Mai: pu-erh, oolong, white and red tea, teaware. Free delivery across Thailand from 2000฿ and help choosing.
+description: How to order Chinese tea to Chiang Mai: pu-erh, oolong, white and red tea, teaware. Free delivery across Thailand from 3000฿ and help choosing.
 language: en
 author: Moychay Phuket
 reviewer:
@@ -12,7 +12,7 @@ image_alt: Teaware sets at Moychay
 category: guide
 related_pages: [shop, tea, wholesale]
 seo_title: Chinese Tea Delivery to Chiang Mai – Pu-erh, Oolong | Moychay
-seo_description: Buy Chinese tea online with delivery to Chiang Mai: pu-erh, oolong, white and red tea, teaware. Free delivery across Thailand from 2000฿, 10% off your first order.
+seo_description: Buy Chinese tea online with delivery to Chiang Mai: pu-erh, oolong, white and red tea, teaware. Free delivery across Thailand from 3000฿, 10% off your first order.
 status: published
 verify: []
 photos: []
@@ -41,9 +41,9 @@ Moychay Phuket is a tea house on Boat Avenue in Bangtao, Phuket, and part of the
 
 ## Delivery and discount
 
-- **Free delivery across Thailand** on orders from 2000฿.
+- **Free delivery across Thailand** on orders from 3000฿.
 - **10% off your first order** in the online store with the code MOYCHAY.
-- Delivery time and cost for orders under 2000฿ are shown at checkout.
+- Delivery time and cost for orders under 3000฿ are shown at checkout.
 
 ## Storing tea in the north
 

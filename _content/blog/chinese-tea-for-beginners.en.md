@@ -93,4 +93,4 @@ A starter kit: a few teas from different families and a gaiwan.
 
 [[shop: tie-guanyin-70g | wild-trees-red-tea-thailand-tea-forest-project-spring-2023 | foxy-shu-puer-tea-moychay-harvest-2019-pressed-in-2023 | zhong-huo-da-hong-pao-30g | yunnan-baihao-yinzhen-20g | ice-white-bowl-gold]]
 
-All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 2000฿, and the code MOYCHAY gives 10% off your first order.
+All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 3000฿, and the code MOYCHAY gives 10% off your first order.

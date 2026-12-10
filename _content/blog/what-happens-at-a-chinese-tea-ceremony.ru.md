@@ -67,6 +67,6 @@ photos: [Крупный план: чайный мастер наливает ч�
 
 [[shop: ice-white-bowl-gold | clay-teapot-93620 | 10-head-gradient-blue-pot | china-white-8-travel]]
 
-Все чаи и посуда – в [интернет-магазине Moychay Phuket](https://phuket.moychay.asia/). Бесплатная доставка по Таиланду при заказе от 2000฿, промокод MOYCHAY даёт 10% скидки на первый заказ.
+Все чаи и посуда – в [интернет-магазине Moychay Phuket](https://phuket.moychay.asia/). Бесплатная доставка по Таиланду при заказе от 3000฿, промокод MOYCHAY даёт 10% скидки на первый заказ.
 
 > Оплатить можно в тайских батах, а в рублях – через СБП: в чайной на Boat Avenue и при заказе через [Telegram](https://t.me/moychay_phuket). В интернет-магазине оплата в батах.

@@ -108,4 +108,4 @@ No. Shoulders and knees must be covered, and Wat Cherngtalay is strict about it.
 
 [[shop: yunnan-baihao-yinzhen-20g | tie-guanyin-70g | under-the-stars-sheng-puer-moychay-harvest-2022-pressed-in-2023 | herbal-tea-cake-calming-80-g]]
 
-All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 2000฿, and the code MOYCHAY gives 10% off your first order.
+All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 3000฿, and the code MOYCHAY gives 10% off your first order.

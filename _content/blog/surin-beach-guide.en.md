@@ -95,4 +95,4 @@ Staying at a villa in Surin? Tea can be delivered straight there.
 
 [[shop: tie-guanyin-70g | wild-trees-red-tea-thailand-tea-forest-project-spring-2023 | yunnan-baihao-yinzhen-20g | china-white-8-travel]]
 
-All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 2000฿, and the code MOYCHAY gives 10% off your first order.
+All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 3000฿, and the code MOYCHAY gives 10% off your first order.

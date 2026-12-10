@@ -90,7 +90,7 @@ Book on [WhatsApp](https://wa.me/66817959110). More about the formats in [tea ce
 
 ### Can I send a gift to another city in Thailand?
 
-Yes. Tea and teaware from the online store are delivered anywhere in Thailand, free on orders from 2000฿. We ship to other countries with DHL.
+Yes. Tea and teaware from the online store are delivered anywhere in Thailand, free on orders from 3000฿. We ship to other countries with DHL.
 
 ### How much does a good tea gift cost?
 
@@ -104,4 +104,4 @@ At Moychay Phuket on the 2nd floor of Boat Avenue, Bang Tao. We are open daily, 
 
 [[shop: zhong-huo-da-hong-pao-30g | tie-guanyin-70g | yunnan-baihao-yinzhen-20g | ice-white-bowl-gold | clay-teapot-93620 | china-white-8-travel]]
 
-All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 2000฿, and the code MOYCHAY gives 10% off your first order.
+All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 3000฿, and the code MOYCHAY gives 10% off your first order.

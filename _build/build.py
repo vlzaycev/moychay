@@ -296,7 +296,7 @@ EN = dict(
         ("Do I need to know anything about tea?", "No. Most guests are trying a tea ceremony for the first time."),
         ("Can I really buy the antiques on the shelves?", "Yes – it's a real collection for sale, not decoration."),
         ("Is there parking?", "Yes, on site at Boat Avenue."),
-        ("Do you deliver outside Phuket?", f"Yes. Online orders over 2000฿ are delivered free anywhere in Thailand, and we ship worldwide with DHL. Order in our online shop – {CM.promo_phrase('en')} – or message us."),
+        ("Do you deliver outside Phuket?", f"Yes. Online orders over 3000฿ are delivered free anywhere in Thailand, and we ship worldwide with DHL. Order in our online shop – {CM.promo_phrase('en')} – or message us."),
         ("Do you have anything besides tea?", "Yes – non-alcoholic matcha drinks and kombucha, to stay or to go."),
     ]),
     footer_icons=footer([
@@ -427,7 +427,7 @@ RU = dict(
         ("Нужно ли разбираться в чае?", "Нет. Большинство гостей пробуют чайную церемонию впервые."),
         ("Можно ли купить антиквариат с полок?", "Да, это настоящая коллекция, её можно купить."),
         ("Есть ли парковка?", "Да, на месте, на Boat Avenue."),
-        ("Доставляете за пределы Пхукета?", f"Да. Онлайн-заказы от 2000฿ доставляем по Таиланду бесплатно, по всему миру отправляем через DHL. Заказать можно в интернет-магазине – {CM.promo_phrase('ru')} – или написать нам."),
+        ("Доставляете за пределы Пхукета?", f"Да. Онлайн-заказы от 3000฿ доставляем по Таиланду бесплатно, по всему миру отправляем через DHL. Заказать можно в интернет-магазине – {CM.promo_phrase('ru')} – или написать нам."),
         ("Есть что-то кроме чая?", "Да – безалкогольные напитки на матче и комбуча, можно остаться или взять с собой."),
     ]),
     footer_icons=footer([

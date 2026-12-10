@@ -72,4 +72,4 @@ You can also choose a gift online: pressed teas, teaware and [tea sets](https://
 
 [[shop: fuding-lao-bai-cha-moychay-collection-aged-shou-mei-white-tea-from-fuding-fujian-province-2016-357g-cake | wild-trees-gaba-tea-spring-2023-gaba-tea-357g-cake-thailand-tea-forest-project | 10-head-gradient-blue-pot | china-white-8-travel]]
 
-All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 2000฿, international orders ship via DHL, and the code MOYCHAY gives 10% off your first order.
+All our teas and teaware are in the [Moychay Phuket online store](https://phuket.moychay.asia/). Free delivery across Thailand on orders from 3000฿, international orders ship via DHL, and the code MOYCHAY gives 10% off your first order.

@@ -108,6 +108,6 @@ photos: []
 
 [[shop: hibiscus-pressed-80-g | herbal-tea-cake-calming-80-g | moli-maofeng-jasmine-maofeng-green-tea | thai-white-tea-spring-2024-1-bud-1-leaf-wild-tea-trees-thailand-tea-forest-project]]
 
-Все чаи и посуда – в [интернет-магазине Moychay Phuket](https://phuket.moychay.asia/). Бесплатная доставка по Таиланду при заказе от 2000฿, промокод MOYCHAY даёт 10% скидки на первый заказ.
+Все чаи и посуда – в [интернет-магазине Moychay Phuket](https://phuket.moychay.asia/). Бесплатная доставка по Таиланду при заказе от 3000฿, промокод MOYCHAY даёт 10% скидки на первый заказ.
 
 > Оплатить можно в тайских батах, а в рублях – через СБП: в чайной на Boat Avenue и при заказе через [Telegram](https://t.me/moychay_phuket). В интернет-магазине оплата в батах.

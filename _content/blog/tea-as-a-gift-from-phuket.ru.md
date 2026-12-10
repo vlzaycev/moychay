@@ -73,6 +73,6 @@ Moychay Phuket находится на втором этаже Boat Avenue на 
 
 [[shop: fuding-lao-bai-cha-moychay-collection-aged-shou-mei-white-tea-from-fuding-fujian-province-2016-357g-cake | wild-trees-gaba-tea-spring-2023-gaba-tea-357g-cake-thailand-tea-forest-project | 10-head-gradient-blue-pot | china-white-8-travel]]
 
-Все чаи и посуда – в [интернет-магазине Moychay Phuket](https://phuket.moychay.asia/). Бесплатная доставка по Таиланду при заказе от 2000฿, за границу – через DHL, промокод MOYCHAY даёт 10% скидки на первый заказ.
+Все чаи и посуда – в [интернет-магазине Moychay Phuket](https://phuket.moychay.asia/). Бесплатная доставка по Таиланду при заказе от 3000฿, за границу – через DHL, промокод MOYCHAY даёт 10% скидки на первый заказ.
 
 > Оплатить можно в тайских батах, а в рублях – через СБП: в чайной на Boat Avenue и при заказе через [Telegram](https://t.me/moychay_phuket). В интернет-магазине оплата в батах.

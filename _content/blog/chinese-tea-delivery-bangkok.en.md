@@ -1,7 +1,7 @@
 ---
 title: Chinese tea delivery to Bangkok
 slug: chinese-tea-delivery-bangkok
-description: How to order real Chinese tea to Bangkok: pu-erh, oolong, white and red tea, teaware. Free delivery across Thailand from 2000฿, help choosing and payment options.
+description: How to order real Chinese tea to Bangkok: pu-erh, oolong, white and red tea, teaware. Free delivery across Thailand from 3000฿, help choosing and payment options.
 language: en
 author: Moychay Phuket
 reviewer:
@@ -12,7 +12,7 @@ image_alt: Shelves of pu-erh and loose-leaf tea at Moychay
 category: guide
 related_pages: [shop, tea, wholesale]
 seo_title: Chinese Tea Delivery to Bangkok – Pu-erh, Oolong | Moychay
-seo_description: Buy Chinese tea online with delivery to Bangkok: pu-erh, oolong, white and red tea, teaware. Free delivery across Thailand from 2000฿, 10% off your first order.
+seo_description: Buy Chinese tea online with delivery to Bangkok: pu-erh, oolong, white and red tea, teaware. Free delivery across Thailand from 3000฿, 10% off your first order.
 status: published
 verify: []
 photos: []
@@ -41,9 +41,9 @@ Not sure where to start? Read [sheng vs shou pu-erh](/blog/sheng-vs-shou-pu-erh/
 
 ## Delivery and discount
 
-- **Free delivery across Thailand** on orders from 2000฿.
+- **Free delivery across Thailand** on orders from 3000฿.
 - **10% off your first order** in the online store with the code MOYCHAY.
-- **Delivery time and cost** for orders under 2000฿ are shown at checkout.
+- **Delivery time and cost** for orders under 3000฿ are shown at checkout.
 
 ## How to choose tea without tasting it
 
