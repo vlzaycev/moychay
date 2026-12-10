@@ -1,5 +1,5 @@
 ---
-title: Что привезти с Пхукета – чай в подарок
+title: Чай в подарок с Пхукета: как выбрать и довезти
 slug: tea-as-a-gift-from-phuket
 description: Китайский чай и чайная посуда как подарок с Пхукета: что выбрать, как не купить сувенирный чай, как довезти и где выбрать на острове.
 language: ru
@@ -11,7 +11,7 @@ hero_image: interior/10_shop
 image_alt: Наборы чайной посуды в футлярах в чайной Moychay Phuket
 category: guide
 related_pages: [tea, contact, shop]
-seo_title: Что привезти с Пхукета в подарок – чай и чайная посуда | Moychay Phuket
+seo_title: Чай в подарок с Пхукета – как выбрать чай и посуду | Moychay Phuket
 seo_description: Чай в подарок с Пхукета: какой чай выбрать, чайная посуда, как довезти и где выбрать хороший листовой чай на острове.
 status: published
 verify: []

@@ -1,5 +1,5 @@
 ---
-title: What to bring home from Phuket – tea as a gift
+title: Tea as a gift from Phuket: how to choose and pack it
 slug: tea-as-a-gift-from-phuket
 description: Chinese tea and teaware as a gift from Phuket: what to choose, how to avoid souvenir tea, how to pack it and where to choose it on the island.
 language: en
@@ -11,7 +11,7 @@ hero_image: interior/10_shop
 image_alt: Teaware sets in gift cases at Moychay Phuket
 category: guide
 related_pages: [tea, contact, shop]
-seo_title: What to Bring Home from Phuket – Tea and Teaware Gifts | Moychay Phuket
+seo_title: Tea as a Gift from Phuket – Choosing Tea and Teaware | Moychay Phuket
 seo_description: Tea as a gift from Phuket: which tea to choose, teaware, how to pack it and where to find good loose-leaf tea on the island.
 status: published
 verify: []
