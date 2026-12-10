@@ -13,7 +13,7 @@ category: guide
 related_pages: [ceremonies, contact, events]
 seo_title: Bang Tao Beach, Phuket – Guide to Swimming, Sunsets and Beach Clubs | Moychay Phuket
 seo_description: Bang Tao Beach in Phuket: the parts of the beach, swimming season and red flags, sunsets, beach clubs, the Laguna lagoons and what's nearby. From a tea house on Boat Avenue.
-status: draft
+status: published
 verify: []
 photos: []
 ---

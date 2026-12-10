@@ -13,7 +13,7 @@ category: guide
 related_pages: [shop, ceremonies, contact]
 seo_title: Тайские травяные чаи – лемонграсс, пандан, каркаде, мату | Moychay Phuket
 seo_description: Тайские травяные напитки: каркаде, лемонграсс, пандан, мату, хризантема, анчан. Вкус, как пьют в Таиланде, без кофеина и с чем быть осторожнее.
-status: draft
+status: published
 verify: []
 photos: []
 ---

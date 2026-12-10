@@ -13,7 +13,7 @@ category: guide
 related_pages: [shop, ceremonies, contact]
 seo_title: Thai Herbal Teas – Lemongrass, Pandan, Roselle, Bael | Moychay Phuket
 seo_description: Thai herbal drinks: roselle, lemongrass, pandan, bael, chrysanthemum, butterfly pea. Taste, how Thais drink them, caffeine-free, and when to be careful.
-status: draft
+status: published
 verify: []
 photos: []
 ---

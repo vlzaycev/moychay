@@ -13,7 +13,7 @@ category: guide
 related_pages: [shop, antiques, ceremonies]
 seo_title: Что привезти с Пхукета – 12 идей и правила вывоза | Moychay Phuket
 seo_description: Что привезти с Пхукета: чай, анчан, ананасы, кешью, ром Chalong Bay, жемчуг, специи и антиквариат. Ручная кладь, вывоз Будды и нормы ввоза в Россию.
-status: draft
+status: published
 verify: []
 photos: []
 ---

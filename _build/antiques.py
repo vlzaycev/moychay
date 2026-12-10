@@ -102,16 +102,16 @@ _STORIES = None
 
 
 def story(slug, lang):
-    """Published blog article about this item (the one with [[antique: slug]] in its text), or None."""
+    """Published antiques-category article about this item (with [[antique: slug]] in its text), or None."""
     global _STORIES
     if _STORIES is None:
         import re
         import blog
         _STORIES = {}
-        for p in blog.load():
-            if p["published"]:
-                for s in re.findall(r"^\[\[antique:\s*(.+?)\s*\]\]", p["body"], re.M):
-                    _STORIES.setdefault((p["language"], s), p["slug"])
+        # Only an item's own story (category antiques) counts; guides that embed the card don't.
+        for p in (p for p in blog.load() if p["published"] and p.get("category") == "antiques"):
+            for s in re.findall(r"^\[\[antique:\s*(.+?)\s*\]\]", p["body"], re.M):
+                _STORIES.setdefault((p["language"], s), p["slug"])
     return _STORIES.get((lang, slug))
 
 

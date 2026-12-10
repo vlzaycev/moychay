@@ -13,7 +13,7 @@ category: guide
 related_pages: [ceremonies, contact, events]
 seo_title: Пляж Бангтао (Bang Tao Beach) на Пхукете – гид | Moychay Phuket
 seo_description: Пляж Бангтао на Пхукете: части пляжа, сезон купания и красные флаги, закаты, бич-клубы, лагуна Laguna и что рядом. Гид от чайной на Boat Avenue.
-status: draft
+status: published
 verify: []
 photos: []
 ---

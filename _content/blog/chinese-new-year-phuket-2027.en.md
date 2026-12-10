@@ -13,7 +13,7 @@ category: guide
 related_pages: [ceremonies, antiques, events]
 seo_title: Chinese New Year 2027 in Phuket – Dates and Where to Celebrate | Moychay Phuket
 seo_description: Chinese New Year in Phuket in 2027: 6 February, the Year of the Fire Goat. The Old Town festival, shrines, traditions and tea.
-status: draft
+status: published
 verify: []
 photos: []
 ---

@@ -13,7 +13,7 @@ category: guide
 related_pages: [ceremonies, antiques, events]
 seo_title: Китайский Новый год 2027 на Пхукете – даты и где отмечать | Moychay Phuket
 seo_description: Китайский Новый год на Пхукете в 2027 году: 6 февраля, год Огненной Козы. Праздник в Старом городе, святилища, традиции и чай.
-status: draft
+status: published
 verify: []
 photos: []
 ---

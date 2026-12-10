@@ -13,7 +13,7 @@ category: guide
 related_pages: [shop, ceremonies, antiques]
 seo_title: Gifts for Tea Lovers – 10 New Year Ideas | Moychay Phuket
 seo_description: New Year gifts for tea lovers: loose-leaf tea, pu-erh, a gaiwan, a clay teapot, a travel tea set, vintage teaware and a tea ceremony in Phuket.
-status: draft
+status: published
 verify: []
 photos: []
 ---

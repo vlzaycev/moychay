@@ -13,7 +13,7 @@ category: guide
 related_pages: [ceremonies, contact, events]
 seo_title: Phuket Night Markets – Bang Tao, Cherngtalay and Phuket Town | Moychay Phuket
 seo_description: Phuket night markets: the Boat Avenue Friday market, Bang Tao and Cherngtalay markets, Naka weekend market, Lard Yai, Chillva and Patong. Days, food and tips.
-status: draft
+status: published
 verify: []
 photos: []
 ---

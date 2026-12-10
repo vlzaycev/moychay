@@ -13,7 +13,7 @@ category: guide
 related_pages: [ceremonies, contact, events]
 seo_title: Рынки Пхукета – ночные рынки на Бангтао и в Пхукет-тауне | Moychay Phuket
 seo_description: Ночные рынки Пхукета: пятничный рынок на Boat Avenue, рынки Бангтао и Чернгталая, Нака, Лард Яй, Чиллва и Патонг. Дни работы, еда и советы.
-status: draft
+status: published
 verify: []
 photos: []
 ---

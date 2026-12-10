@@ -13,7 +13,7 @@ category: guide
 related_pages: [shop, ceremonies, antiques]
 seo_title: Что подарить любителю чая на Новый год – 10 идей | Moychay Phuket
 seo_description: Новогодний подарок для любителя чая: листовой чай, пуэр, гайвань, глиняный чайник, дорожный набор, винтажная посуда и чайная церемония на Пхукете.
-status: draft
+status: published
 verify: []
 photos: []
 ---

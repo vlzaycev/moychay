@@ -13,8 +13,8 @@ category: guide
 related_pages: [ceremonies, contact, events]
 seo_title: Where to Work on a Laptop in Bang Tao – Coworking and Cafés | Moychay Phuket
 seo_description: Coworking spaces and cafés for remote work in Bang Tao and Cherngtalay: HOMA, Tide and Terra, The Society, Bartels. SIM cards, sockets and etiquette.
-status: draft
-verify: [Whether the tea house has Wi-Fi and welcomes guests with laptops – this decides the tea house section]
+status: published
+verify: []
 photos: []
 ---
 Bang Tao has become a base for people who stay in Phuket for months and work remotely: villas, condos, cafés and several coworking spaces within a few minutes of each other. Our tea house is on Boat Avenue, in the middle of the area, and this is what we tell guests looking for a place to open their laptop.

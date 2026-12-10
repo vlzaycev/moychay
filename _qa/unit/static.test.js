@@ -388,7 +388,8 @@ test('antiques: item articles show the item card, and the catalogue links back t
     const page = read(`${lp}blog/${slug}/index.html`);
     assert.match(page, new RegExp(`class="art-aq"[\\s\\S]*href="/${lp}antiques/#${m[1]}"`), `${f}: card links to the catalogue`);
     assert.ok(page.includes(lang === 'ru' ? 'https://t.me/moychay_phuket' : 'https://wa.me/66817959110'), `${f}: messenger`);
-    assert.ok(read(`${lp}antiques/index.html`).includes(`href="/${lp}blog/${slug}/"`), `${f}: catalogue links to the article`);
+    if (/^category: antiques$/m.test(src))
+      assert.ok(read(`${lp}antiques/index.html`).includes(`href="/${lp}blog/${slug}/"`), `${f}: catalogue links to the article`);
   }
   assert.ok(n >= 2, 'antique articles found');
 });

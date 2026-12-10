@@ -13,8 +13,8 @@ category: guide
 related_pages: [ceremonies, antiques, contact]
 seo_title: Temples near Bang Tao, Phuket – Wat Cherngtalay and More | Moychay Phuket
 seo_description: Temples near Bang Tao: Wat Cherngtalay, Sam Ong Hu shrine, Wat Phra Thong, Wat Phra Nang Sang and the Mukarram Mosque. Distances, dress code and etiquette.
-status: draft
-verify: [Whether we are ready to help buyers of Buddha images with the export permit (the line "ask us and we'll help you get started")]
+status: published
+verify: []
 photos: []
 ---
 When people search for "Bang Tao temple" they usually mean Wat Cherngtalay, a Buddhist temple a couple of kilometres from the beach. But there is more nearby worth a visit: a Chinese shrine, a forest temple, a mosque and, a little further away in Thalang, two of the island's oldest temples. We have listed them by distance from our tea house on Boat Avenue.
@@ -75,7 +75,7 @@ A monument to two sisters, Thao Thep Kasattri and Thao Si Sunthon, stands on a r
 
 Taking a Buddha image or an antique out of Thailand requires a licence from the Fine Arts Department of Thailand. Applications can be made online at nsw.finearts.go.th or at application points, one of which is Thalang National Museum in Phuket. You'll need your passport, the receipt and photos of the piece. Before buying, you can ask for free whether a licence is needed by emailing a photo, the material and the size to ask.nswmuseum@hotmail.com.
 
-Our [antiques catalogue](/antiques/) includes a Buddha with Mucalinda, a stone Ganesha and a stone pagoda lantern. If you plan to take a Buddha home, ask us and we'll help you get started.
+Our [antiques catalogue](/antiques/) includes a Buddha with Mucalinda, a stone Ganesha and a stone pagoda lantern.
 
 [[antique: buddha-mucalinda]]
 

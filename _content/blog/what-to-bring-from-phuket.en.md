@@ -13,7 +13,7 @@ category: guide
 related_pages: [shop, antiques, ceremonies]
 seo_title: What to Bring Back from Phuket – 12 Souvenir Ideas and the Rules | Moychay Phuket
 seo_description: Phuket souvenirs worth bringing home: tea, butterfly pea, pineapples, cashews, Chalong Bay rum, pearls, spices and antiques. Hand luggage and Buddha export rules.
-status: draft
+status: published
 verify: []
 photos: []
 ---
