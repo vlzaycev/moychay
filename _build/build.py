@@ -930,5 +930,8 @@ build_blog()
 page_404()
 sitemap()
 
+import llms  # noqa: E402  (llms.txt for AI assistants, from the built pages and sitemap)
+llms.build(ROOT, SITE_URL)
+
 import assistant_kb  # noqa: E402  (knowledge for the Cha chat assistant, from the pages built above)
 assistant_kb.build(ROOT, SITE_URL)

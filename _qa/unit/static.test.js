@@ -105,6 +105,15 @@ test('inner pages: BreadcrumbList, unique titles, one h1, self canonical', () =>
   }
 });
 
+test('llms.txt lists every sitemap page; IndexNow key file matches the script', () => {
+  const llms = read('llms.txt');
+  assert.match(llms, /^# Moychay Phuket\n\n> /);
+  for (const u of read('sitemap.xml').match(/<loc>[^<]+<\/loc>/g).map(l => l.slice(5, -6)))
+    assert.ok(llms.includes(`](${u})`), 'llms.txt misses ' + u);
+  const key = read('_build/indexnow.py').match(/^KEY = "([0-9a-f]{32})"$/m)[1];
+  assert.equal(read(`${key}.txt`), key);
+});
+
 test('no secrets / tokens committed in tracked files', () => {
   const files = execFileSync('git', ['ls-files'], { cwd: ROOT }).toString().split('\n')
     .filter(f => f && !/\.(jpg|png|ico|webp)$/.test(f) && !f.startsWith('_qa/'));
