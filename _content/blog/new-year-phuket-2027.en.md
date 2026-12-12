@@ -13,8 +13,8 @@ category: guide
 related_pages: [ceremonies, shop, contact]
 seo_title: New Year's Eve in Phuket 2027 – Where to Celebrate | Moychay Phuket
 seo_description: New Year's Eve 2027 in Phuket: Patong fireworks, Bang Tao and Kamala beach clubs, gala dinners and a calm night with kids. Taxis, bookings and gifts.
-status: draft
-verify: [Tea house hours on 31 December and 1 January | What is in the gift sets at the tea house]
+status: published
+verify: []
 photos: []
 ---
 New Year's Eve in Phuket means warm sea instead of snow, fireworks over the beach and dinner under the open sky. December is the height of the dry season, so the weather is almost always on your side. We are a traditional Chinese tea house on Boat Avenue in Bang Tao, one of the two tea houses of this level on the island, and every year we see how our guests welcome the new year. Here is where to celebrate 2027 and what to plan ahead.
@@ -67,7 +67,7 @@ With children, an early dinner and the beach work best: you can watch the firewo
 After New Year's Eve you want some quiet. A tea ceremony is a good way to start the year calmly: soft light, a round table, and a tea master brewing Chinese tea and telling you about it. No alcohol and no rush.
 
 - **Moychay Phuket**, second floor of Boat Avenue, Bang Tao.
-- **We are open over the holidays** – come on 31 December and on 1 January.
+- **We are open over the holidays** – come on 31 December and on 1 January, at our usual hours from 11:00 to 22:00.
 - **Walk-in tasting** – 300฿ plus tea by weight.
 - **Gongfu cha ceremony** – 600฿ per person, 60 minutes and up to another hour to stay. Book on WhatsApp.
 
