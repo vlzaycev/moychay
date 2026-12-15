@@ -7,8 +7,8 @@ author: Moychay Phuket
 reviewer:
 published_at: 2026-12-12
 updated_at:
-hero_image: people/1_people
-image_alt: Гость чайной Moychay Phuket с чашкой чая за деревянным столом
+hero_image: people/5_people
+image_alt: Гости за длинным столом со свечами в чайной Moychay Phuket
 category: guide
 related_pages: [ceremonies, shop, contact]
 seo_title: Новый год на Пхукете 2027 – где встретить и как отметить | Moychay Phuket

@@ -7,8 +7,8 @@ author: Moychay Phuket
 reviewer:
 published_at: 2026-12-12
 updated_at:
-hero_image: people/1_people
-image_alt: A guest of Moychay Phuket with a cup of tea at a wooden table
+hero_image: people/5_people
+image_alt: Guests at a long candlelit table at Moychay Phuket tea house
 category: guide
 related_pages: [ceremonies, shop, contact]
 seo_title: New Year's Eve in Phuket 2027 – Where to Celebrate | Moychay Phuket
