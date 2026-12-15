@@ -17,7 +17,7 @@ status: published
 verify: []
 photos: []
 ---
-New Year's Eve in Phuket means warm sea instead of snow, fireworks over the beach and dinner under the open sky. December is the height of the dry season, so the weather is almost always on your side. We are a traditional Chinese tea house on Boat Avenue in Bang Tao, one of the two tea houses of this level on the island, and every year we see how our guests welcome the new year. Here is where to celebrate 2027 and what to plan ahead.
+New Year's Eve in Phuket means warm sea instead of snow, fireworks over the beach and dinner under the open sky. December is the height of the dry season, so the weather is almost always on your side. More in our guide to [Phuket in December and January](/blog/phuket-in-december-and-january/). We are a traditional Chinese tea house on Boat Avenue in Bang Tao, one of the two tea houses of this level on the island, and every year we see how our guests welcome the new year. Here is where to celebrate 2027 and what to plan ahead.
 
 ## In short
 

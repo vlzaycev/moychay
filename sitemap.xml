@@ -127,6 +127,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://teaphuket.com/privacy/"/>
   </url>
   <url>
+    <loc>https://teaphuket.com/blog/phuket-in-december-and-january/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/phuket-in-december-and-january/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://teaphuket.com/ru/blog/phuket-in-december-and-january/"/>
+  </url>
+  <url>
+    <loc>https://teaphuket.com/ru/blog/phuket-in-december-and-january/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://teaphuket.com/ru/blog/phuket-in-december-and-january/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/phuket-in-december-and-january/"/>
+  </url>
+  <url>
     <loc>https://teaphuket.com/blog/new-year-phuket-2027/</loc>
     <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/new-year-phuket-2027/"/>
@@ -692,10 +704,10 @@
   </url>
   <url>
     <loc>https://teaphuket.com/blog/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://teaphuket.com/ru/blog/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
 </urlset>
