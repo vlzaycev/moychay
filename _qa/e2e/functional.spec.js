@@ -143,7 +143,7 @@ for (const p of PAGES) {
       const h = await c.evaluate(e => e.getBoundingClientRect().height);
       // phones stack the rows; tablets (600–899) show the heading above two columns (+ the RU payment note)
       const w = page.viewportSize().width;
-      expect(h).toBeLessThan(w < 600 ? 1100 : w < 900 ? 760 : 700);
+      expect(h).toBeLessThan(w < 600 ? 1100 : w < 900 ? 800 : 740);   // full postal address + all ways to pay (23.12.2026)
     });
 
     test('tracked clicks are pushed to the GTM data layer (gtmDataLayer)', async ({ page }) => {
@@ -162,7 +162,7 @@ for (const p of PAGES) {
       expect(await f.locator('.soc a').count()).toBeGreaterThanOrEqual(2);
       const nav = await f.locator('nav.ftr-col a').evaluateAll(as => as.map(a => a.getAttribute('href')));
       const lp = p.lang === 'en' ? '/' : '/ru/';
-      expect(nav).toEqual(['ceremonies/', 'tea/', 'matcha/', 'events/', 'contact/', 'blog/', 'wholesale/', 'antiques/'].map(s => lp + s).concat('https://phuket.moychay.asia/'));
+      expect(nav).toEqual(['ceremonies/', 'tea/', 'matcha/', 'menu/', 'events/', 'contact/', 'blog/', 'wholesale/', 'antiques/'].map(s => lp + s).concat('https://phuket.moychay.asia/'));
       await expect(f.locator('.ftr-contact a[data-track="directions"]')).toHaveAttribute('href', MAPS);
       await expect(f.locator('.ftr-bottom')).toContainText('Moychay Thai Co. LTD');
       const c = f.locator('a.credit');

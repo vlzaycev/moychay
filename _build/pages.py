@@ -39,7 +39,65 @@ PARTNERS = []
 
 # ── Matcha menu: exact drinks for /matcha/. Empty = only the confirmed summary is shown. ──
 # Example item: dict(en=("Matcha latte", "…"), ru=("Матча-латте", "…"), price="250฿")
-MATCHA_MENU = []
+# Source: the printed menu of the tea house (owner, 23.12.2026). hot=True – also served hot.
+# The CBD lavender latte from that menu is left out on purpose until the owner decides (ad platforms restrict CBD).
+MATCHA_MENU = [
+    dict(en=("Matcha latte", "Milk, matcha, honey syrup, ice"), ru=("Матча-латте", "Молоко, матча, медовый сироп, лёд"), price="250฿", hot=True),
+    dict(en=("Salted caramel matcha latte", "Salted caramel sauce, a pinch of sea salt, oat milk, matcha, ice"),
+         ru=("Матча-латте с солёной карамелью", "Соус солёной карамели, щепотка морской соли, овсяное молоко, матча, лёд"), price="250฿", hot=True),
+    dict(en=("Mango matcha tonic", "Mango juice, sparkling water, matcha, ice, lime"), ru=("Манго-матча-тоник", "Сок манго, газированная вода, матча, лёд, лайм"), price="250฿", hot=False),
+    dict(en=("Cold lychee matcha tonic", "Lychee juice, sparkling water, matcha, rose petals, ice"),
+         ru=("Личи-матча-тоник на льду", "Сок личи, газированная вода, матча, лепестки роз, лёд"), price="250฿", hot=False),
+    dict(en=("Coconut matcha foam", "Coconut water, whipped cream, coconut milk, matcha, ice"),
+         ru=("Кокосовая матча", "Кокосовая вода, сливки, кокосовое молоко, матча, лёд"), price="250฿", hot=False),
+    dict(en=("Cold mate matcha", "Mate, thyme, matcha, lemon syrup, lime, mint, ice"),
+         ru=("Мате-матча на льду", "Мате, тимьян, матча, лимонный сироп, лайм, мята, лёд"), price="250฿", hot=False),
+]
+KOMBUCHA = dict(en=("Kombucha on tap", "440 ml. Brewed on white, green, yellow, oolong, red tea or pu-erh"),
+                ru=("Комбуча на разлив", "440 мл. На белом, зелёном, жёлтом, красном чае, улуне или пуэре"), price="270฿")
+SERVED = {"en": ("Hot or iced", "Iced"), "ru": ("Горячий или со льдом", "Со льдом")}
+
+
+def menu_li(name, price, text, meta=""):
+    m = f'\n          <p class="menu-m">{meta}</p>' if meta else ""
+    return f'''        <li class="menu-i"><h3>{name}</h3><p class="menu-p">{price}</p>{m}
+          <p class="menu-d">{text}</p></li>'''
+
+
+def drinks_ul(lang):
+    items = [menu_li(m[lang][0], m["price"], m[lang][1], SERVED[lang][0 if m["hot"] else 1]) for m in MATCHA_MENU]
+    items.append(menu_li(KOMBUCHA[lang][0], KOMBUCHA["price"], KOMBUCHA[lang][1]))
+    return '<ul class="menu">\n' + "\n".join(items) + "\n      </ul>"
+
+
+def menu_page(L, P, cfg):
+    """/menu/: every price of the tea house as plain text."""
+    lang = L["lang"]
+    actions = "\n".join([btn_dir(L, "menu_hero"), "        " + tlink("#drinks", P["cta2"])])
+    tea_ul = '<ul class="menu">\n' + "\n".join(menu_li(*i) for i in P["tea"]) + "\n      </ul>"
+    teas = split(P["tea_h2"], f'      <p>{P["tea_lead"]}</p>\n      ' + tea_ul + L["sbp_prices"]
+                 + '\n      <p class="more">' + tlink(L["lp"] + "ceremonies/", P["to_cer"]) + "</p>", sid="tea")
+    drinks = split(P["drinks_h2"], f'      <p>{P["drinks_lead"]}</p>\n      ' + drinks_ul(lang), "sec sand", "drinks")
+    names = ", ".join(n if i == 0 else n[:1].lower() + n[1:] for i, (n, _) in enumerate(L["tea_list"]))
+    cats = split(P["cats_h2"], f'      <p>{names}.</p>\n' + paras(P["cats"]) + '\n      <p class="more">'
+                 + tlink(L["lp"] + "tea/", P["to_tea"]) + "</p>", sid="categories")
+    visit = split(P["visit_h2"], "      " + info([(L["find_addr_l"], L["addr_full"]), (L["find_hours_l"], L["hours"]),
+                  (L["pay_l"], P["pay"])] + P["rules"]) + '\n      <div class="actions more">\n' + btn_dir(L, "menu_visit") + "\n      </div>", "sec sand", "visit")
+    return "\n\n".join([hero(L, P, actions, "interior/9_shop", P["alt_hero"]), teas, drinks, cats, visit])
+
+
+def menu_jsonld(lang, page_url, P):
+    def item(name, text, price=None):
+        d = {"@type": "MenuItem", "name": name, "description": text}
+        if price:
+            d["offers"] = {"@type": "Offer", "price": price.rstrip("฿"), "priceCurrency": "THB"}
+        return d
+    # only fixed prices become offers: the tasting is 300฿ plus tea by weight, groups are on request
+    tea_items = [item(n, t, p.split(" ")[0] if n in P["fixed"] else None) for n, p, t, *_ in P["tea"]]
+    drinks = [item(m[lang][0], m[lang][1], m["price"]) for m in MATCHA_MENU + [KOMBUCHA]]
+    return {"@type": "Menu", "@id": page_url + "#menu", "name": P["h1"], "url": page_url, "inLanguage": lang,
+            "hasMenuSection": [{"@type": "MenuSection", "name": P["tea_h2"], "hasMenuItem": tea_items},
+                               {"@type": "MenuSection", "name": P["drinks_h2"], "hasMenuItem": drinks}]}
 
 
 # Published blog articles {(lang, slug): title}; filled by build.py. Links to an article appear only once it is published.
@@ -306,10 +364,8 @@ def matcha(L, P, cfg):
     rows = list(P["drinks"])
     menu = ""
     if MATCHA_MENU:
-        lis = "\n".join(f'''        <li class="menu-i"><h3>{m[L["lang"]][0]}</h3><p class="menu-p">{m.get("price", "")}</p>
-          <p class="menu-d">{m[L["lang"]][1]}</p></li>''' for m in MATCHA_MENU)
-        menu = f'\n      <ul class="menu">\n{lis}\n      </ul>'
-    drinks = split(P["drinks_h2"], "      " + info(rows) + menu + L["sbp_prices"], sid="drinks")
+        menu = "\n      " + drinks_ul(L["lang"])
+    drinks = split(P["drinks_h2"], "      " + info(rows) + menu + L["sbp_prices"] + '\n      <p class="more">' + tlink(L["lp"] + "menu/", L["ftr_menu"]) + "</p>", sid="drinks")
     what = split(P["what_h2"], paras(P["what"]) + read_more(L, ["matcha-vs-green-tea"])
                  + f'\n      <p class="muted more">{P["biz"]} <a class="inl" href="{L["lp"]}wholesale/#supply">{P["biz_link"]}</a></p>', "sec", "about-matcha")
     stay = f'''<section class="about" id="stay">
@@ -360,8 +416,8 @@ def contact(L, P, cfg):
     q = "Moychay+Phuket,+Boat+Avenue,+Bang+Tao,+Phuket"
     rows = [(L["find_addr_l"], "Moychay Phuket<br>" + L["addr_full"]), (L["find_hours_l"], L["hours"]),
             (L["find_park_l"], L["find_park"]), (L["find_msg_l"], L["find_msgs"]),
-            (L["find_call_l"], L["find_call"].replace('data-place="find"', 'data-place="contact"')), (P["social_l"], P["social"])]
-    if L.get("pay_l"):                      # RU only: payment via SBP, next to the practical details
+            (L["find_call_l"], L["find_call"].replace('data-place="find"', 'data-place="contact"')), (P["social_l"], P["social"])] + P["rules"]
+    if L.get("pay_l"):                      # ways to pay, next to the practical details
         rows.insert(3, (L["pay_l"], L["pay"]))
     visit = f'''<section class="sec" id="find-us">
   <div class="wrap split">
@@ -473,7 +529,7 @@ def wholesale(L, P, cfg):
 import privacy as _privacy  # noqa: E402  (/privacy/ – PDPA privacy policy, texts in _build/privacy.py)
 import antiques as _antiques  # noqa: E402  (/antiques/ – collection for sale, data in _content/antiques/items.json)
 
-BUILDERS = dict(ceremonies=ceremonies, tea=tea, matcha=matcha, events=events, contact=contact, wholesale=wholesale, antiques=_antiques.builder, privacy=_privacy.builder)
+BUILDERS = dict(ceremonies=ceremonies, tea=tea, matcha=matcha, menu=menu_page, events=events, contact=contact, wholesale=wholesale, antiques=_antiques.builder, privacy=_privacy.builder)
 
 
 def _social(items):
@@ -529,7 +585,9 @@ PAGES = dict(
                 ("Booking", "Needed for the gong fu cha ceremony and group ceremonies – message us on WhatsApp. Walk-in tastings need no booking."),
                 ("Experience", "Not needed. Most guests try a tea ceremony for the first time."),
                 ("Duration and price", "Walk-in tasting – about 10 minutes, 300฿ + tea by weight. Gong fu cha – 60 minutes + up to 60 minutes to relax, 600฿ per person. Groups – price on request."),
-                ("Languages", "Thai, English and Russian"),
+                ("Languages", "Thai, English and Russian. The tea master speaks English and Russian."),
+                ("Payment", "Cash, bank cards, PromptPay, TrueMoney and UnionPay"),
+                ("Children and pets", "Welcome"),
             ],
             to_events="Tea events this week",
             cmp_h2="Which format to choose",
@@ -581,7 +639,9 @@ PAGES = dict(
                 ("Запись", "Нужна на церемонию гунфу ча и групповые церемонии – напишите нам в Telegram. На дегустацию записываться не нужно."),
                 ("Опыт", "Не нужен. Большинство гостей пробуют чайную церемонию впервые."),
                 ("Длительность и цена", "Дегустация – около 10 минут, 300฿ + чай по весу. Гунфу ча – 60 минут + до 60 минут отдыха, 600฿ с человека. Группы – цена по запросу."),
-                ("Языки", "Тайский, английский и русский"),
+                ("Языки", "Тайский, английский и русский. Чайный мастер говорит по-русски и по-английски."),
+                ("Оплата", "Наличные, банковские карты, PromptPay, TrueMoney и UnionPay"),
+                ("Дети и питомцы", "Можно"),
             ],
             to_events="Чайные мероприятия на неделе",
             cmp_h2="Какой формат выбрать",
@@ -668,7 +728,7 @@ PAGES = dict(
     matcha=dict(
         en=dict(
             title="Matcha in Phuket – Matcha Tea &amp; Drinks | Moychay Phuket",
-            desc="Matcha lattes and matcha tonics at Moychay Phuket on Boat Avenue, Bangtao. Non-alcoholic matcha drinks from 250฿, to stay or to go. Open daily 11:00-22:00.",
+            desc="Matcha lattes and matcha tonics at Moychay Phuket on Boat Avenue, Bangtao. Non-alcoholic matcha drinks for 250฿, to stay or to go. Open daily 11:00-22:00.",
             crumb="Matcha", h1="Matcha in Phuket",
             lead="Non-alcoholic matcha lattes and matcha tonics at our tea house on Boat Avenue in Bangtao – to stay or to go.",
             cta="Visit our tea house", cta2="Address and hours",
@@ -676,7 +736,7 @@ PAGES = dict(
             drinks_h2="Matcha at Moychay Phuket",
             drinks=[
                 ("Matcha drinks", "Non-alcoholic matcha lattes and matcha tonics"),
-                ("Price", "From 250฿"),
+                ("Price", "Any matcha drink is 250฿"),
                 ("To stay or to go", "Both – take a seat in the tea house or take your drink with you"),
                 ("Also on the menu", "Kombucha on tap and more than 200 Chinese teas"),
                 ("Hours", "Open daily 11:00-22:00"),
@@ -697,7 +757,7 @@ PAGES = dict(
         ),
         ru=dict(
             title="Матча на Пхукете – Чай и напитки с матчей | Moychay",
-            desc="Матча-латте и тоники с матчей в Moychay Phuket на Boat Avenue, Бангтао. Безалкогольные напитки с матчей от 250฿, здесь или с собой. Ежедневно 11:00-22:00.",
+            desc="Матча-латте и тоники с матчей в Moychay Phuket на Boat Avenue, Бангтао. Безалкогольные напитки с матчей за 250฿, здесь или с собой. Ежедневно 11:00-22:00.",
             crumb="Матча", h1="Матча на Пхукете",
             lead="Безалкогольные матча-латте и тоники с матчей в нашей чайной на Boat Avenue на Бангтао – здесь или с собой.",
             cta="Приходите к нам", cta2="Адрес и часы работы",
@@ -705,7 +765,7 @@ PAGES = dict(
             drinks_h2="Матча в Moychay Phuket",
             drinks=[
                 ("Напитки с матчей", "Безалкогольные матча-латте и тоники"),
-                ("Цена", "От 250฿"),
+                ("Цена", "Любой напиток с матчей – 250฿"),
                 ("Здесь или с собой", "Можно остаться в чайной или взять напиток с собой"),
                 ("Ещё в меню", "Комбуча на разлив и больше 200 сортов китайского чая"),
                 ("Часы работы", "Ежедневно 11:00-22:00"),
@@ -723,6 +783,54 @@ PAGES = dict(
             ],
             biz="Матчу и чайные основы для напитков поставляем и кафе, отелям и студиям.",
             biz_link="Чай для бизнеса",
+        ),
+    ),
+    menu=dict(
+        en=dict(
+            title="Menu and Prices – Tea, Matcha, Kombucha | Moychay Phuket",
+            desc="Menu of the Moychay Phuket tea house in Bangtao: gongfu teapot 400฿, tasting 300฿ + tea by weight, tea ceremony 600฿, matcha drinks 250฿, kombucha 270฿.",
+            crumb="Menu", h1="Menu and prices",
+            lead="Chinese tea, tea ceremonies, matcha and kombucha at our tea house on Boat Avenue. All drinks are non-alcoholic.",
+            cta2="Matcha and kombucha",
+            alt_hero="Shelves with pu-erh cakes and boxes of Chinese tea at Moychay Phuket",
+            tea_h2="Tea and ceremonies",
+            tea_lead="Not sure what to choose? Tell the tea master what you like, and they will suggest a tea.",
+            tea=[("Gongfu teapot", "400฿", "Selected loose-leaf tea, served in a modern way."),
+                 ("Walk-in tasting (Pin Cha)", "300฿ <small>+ tea by weight</small>", "A short introduction to Chinese tea brewing, then you stay with the tea you picked. The best way to try rarer teas.", "About 10 minutes with the tea master, no booking"),
+                 ("Gong fu cha ceremony", "600฿ <small>per person</small>", "Brewing steps, teaware and the tea itself, guided by the tea master.", "60 minutes + up to 60 minutes to relax, booking required"),
+                 ("Group ceremonies", "Price on request", "Birthdays, team events and gatherings, at the tea house or your venue.", "Up to 30 guests at the tea house, booking required")],
+            fixed=["Gongfu teapot", "Gong fu cha ceremony"],
+            to_cer="More about the ceremonies",
+            drinks_h2="Matcha and kombucha",
+            drinks_lead="Any matcha drink is 250฿. All of them are non-alcoholic and can be made to go.",
+            cats_h2="Teas you can choose from",
+            cats=["We have more than 200 teas. For a tasting, the tea is charged by weight, and the price depends on the tea. Ask the tea master before you choose."],
+            to_tea="How these teas differ",
+            visit_h2="Before you come", pay="Cash, bank cards, PromptPay, TrueMoney and UnionPay",
+            rules=[("Children and pets", "Welcome"), ("Smoking", "Outside only")],
+        ),
+        ru=dict(
+            title="Меню и цены – чай, матча, комбуча | Moychay Phuket",
+            desc="Меню чайной Moychay Phuket на Бангтао: гунфу-чайник 400฿, дегустация 300฿ + чай по весу, чайная церемония 600฿, напитки с матчей 250฿, комбуча 270฿.",
+            crumb="Меню", h1="Меню и цены",
+            lead="Китайский чай, чайные церемонии, матча и комбуча в нашей чайной на Boat Avenue. Все напитки безалкогольные.",
+            cta2="Матча и комбуча",
+            alt_hero="Полки с блинами пуэра и коробками китайского чая в Moychay Phuket",
+            tea_h2="Чай и церемонии",
+            tea_lead="Не знаете, что выбрать? Расскажите чайному мастеру, что вам нравится, и он подскажет чай.",
+            tea=[("Гунфу-чайник", "400฿", "Отобранный листовой чай в современной подаче."),
+                 ("Дегустация без записи (Пин Ча)", "300฿ <small>+ чай по весу</small>", "Короткое знакомство с китайским способом заваривания, потом остаётесь с выбранным чаем. Лучший способ попробовать редкие сорта.", "Около 10 минут с чайным мастером, без записи"),
+                 ("Церемония гунфу ча", "600฿ <small>с человека</small>", "Этапы заваривания, посуда и сам чай – вместе с чайным мастером.", "60 минут + до 60 минут отдыха, нужна запись"),
+                 ("Групповые церемонии", "Цена по запросу", "Дни рождения, командные встречи и праздники – у нас или на вашей площадке.", "До 30 гостей в чайной, нужна запись")],
+            fixed=["Гунфу-чайник", "Церемония гунфу ча"],
+            to_cer="Подробнее о церемониях",
+            drinks_h2="Матча и комбуча",
+            drinks_lead="Любой напиток с матчей стоит 250฿. Все они безалкогольные, можно взять с собой.",
+            cats_h2="Из чего выбрать чай",
+            cats=["У нас больше 200 сортов. На дегустации чай оплачивается по весу, цена зависит от сорта. Уточните её у чайного мастера, когда будете выбирать."],
+            to_tea="Чем отличаются эти чаи",
+            visit_h2="Перед визитом", pay="Наличные, банковские карты, PromptPay, TrueMoney, UnionPay и рубли по СБП",
+            rules=[("Дети и питомцы", "Можно"), ("Курение", "Только на улице")],
         ),
     ),
     events=dict(
@@ -779,6 +887,7 @@ PAGES = dict(
             visit_h2="Address and contacts",
             social_l="Follow us",
             social=SOCIAL_EN,
+            rules=[("Children and pets", "Welcome"), ("Smoking", "Outside only")],
             form_h2="Get in touch",
             form_lead="For bookings the quickest way is WhatsApp. For anything else, write to us here and we'll reply by email.",
         ),
@@ -791,6 +900,7 @@ PAGES = dict(
             visit_h2="Адрес и контакты",
             social_l="Соцсети",
             social=SOCIAL_RU,
+            rules=[("Дети и питомцы", "Можно"), ("Курение", "Только на улице")],
             form_h2="Напишите нам",
             form_lead="Записаться на церемонию быстрее всего в Telegram. По другим вопросам напишите здесь – ответим на email.",
         ),
@@ -926,6 +1036,6 @@ PAGES = dict(
 )
 
 # Page order (footer, sitemap)
-SLUGS = ["ceremonies", "tea", "matcha", "events", "contact", "wholesale", "antiques", "privacy"]
+SLUGS = ["ceremonies", "tea", "matcha", "menu", "events", "contact", "wholesale", "antiques", "privacy"]
 PAGES["privacy"] = _privacy.PAGE
 PAGES["antiques"] = _antiques.PAGE

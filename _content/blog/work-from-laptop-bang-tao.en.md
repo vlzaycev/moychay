@@ -65,7 +65,7 @@ If you work remotely for months at a time, look into long-stay visas such as the
 
 ## A tea house with Wi-Fi
 
-Moychay Phuket is a traditional Chinese tea house on the 2nd floor of Boat Avenue, one of only two tea houses of this level on the island. It's quiet, there's no loud music and there's Wi-Fi, so you can work for a couple of hours over a pot of good oolong or pu-erh. And the best break after hours at a screen is to put your phone down while the tea master brews. It's a good place for a business meeting too: conversation over tea is calmer than in a noisy café.
+Moychay Phuket is a traditional Chinese tea house on the 2nd floor of Boat Avenue with more than 200 teas, antiques and a tea master who speaks English and Russian. It's quiet, there's no loud music and there's Wi-Fi, so you can work for a couple of hours over a pot of good oolong or pu-erh. And the best break after hours at a screen is to put your phone down while the tea master brews. It's a good place for a business meeting too: conversation over tea is calmer than in a noisy café.
 
 - **Walk-in tasting** – 300฿ plus tea by weight.
 - **Gong fu cha ceremony** – 600฿ per person, booked on [WhatsApp](https://wa.me/66817959110).

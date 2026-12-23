@@ -17,7 +17,7 @@ status: published
 verify: []
 photos: []
 ---
-December and January are dry season in Phuket: 31–33°C by day, the sea at about 28°C, and short showers that get rarer every week. It is also the most popular time of year, so book hotels, tables and tours ahead. We are a traditional Chinese tea house in Bang Tao, one of the two tea houses of this level on the island. Here is how December differs from January and how to plan your trip.
+December and January are dry season in Phuket: 31–33°C by day, the sea at about 28°C, and short showers that get rarer every week. It is also the most popular time of year, so book hotels, tables and tours ahead. We are a traditional Chinese tea house in Bang Tao, with more than 200 teas, antiques and a tea master who speaks English and Russian. Here is how December differs from January and how to plan your trip.
 
 ## In short
 

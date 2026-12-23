@@ -86,7 +86,7 @@ Bang Tao isn't only a resort. A local community has long lived here from fishing
 
 ## After the beach
 
-After the sun and salt, it's good to sit somewhere cool. Moychay Phuket is a traditional Chinese tea house on the 2nd floor of Boat Avenue, one of only two tea houses of this level on the island. Drop in for a tasting or book a gong fu cha ceremony, and take a look at our [antiques](/antiques/) and teaware.
+After the sun and salt, it's good to sit somewhere cool. Moychay Phuket is a traditional Chinese tea house on the 2nd floor of Boat Avenue with more than 200 teas, antiques and a tea master who speaks English and Russian. Drop in for a tasting or book a gong fu cha ceremony, and take a look at our [antiques](/antiques/) and teaware.
 
 - **Walk-in tasting** – 300฿ plus tea by weight.
 - **Gong fu cha ceremony** – 600฿ per person, booked on [WhatsApp](https://wa.me/66817959110).

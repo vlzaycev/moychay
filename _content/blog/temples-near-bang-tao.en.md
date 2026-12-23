@@ -85,7 +85,7 @@ Our [antiques catalogue](/antiques/) includes a Buddha with Mucalinda, a stone G
 
 ## Tea and quiet
 
-In the Chinese tradition tea has long been tied to monasteries: monks drank it to stay awake during meditation. After a temple visit it's good to keep that calm going. Moychay Phuket is a traditional Chinese tea house on the 2nd floor of Boat Avenue, one of only two tea houses of this level on the island. It's quiet, there's no loud music, and the tea master will brew several teas for you.
+In the Chinese tradition tea has long been tied to monasteries: monks drank it to stay awake during meditation. After a temple visit it's good to keep that calm going. Moychay Phuket is a traditional Chinese tea house on the 2nd floor of Boat Avenue with more than 200 teas, antiques and a tea master who speaks English and Russian. It's quiet, there's no loud music, and the tea master will brew several teas for you.
 
 - **Walk-in tasting** – 300฿ plus tea by weight.
 - **Gong fu cha ceremony** – 600฿ per person, booked on [WhatsApp](https://wa.me/66817959110).

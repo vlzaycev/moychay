@@ -9,7 +9,7 @@ import re
 
 INTRO = """# Moychay Phuket
 
-> Traditional Chinese tea house on the 2nd floor of Boat Avenue, Bang Tao (Cherngtalay), Phuket, Thailand – one of only two tea houses of this level on the island. Gong fu cha tea ceremonies, walk-in tastings of more than 200 Chinese teas, teaware and Chinese antiques. Open daily 11:00–22:00.
+> Traditional Chinese tea house on the 2nd floor of Boat Avenue, Bang Tao (Cherngtalay), Phuket, Thailand, part of the international Moychay network. The tea master speaks English and Russian. Gong fu cha tea ceremonies, walk-in tastings of more than 200 Chinese teas, teaware and Chinese antiques. Open daily 11:00–22:00.
 
 - Gong fu cha ceremony: 600฿ per person, about 60 minutes plus time to relax; booking on WhatsApp https://wa.me/66817959110 (Russian: Telegram https://t.me/moychay_phuket)
 - Walk-in tasting: 300฿ plus tea by weight

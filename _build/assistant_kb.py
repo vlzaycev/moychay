@@ -14,6 +14,7 @@ from html.parser import HTMLParser
 
 PAGES = [("home", "index.html", "/"), ("ceremonies", "ceremonies/index.html", "/ceremonies/"),
          ("tea", "tea/index.html", "/tea/"), ("matcha", "matcha/index.html", "/matcha/"),
+         ("menu", "menu/index.html", "/menu/"),
          ("events", "events/index.html", "/events/"), ("contact", "contact/index.html", "/contact/"),
          ("wholesale", "wholesale/index.html", "/wholesale/")]
 

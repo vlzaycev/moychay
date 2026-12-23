@@ -3,9 +3,9 @@ const { test, expect, LOCAL } = require('./test');
 const { mockEvents, watchErrors } = require('./helpers');
 
 const H1 = {
-  en: { ceremonies: 'Tea ceremonies in Phuket', tea: 'Chinese tea in Phuket', matcha: 'Matcha in Phuket',
+  en: { ceremonies: 'Tea ceremonies in Phuket', tea: 'Chinese tea in Phuket', matcha: 'Matcha in Phuket', menu: 'Menu and prices',
         events: 'Tea events in Phuket', contact: 'Visit Moychay Phuket', wholesale: 'Wholesale tea & tea solutions for businesses in Phuket' },
-  ru: { ceremonies: 'Чайные церемонии на Пхукете', tea: 'Китайский чай на Пхукете', matcha: 'Матча на Пхукете',
+  ru: { ceremonies: 'Чайные церемонии на Пхукете', tea: 'Китайский чай на Пхукете', matcha: 'Матча на Пхукете', menu: 'Меню и цены',
         events: 'Чайные мероприятия на Пхукете', contact: 'Контакты Moychay Phuket', wholesale: 'Чай и чайные решения для бизнеса на Пхукете' },
 };
 
@@ -45,7 +45,7 @@ for (const lang of ['en', 'ru']) {
   test(`${lang}: home page links to the new pages in context`, async ({ page }) => {
     await mockEvents(page);
     await page.goto(lp);
-    for (const s of ['ceremonies', 'tea', 'matcha', 'events']) {
+    for (const s of ['ceremonies', 'tea', 'matcha', 'menu', 'events']) {
       expect(await page.locator(`main a[href="${lp}${s}/"]`).count(), s).toBeGreaterThan(0);
     }
   });
@@ -223,7 +223,7 @@ for (const lang of ['en', 'ru']) {
     await mockEvents(page);
     await page.goto(lp);
     await expect(page.locator('#prices .menu-i')).toHaveCount(3);
-    await expect(page.locator('#prices .menu-extra a')).toHaveAttribute('href', lp + 'matcha/');
+    expect(await page.locator('#prices .menu-extra a').evaluateAll(as => as.map(a => a.getAttribute('href')))).toEqual([lp + 'menu/', lp + 'matcha/']);
   });
 
   test(`${lp}blog/: index and every article are published, indexable and linked`, async ({ page }) => {
@@ -295,7 +295,7 @@ for (const lang of ['en', 'ru']) {
 
 /* Nothing sticks out of the screen. overflow-x:clip hides overflow instead of scrolling it,
    so the page-width check alone misses buttons cut off at the edge. */
-for (const path of ['/', '/ru/', '/ceremonies/', '/ru/ceremonies/', '/tea/', '/matcha/', '/events/', '/contact/', '/wholesale/', '/ru/wholesale/', '/antiques/', '/ru/antiques/']) {
+for (const path of ['/', '/ru/', '/ceremonies/', '/ru/ceremonies/', '/tea/', '/matcha/', '/menu/', '/events/', '/contact/', '/wholesale/', '/ru/wholesale/', '/antiques/', '/ru/antiques/']) {
   test(`${path}: no element wider than the screen; base CSS intact`, async ({ page }) => {
     await page.route(/docs\.google\.com/, r => r.abort());
     await page.goto(path);
@@ -313,7 +313,7 @@ for (const path of ['/', '/ru/', '/ceremonies/', '/ru/ceremonies/', '/tea/', '/m
 }
 
 /* The sticky bar (hours | in tea we trust | directions) appears while scrolling on every page */
-for (const path of ['/', '/ru/', '/ceremonies/', '/tea/', '/matcha/', '/events/', '/contact/', '/wholesale/', '/ru/contact/', '/ru/matcha/']) {
+for (const path of ['/', '/ru/', '/ceremonies/', '/tea/', '/matcha/', '/menu/', '/events/', '/contact/', '/wholesale/', '/ru/contact/', '/ru/matcha/']) {
   test(`${path}: sticky bar shows up while scrolling`, async ({ page }) => {
     await mockEvents(page);
     await page.goto(path);

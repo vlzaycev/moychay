@@ -203,8 +203,13 @@ PAY_CSS = """
 .sbp{display:flex;align-items:center;gap:10px;margin:18px 0 0;color:var(--muted-l)}
 .sbp .pay-logo{width:15px;height:18px;flex:none;display:block}
 .dark .sbp,.wood .sbp{color:var(--muted-d)}
-.sbp.sbp-dd{margin:0;color:inherit}
+.sbp.sbp-dd{margin:6px 0 0;color:inherit}
 .ftr .sbp{margin:12px 0 0;color:var(--on-dark-2)}"""
+
+
+# ways to pay at the tea house (owner, 23.12.2026); roubles via SBP are added on RU by sbp_line()
+PAY_EN = "Cash, bank cards, PromptPay, TrueMoney and UnionPay"
+PAY_RU = "Наличные, банковские карты, PromptPay, TrueMoney и UnionPay"
 
 
 EN = dict(
@@ -213,8 +218,8 @@ EN = dict(
     font_preload_files=["inter-latin.woff2", "geologica-latin.woff2"],
     canonical="https://teaphuket.com/", og_locale="en_US", map_lang="en",
     cur_en='aria-current="page"', cur_ru="",
-    meta_title="Moychay Phuket – Tea House &amp; Tea Ceremonies in Bangtao",
-    meta_desc="Moychay Phuket – tea house on Boat Avenue, Bangtao. Chinese tea ceremonies, tastings, 200+ teas, matcha drinks and weekly tea events. Open daily 11:00-22:00.",
+    meta_title="Moychay Phuket – Tea House in Phuket, Bangtao | Tea Ceremonies",
+    meta_desc="Moychay Phuket – tea house in Phuket, Bangtao, on Boat Avenue. Chinese tea ceremonies, tastings, 200+ teas, matcha and weekly events. Open daily 11:00-22:00.",
     nav_label="Sections", nav_1="Tea ceremonies", nav_2="Our teas", nav_3="Events", nav_4="Contacts", nav_shop="Online shop",
     msg_url=wa("Hi! I found you on teaphuket.com"),
     msg_book_url=wa("Hi! I'd like to book a tea ceremony"),
@@ -222,9 +227,9 @@ EN = dict(
     msg_event="whatsapp", msg_icon="i-wa",
     sticky_msg_url=wa("Hi! I found you on teaphuket.com"), sticky_msg_label="WhatsApp",
     hero_alt="Round tea table by the arched window at Moychay Phuket",
-    hero_sub="Tea house &amp; tea ceremonies in Bangtao, Phuket",
+    hero_sub="Tea house &amp; tea ceremonies in Phuket, Bangtao",
     addr_short="2nd floor, Boat Avenue, Bangtao",
-    addr_full="2nd floor, Boat Avenue, Bangtao, Phuket",
+    addr_full="2nd floor, Boat Avenue, Bangtao, 29 30 Bandon-Cherngtalay Rd, Choeng Thale, Thalang, Phuket 83110",
     hours="Open daily 11:00-22:00",
     cta_directions="Get directions",
     cta_message="Message us on WhatsApp",
@@ -257,7 +262,7 @@ EN = dict(
              meta="Up to 30 guests · At the tea house or your venue",
              text="Birthdays, team events and gatherings."),
     ]),
-    ways_extra='Also on the menu: non-alcoholic matcha lattes and tonics and kombucha on tap, from 250฿, to stay or to go. <a href="{{lp}}matcha/">More about matcha</a>',
+    ways_extra='Also on the menu: a gongfu teapot of loose-leaf tea for 400฿, non-alcoholic matcha drinks for 250฿ and kombucha on tap for 270฿. <a href="{{lp}}menu/">Full menu and prices</a>, <a href="{{lp}}matcha/">more about matcha</a>',
     cta_book="Book a ceremony on WhatsApp",
     tea_h2="Our teas",
     tea_intro="No need to know any of this before you come. Point at a jar, and the tea master will brew it for you.",
@@ -289,7 +294,9 @@ EN = dict(
                      clink("https://www.instagram.com/moychay.phuket", "Instagram", "i-ig", "instagram", "find")),
     ev_more="All events", 
     find_park="On site at Boat Avenue",
-    pay_row="",
+    pay_l="Payment",
+    pay=PAY_EN,
+    pay_row=f'\n      <div class="pay-row"><dt>Payment</dt><dd>{PAY_EN}</dd></div>',
     faq_h2="Common questions",
     faq_items=faq([
         ("Do I need to book ahead?", "Not for a walk-in tasting – just come by. The gong fu cha ceremony and group events need booking, since space is limited."),
@@ -297,7 +304,11 @@ EN = dict(
         ("Can I really buy the antiques on the shelves?", "Yes – it's a real collection for sale, not decoration."),
         ("Is there parking?", "Yes, on site at Boat Avenue."),
         ("Do you deliver outside Phuket?", f"Yes. Online orders over 3000฿ are delivered free anywhere in Thailand, and we ship worldwide with DHL. Order in our online shop – {CM.promo_phrase('en')} – or message us."),
-        ("Do you have anything besides tea?", "Yes – non-alcoholic matcha drinks and kombucha, to stay or to go."),
+        ("Do you have anything besides tea?", 'Yes – non-alcoholic matcha drinks and kombucha, to stay or to go. See the <a class="inl" href="{{lp}}menu/">menu with prices</a>.'),
+        ("How much does a visit cost?", "Matcha drinks are 250฿ and a gongfu teapot of loose-leaf tea is 400฿. A walk-in tasting is 300฿ plus the tea you choose, by weight. The gong fu cha ceremony is 600฿ per person."),
+        ("How can I pay?", PAY_EN + "."),
+        ("Can I come with children or a pet?", "Yes, both are welcome. Smoking is allowed outside only."),
+        ("What makes Moychay Phuket different?", "More than 200 teas to try, antiques you can buy, and a tea master who speaks English and Russian. We are part of Moychay, an international tea culture company."),
     ]),
     footer_icons=footer([
         ("Google Maps", MAPS, "directions", "i-gm"),
@@ -306,9 +317,9 @@ EN = dict(
         ("Facebook", "https://www.facebook.com/moychay.phuket/", "facebook", "i-fb"),
         ("TikTok", TIKTOK, "tiktok", "i-tt"),
     ]),
-    ftr_about="Tea house and tea ceremonies in Bangtao, Phuket. Part of Moychay, an international tea culture company.",
+    ftr_about="Tea house and tea ceremonies in Phuket, Bangtao. Part of Moychay, an international tea culture company.",
     ftr_h_explore="Explore", ftr_h_partners="Partnerships", ftr_h_visit="Visit us",
-    ftr_ceremonies="Tea ceremonies", ftr_tea="Chinese tea", ftr_matcha="Matcha", ftr_events="Events", ftr_contact="Contact",
+    ftr_ceremonies="Tea ceremonies", ftr_tea="Chinese tea", ftr_matcha="Matcha", ftr_menu="Menu and prices", ftr_events="Events", ftr_contact="Contact",
     ftr_wholesale="Wholesale &amp; partnerships", ftr_shop="Online shop", ftr_antiques="Antiques",
     more_cer="All ceremony formats", more_tea="More about our teas", more_contact="Contact page and form",
     crumbs_label="Breadcrumbs", home_name="Home",
@@ -342,16 +353,16 @@ RU = dict(
     font_preload_files=["inter-cyrillic.woff2", "geologica-cyrillic.woff2"],
     canonical="https://teaphuket.com/ru/", og_locale="ru_RU", map_lang="ru",
     cur_en="", cur_ru='aria-current="page"',
-    meta_title="Moychay Phuket – Чайная и чайные церемонии на Пхукете",
+    meta_title="Moychay Phuket – Чайная на Пхукете, Бангтао | Чайные церемонии",
     meta_desc="Moychay Phuket (Мойчай) – чайная на Boat Avenue, Бангтао, Пхукет. Китайские чайные церемонии, дегустации, 200+ сортов чая, матча и мероприятия. Ежедневно 11:00-22:00.",
     nav_label="Разделы", nav_1="Церемонии", nav_2="Наш чай", nav_3="Мероприятия", nav_4="Контакты", nav_shop="Магазин",
     msg_url=TG, msg_book_url=TG, msg_order_url=TG,
     msg_event="telegram", msg_icon="i-tg",
     sticky_msg_url=TG, sticky_msg_label="Telegram",
     hero_alt="Круглый чайный стол у арочного окна в Moychay Phuket",
-    hero_sub="Чайная и чайные церемонии на Пхукете",
+    hero_sub="Чайная и чайные церемонии на Пхукете, Бангтао",
     addr_short="2 этаж, Boat Avenue, Бангтао",
-    addr_full="2 этаж, Boat Avenue, Бангтао, Пхукет",
+    addr_full="2 этаж, Boat Avenue, Бангтао, 29 30 Bandon-Cherngtalay Rd, Choeng Thale, Thalang, Phuket 83110",
     hours="Ежедневно 11:00-22:00",
     cta_directions="Проложить маршрут",
     cta_message="Написать в Telegram",
@@ -384,7 +395,7 @@ RU = dict(
              meta="До 30 гостей · У нас или на вашей площадке",
              text="Дни рождения, командные встречи и праздники."),
     ]),
-    ways_extra='Ещё в меню: безалкогольные матча-латте и тоники, комбуча на разлив – от 250฿, здесь или с собой. <a href="{{lp}}matcha/">Подробнее о матче</a>',
+    ways_extra='Ещё в меню: гунфу-чайник листового чая за 400฿, безалкогольные напитки с матчей за 250฿ и комбуча на разлив за 270฿. <a href="{{lp}}menu/">Всё меню и цены</a>, <a href="{{lp}}matcha/">подробнее о матче</a>',
     cta_book="Записаться в Telegram",
     tea_h2="Наш чай",
     tea_intro="Заранее разбираться не нужно. Покажите на банку – и чайный мастер заварит.",
@@ -419,8 +430,8 @@ RU = dict(
     ev_more="Все мероприятия", 
     find_park="На месте, на Boat Avenue",
     pay_l="Оплата",
-    pay=sbp_line("sbp-dd"),
-    pay_row=f'\n      <div class="pay-row"><dt>Оплата</dt><dd>{sbp_line("sbp-dd")}</dd></div>',
+    pay=PAY_RU + sbp_line("sbp-dd"),
+    pay_row=f'\n      <div class="pay-row"><dt>Оплата</dt><dd>{PAY_RU}{sbp_line("sbp-dd")}</dd></div>',
     faq_h2="Частые вопросы",
     faq_items=faq([
         ("Нужно ли записываться заранее?", "На дегустацию – нет, просто приходите. Для церемонии гунфу ча и групповых мероприятий нужна запись: мест немного."),
@@ -428,7 +439,11 @@ RU = dict(
         ("Можно ли купить антиквариат с полок?", "Да, это настоящая коллекция, её можно купить."),
         ("Есть ли парковка?", "Да, на месте, на Boat Avenue."),
         ("Доставляете за пределы Пхукета?", f"Да. Онлайн-заказы от 3000฿ доставляем по Таиланду бесплатно, по всему миру отправляем через DHL. Заказать можно в интернет-магазине – {CM.promo_phrase('ru')} – или написать нам."),
-        ("Есть что-то кроме чая?", "Да – безалкогольные напитки на матче и комбуча, можно остаться или взять с собой."),
+        ("Есть что-то кроме чая?", 'Да – безалкогольные напитки на матче и комбуча, можно остаться или взять с собой. Смотрите <a class="inl" href="{{lp}}menu/">меню с ценами</a>.'),
+        ("Сколько стоит визит?", "Напитки с матчей – 250฿, гунфу-чайник листового чая – 400฿. Дегустация – 300฿ и выбранный чай по весу. Церемония гунфу ча – 600฿ с человека."),
+        ("Как можно оплатить?", PAY_RU + ". Рубли принимаем по СБП."),
+        ("Можно прийти с детьми или питомцем?", "Да, можно и с детьми, и с питомцами. Курить можно только на улице."),
+        ("Чем Moychay Phuket отличается от других?", "Больше 200 сортов чая, которые можно попробовать, антиквариат, который можно купить, и чайный мастер, который говорит по-русски и по-английски. Мы часть Moychay – международной компании чайной культуры."),
     ]),
     footer_icons=footer([
         ("Google Maps", MAPS, "directions", "i-gm"),
@@ -441,7 +456,7 @@ RU = dict(
     ]),
     ftr_about="Чайная и чайные церемонии на Бангтао, Пхукет. Часть Moychay, международной компании чайной культуры.",
     ftr_h_explore="Разделы", ftr_h_partners="Сотрудничество", ftr_h_visit="Как нас найти",
-    ftr_ceremonies="Чайные церемонии", ftr_tea="Китайский чай", ftr_matcha="Матча", ftr_events="Мероприятия", ftr_contact="Контакты",
+    ftr_ceremonies="Чайные церемонии", ftr_tea="Китайский чай", ftr_matcha="Матча", ftr_menu="Меню и цены", ftr_events="Мероприятия", ftr_contact="Контакты",
     ftr_wholesale="Оптовые поставки", ftr_shop="Интернет-магазин", ftr_antiques="Антиквариат",
     more_cer="Все форматы церемоний", more_tea="Подробнее о нашем чае", more_contact="Страница контактов и форма",
     crumbs_label="Навигационная цепочка", home_name="Главная",
@@ -486,9 +501,10 @@ def business(data):
         "logo": f"{SITE_URL}/img/logo.png", "telephone": PHONE, "email": EMAIL,
         "parentOrganization": {"@type": "Organization", "name": "Moychay", "url": "https://moychay.nl/", "foundingDate": "2009"},
         "servesCuisine": ["Tea", "Chinese tea", "Matcha"], "priceRange": "฿฿", "currenciesAccepted": "THB",
+        "paymentAccepted": "Cash, Credit Card, PromptPay, TrueMoney, UnionPay", "hasMenu": url(data["lang"], "menu"),
         "acceptsReservations": True,
-        "address": {"@type": "PostalAddress", "streetAddress": "Boat Avenue, 2nd floor",
-                    "addressLocality": "Bang Tao, Choeng Thale", "addressRegion": "Phuket",
+        "address": {"@type": "PostalAddress", "streetAddress": "Boat Avenue, 2nd floor, 29 30 Bandon-Cherngtalay Rd",
+                    "addressLocality": "Choeng Thale, Thalang", "addressRegion": "Phuket",
                     "postalCode": "83110", "addressCountry": "TH"},
         "geo": {"@type": "GeoCoordinates", "latitude": 7.9930212, "longitude": 98.3050328},
         "hasMap": [MAPS, "https://yandex.ru/maps/-/CXQU482P"],
@@ -497,7 +513,8 @@ def business(data):
             "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
             "opens": "11:00", "closes": "22:00"}],
         "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "Parking", "value": True},
-                           {"@type": "LocationFeatureSpecification", "name": "Board games", "value": True}],
+                           {"@type": "LocationFeatureSpecification", "name": "Board games", "value": True},
+                           {"@type": "LocationFeatureSpecification", "name": "Pets allowed", "value": True}],
         "sameAs": ["https://www.instagram.com/moychay.phuket", "https://www.facebook.com/moychay.phuket/", TIKTOK,
                    TG, TG_CLUB, "https://phuket.moychay.asia/"],
     }
@@ -538,6 +555,8 @@ def inner_page(data, slug):
     graph = [crumbs] + ([business(d)] if slug == "contact" else [])
     if slug == "antiques":
         graph.append(PG._antiques.jsonld(lang, url(lang, slug)))
+    if slug == "menu":
+        graph.append(PG.menu_jsonld(lang, url(lang, slug), P))
     if slug == "wholesale":   # what we offer, without invented prices or offers
         graph.append({"@type": "Service", "name": re.sub("<[^>]+>", "", P["h1"]).replace("&amp;", "&"),
                       "description": P["desc"], "url": url(lang, slug), "areaServed": {"@type": "AdministrativeArea", "name": "Phuket"},
@@ -598,11 +617,13 @@ def render(data, out="404.html"):
     values.setdefault("ftr_blog_link", footer_blog(data))
     html = html.replace("{{main}}", values.pop("main", ""))
     # SBP styles only on pages that show SBP (RU): EN pages carry none of it
-    html = html.replace("{{pay_css}}", PAY_CSS if re.search(r'class="sbp\b', html) or ('{{pay_row}}' in html and values["pay_row"]) or ('{{sbp_' in html and values.get("sbp_footer")) else "")
+    html = html.replace("{{pay_css}}", PAY_CSS if re.search(r'class="sbp\b', html) or ('{{pay_row}}' in html and 'class="sbp' in values["pay_row"]) or ('{{sbp_' in html and values.get("sbp_footer")) else "")
     for _ in range(2):   # second pass: placeholders inside inserted values ({{lp}}, {{root}}…)
         for k, v in values.items():
             if isinstance(v, str):
                 html = html.replace("{{" + k + "}}", v)
+    # keep the public email readable: these comments switch off Cloudflare's address obfuscation for this link only
+    html = re.sub(r'<a [^>]*href="mailto:[^>]*>.*?</a>', lambda m: "<!--email_off-->" + m[0] + "<!--/email_off-->", html, flags=re.S)
     left = [p for p in html.split("{{")[1:] if "}}" in p]
     if left:
         raise SystemExit(f"Unfilled placeholders in {out}: " + ", ".join(p.split("}}")[0] for p in left))

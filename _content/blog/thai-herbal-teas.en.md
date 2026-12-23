@@ -85,7 +85,7 @@ Hot ginger drink, nam khing, is spicy and warming – for cool evenings and the 
 
 ## Where to try real tea
 
-If you like Thai herbs, try Chinese tea too. Moychay Phuket is a traditional Chinese tea house on the 2nd floor of Boat Avenue, Bang Tao, one of only two tea houses of this level on the island. The tea master will brew oolong, pu-erh or white tea and talk you through each.
+If you like Thai herbs, try Chinese tea too. Moychay Phuket is a traditional Chinese tea house on the 2nd floor of Boat Avenue, Bang Tao, with more than 200 teas, antiques and a tea master who speaks English and Russian. The tea master will brew oolong, pu-erh or white tea and talk you through each.
 
 - **Walk-in tasting** – 300฿ plus tea by weight.
 - **Gong fu cha ceremony** – 600฿ per person, booked on [WhatsApp](https://wa.me/66817959110).

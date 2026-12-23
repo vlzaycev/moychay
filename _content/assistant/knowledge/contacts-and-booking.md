@@ -5,7 +5,7 @@ title: Contacts, opening hours, booking (confirmed by the owner, October 2026)
 # Contacts and visiting
 
 - Name: Moychay Phuket – tea house and tea ceremonies, part of the international Moychay network.
-- Address: 2nd floor, Boat Avenue, Bangtao, Phuket. Parking on site.
+- Address: 2nd floor, Boat Avenue, Bangtao, 29 30 Bandon-Cherngtalay Rd, Choeng Thale, Thalang, Phuket 83110. Parking on site.
 - Opening hours: every day 11:00-22:00 (Asia/Bangkok time). No other hours or holidays are confirmed – if asked about a specific holiday, say it is best to check with the team.
 - Directions (Google Maps): https://maps.app.goo.gl/uuZkb3YwtNMGQhy18
 - WhatsApp: https://wa.me/66817959110 – the main channel for bookings and questions.
@@ -26,4 +26,4 @@ title: Contacts, opening hours, booking (confirmed by the owner, October 2026)
 
 # Payment
 
-- Accepted payment methods at the tea house are not confirmed in this knowledge base – say the team can confirm.
+- At the tea house: cash, bank cards, PromptPay, TrueMoney and UnionPay (confirmed by the owner, December 2026). Roubles via SBP: see payment-and-offers.

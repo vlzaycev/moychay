@@ -9,11 +9,13 @@ Get directions Message us on WhatsApp
 
 ## Address and contacts
 Address
-Moychay Phuket 2nd floor, Boat Avenue, Bangtao, Phuket
+Moychay Phuket 2nd floor, Boat Avenue, Bangtao, 29 30 Bandon-Cherngtalay Rd, Choeng Thale, Thalang, Phuket 83110
 Hours
 Open daily 11:00-22:00
 Parking
 On site at Boat Avenue
+Payment
+Cash, bank cards, PromptPay, TrueMoney and UnionPay
 Write to us
 - WhatsApp
 - Instagram
@@ -22,6 +24,10 @@ Call or email
 - info@phuket.moychay.asia
 Follow us
 - Facebook
+Children and pets
+Welcome
+Smoking
+Outside only
 Get directions
 
 ## Get in touch

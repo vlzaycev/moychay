@@ -7,7 +7,8 @@ title: FAQ and boundaries (owner-approved wording; add new answers here)
 - Do I need to know about tea? No. Most guests try Chinese tea or a ceremony for the first time. You can point at a jar and the tea master brews it.
 - Can I just come for a drink? Yes: walk-in tasting (Pin Cha), matcha drinks, tonics and kombucha on tap; no booking needed.
 - Is it good for working on a laptop? Guests do work over a matcha latte; the room is small and quiet. Wi-Fi details are not confirmed – ask the team.
-- Children and pets: not confirmed – ask the team.
+- Children and pets: both are welcome.
+- Smoking: outside only.
 - Food: not confirmed beyond the drinks on the site – ask the team.
 - Gift sets and gift certificates: not confirmed – ask the team or check the online shop.
 

@@ -71,7 +71,7 @@ Phuket has its own local form of this tradition: at Baba weddings, the descendan
 
 ## Chinese New Year at our tea house
 
-Moychay Phuket is a traditional Chinese tea house on Boat Avenue, Bang Tao, one of only two tea houses of this level on the island. The New Year days are a good reason to come for a gong fu cha ceremony: red tea "for a sweet year", an aged pu-erh or an oolong, and time to sit without hurry.
+Moychay Phuket is a traditional Chinese tea house on Boat Avenue, Bang Tao, with more than 200 teas, antiques and a tea master who speaks English and Russian. The New Year days are a good reason to come for a gong fu cha ceremony: red tea "for a sweet year", an aged pu-erh or an oolong, and time to sit without hurry.
 
 - **Gong fu cha ceremony** – 600฿ per person, booked on [WhatsApp](https://wa.me/66817959110).
 - **Walk-in tasting** – 300฿ plus tea by weight.

@@ -69,5 +69,9 @@ Not needed. Most guests try a tea ceremony for the first time.
 Duration and price
 Walk-in tasting – about 10 minutes, 300฿ + tea by weight. Gong fu cha – 60 minutes + up to 60 minutes to relax, 600฿ per person. Groups – price on request.
 Languages
-Thai, English and Russian
+Thai, English and Russian. The tea master speaks English and Russian.
+Payment
+Cash, bank cards, PromptPay, TrueMoney and UnionPay
+Children and pets
+Welcome
 Book a tea ceremony Tea events this week

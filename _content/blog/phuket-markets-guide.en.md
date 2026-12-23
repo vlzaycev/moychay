@@ -103,7 +103,7 @@ Phuket Weekend Market (Naka) in Phuket Town.
 
 ### What to do after the market?
 
-Sit down with a cup of tea. Moychay Phuket is a traditional Chinese tea house on the 2nd floor of Boat Avenue, one of only two tea houses of this level on the island. A walk-in tasting is 300฿ plus tea by weight, and a gong fu cha ceremony is 600฿ per person, booked on [WhatsApp](https://wa.me/66817959110). More ideas in [things to do in Phuket at night](/blog/phuket-quiet-evening/).
+Sit down with a cup of tea. Moychay Phuket is a traditional Chinese tea house on the 2nd floor of Boat Avenue with more than 200 teas, antiques and a tea master who speaks English and Russian. A walk-in tasting is 300฿ plus tea by weight, and a gong fu cha ceremony is 600฿ per person, booked on [WhatsApp](https://wa.me/66817959110). More ideas in [things to do in Phuket at night](/blog/phuket-quiet-evening/).
 
 ## Order online
 

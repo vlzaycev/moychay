@@ -17,7 +17,7 @@ status: published
 verify: []
 photos: []
 ---
-You want to take something real home from Phuket, not an airport fridge magnet. We are a traditional Chinese tea house on Boat Avenue, Bang Tao, one of only two tea houses of this level on the island, and guests often ask us what to bring back. Here are our ideas, plus the rules that help you get it all home.
+You want to take something real home from Phuket, not an airport fridge magnet. We are a traditional Chinese tea house on Boat Avenue, Bang Tao, part of the international Moychay network, and guests often ask us what to bring back. Here are our ideas, plus the rules that help you get it all home.
 
 ## At a glance
 

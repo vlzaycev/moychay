@@ -3,7 +3,7 @@ id: site-home
 title: Page / (generated from the site, do not edit)
 source: https://teaphuket.com/
 ---
-# Moychay Phuket Tea house & tea ceremonies in Bangtao, Phuket
+# Moychay Phuket Tea house & tea ceremonies in Phuket, Bangtao
 Get directions Message us on WhatsApp
 Part of Moychay, an international tea culture company
 
@@ -28,7 +28,7 @@ Brewing steps, teaware and the tea itself, guided by the tea master.
 Price on request
 Up to 30 guests, at the tea house or your venue
 Birthdays, team events and gatherings.
-Also on the menu: non-alcoholic matcha lattes and tonics and kombucha on tap, from 250฿, to stay or to go. More about matcha
+Also on the menu: a gongfu teapot of loose-leaf tea for 400฿, non-alcoholic matcha drinks for 250฿ and kombucha on tap for 270฿. Full menu and prices, more about matcha
 Book a ceremony on WhatsApp All ceremony formats
 
 ## Our teas
@@ -84,7 +84,7 @@ The room is small: locals and travellers share one table, and the tea master is 
 
 ## Contacts
 Address
-Moychay Phuket 2nd floor, Boat Avenue, Bangtao, Phuket
+Moychay Phuket 2nd floor, Boat Avenue, Bangtao, 29 30 Bandon-Cherngtalay Rd, Choeng Thale, Thalang, Phuket 83110
 Hours
 Open daily 11:00-22:00
 Parking
@@ -95,6 +95,8 @@ Write to us
 Call or email
 - +66 81 795 9110
 - info@phuket.moychay.asia
+Payment
+Cash, bank cards, PromptPay, TrueMoney and UnionPay
 Get directions
 
 ## Common questions
@@ -103,4 +105,8 @@ No. Most guests are trying a tea ceremony for the first time.
 Yes – it's a real collection for sale, not decoration.
 Yes, on site at Boat Avenue.
 Yes. Online orders over 3000฿ are delivered free anywhere in Thailand, and we ship worldwide with DHL. Order in our online shop – the promo code MOYCHAY gives 10% off your first order – or message us.
-Yes – non-alcoholic matcha drinks and kombucha, to stay or to go.
+Yes – non-alcoholic matcha drinks and kombucha, to stay or to go. See the menu with prices.
+Matcha drinks are 250฿ and a gongfu teapot of loose-leaf tea is 400฿. A walk-in tasting is 300฿ plus the tea you choose, by weight. The gong fu cha ceremony is 600฿ per person.
+Cash, bank cards, PromptPay, TrueMoney and UnionPay.
+Yes, both are welcome. Smoking is allowed outside only.
+More than 200 teas to try, antiques you can buy, and a tea master who speaks English and Russian. We are part of Moychay, an international tea culture company.

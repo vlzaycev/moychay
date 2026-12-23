@@ -9,7 +9,7 @@ const { execFileSync } = require('child_process');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const read = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
-const SLUGS = ['', 'ceremonies/', 'tea/', 'matcha/', 'events/', 'contact/', 'wholesale/'];
+const SLUGS = ['', 'ceremonies/', 'tea/', 'matcha/', 'menu/', 'events/', 'contact/', 'wholesale/'];
 const HOME = { en: 'index.html', ru: 'ru/index.html' };
 const PAGES = Object.fromEntries(SLUGS.flatMap(s => [['en:' + s, s + 'index.html'], ['ru:' + s, 'ru/' + s + 'index.html']]));
 const graph = (html) => JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
@@ -75,7 +75,7 @@ test('robots.txt, sitemap.xml and CNAME are valid', () => {
   const locs = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
   const posts = fs.readdirSync(path.join(ROOT, '_content', 'blog')).filter(f => /\nstatus:\s*published/.test(read('_content/blog/' + f)));
   const indexes = new Set(posts.map(f => f.split('.')[1])).size;
-  assert.equal(locs.length, 18 + posts.length + indexes);   // 7 pages × EN/RU + privacy + antiques EN/RU + published articles + blog indexes
+  assert.equal(locs.length, 20 + posts.length + indexes);   // 8 pages × EN/RU + privacy + antiques EN/RU + published articles + blog indexes
   for (const u of ['https://teaphuket.com/privacy/', 'https://teaphuket.com/ru/privacy/', 'https://teaphuket.com/antiques/', 'https://teaphuket.com/ru/antiques/']) assert.ok(locs.includes(u), u);
   for (const s of SLUGS) for (const u of ['https://teaphuket.com/' + s, 'https://teaphuket.com/ru/' + s]) assert.ok(locs.includes(u), u);
   assert.doesNotMatch(sm, /404/);
@@ -276,7 +276,7 @@ test('SBP: one wording "Принимаем рубли по СБП" with the offi
   for (const f of Object.values(PAGES).filter((f) => !f.startsWith('ru/')).concat('privacy/index.html'))
     assert.doesNotMatch(read(f), /СБП|Систем[аы] быстрых платежей|\bSBP\b|class="sbp/, f);
   // RU: once by each price list / contacts / wholesale and once in the footer – not by every price
-  const expect = { 'ru/index.html': 3, 'ru/ceremonies/index.html': 2, 'ru/events/index.html': 2, 'ru/matcha/index.html': 2,
+  const expect = { 'ru/index.html': 3, 'ru/ceremonies/index.html': 2, 'ru/events/index.html': 2, 'ru/matcha/index.html': 2, 'ru/menu/index.html': 2,
     'ru/wholesale/index.html': 2, 'ru/contact/index.html': 2, 'ru/tea/index.html': 1, 'ru/privacy/index.html': 1 };
   for (const [f, n] of Object.entries(expect)) {
     const h = read(f);
@@ -407,4 +407,24 @@ test('prices: house style 2000฿ – no space before the baht sign on any page'
   const files = execFileSync('git', ['ls-files', '*.html', '_content/*.md', '_content/*.json'], { cwd: ROOT }).toString().trim().split('\n')
     .filter(f => !f.startsWith('_qa/') && !f.startsWith('_build/'));
   for (const f of files) assert.doesNotMatch(read(f), /\d(?:\s|&nbsp;| )+฿/, f);
+});
+
+test('menu: prices are plain text, the same in EN, RU and JSON-LD; facts match the contact page', () => {
+  const prices = (h) => [...h.matchAll(/<p class="menu-p">(\d+)฿/g)].map((m) => m[1]);
+  const en = read('menu/index.html'), ru = read('ru/menu/index.html');
+  assert.deepEqual(prices(en), ['400', '300', '600', '250', '250', '250', '250', '250', '250', '270']);
+  assert.deepEqual(prices(ru), prices(en));
+  for (const h of [en, ru]) {
+    const menu = graph(h).find((n) => n['@type'] === 'Menu');
+    // the tasting (300฿ + tea by weight) has no fixed total, so it carries no Offer
+    const offers = menu.hasMenuSection.flatMap((s) => s.hasMenuItem).filter((i) => i.offers).map((i) => i.offers.price);
+    assert.deepEqual(offers, ['400', '600', '250', '250', '250', '250', '250', '250', '270']);
+  }
+  for (const f of ['menu/index.html', 'contact/index.html', 'index.html']) {
+    assert.match(read(f), /29 30 Bandon-Cherngtalay Rd, Choeng Thale, Thalang, Phuket 83110/, f);
+    assert.match(read(f), /Cash, bank cards, PromptPay, TrueMoney and UnionPay/, f);
+  }
+  // Cloudflare must not turn the public email into "[email protected]"
+  for (const f of ['index.html', 'contact/index.html', 'ru/contact/index.html'])
+    assert.match(read(f), /<!--email_off--><a [^>]*href="mailto:info@phuket\.moychay\.asia"/, f);
 });

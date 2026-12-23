@@ -17,7 +17,7 @@ status: published
 verify: []
 photos: []
 ---
-Buying "just tea" for a tea lover is harder than it sounds: supermarket tea bags won't impress them, and good tea is easy to get lost in. We are a traditional Chinese tea house on Boat Avenue, Bang Tao, one of only two tea houses of this level in Phuket, and every December we help guests put gifts together. Here is what we suggest.
+Buying "just tea" for a tea lover is harder than it sounds: supermarket tea bags won't impress them, and good tea is easy to get lost in. We are a traditional Chinese tea house on Boat Avenue, Bang Tao, part of the international Moychay network, and every December we help guests put gifts together. Here is what we suggest.
 
 ## At a glance
 

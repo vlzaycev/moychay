@@ -11,13 +11,39 @@ Visit our tea house Address and hours
 Matcha drinks
 Non-alcoholic matcha lattes and matcha tonics
 Price
-From 250฿
+Any matcha drink is 250฿
 To stay or to go
 Both – take a seat in the tea house or take your drink with you
 Also on the menu
 Kombucha on tap and more than 200 Chinese teas
 Hours
 Open daily 11:00-22:00
+
+### Matcha latte
+250฿
+Hot or iced
+Milk, matcha, honey syrup, ice
+
+### Salted caramel matcha latte
+Salted caramel sauce, a pinch of sea salt, oat milk, matcha, ice
+
+### Mango matcha tonic
+Iced
+Mango juice, sparkling water, matcha, ice, lime
+
+### Cold lychee matcha tonic
+Lychee juice, sparkling water, matcha, rose petals, ice
+
+### Coconut matcha foam
+Coconut water, whipped cream, coconut milk, matcha, ice
+
+### Cold mate matcha
+Mate, thyme, matcha, lemon syrup, lime, mint, ice
+
+### Kombucha on tap
+270฿
+440 ml. Brewed on white, green, yellow, oolong, red tea or pu-erh
+Menu and prices
 
 ## A quiet place for your matcha
 Guests come to work over a matcha latte, or just want a quiet corner away from the beach.
