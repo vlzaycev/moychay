@@ -141,6 +141,66 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://teaphuket.com/privacy/"/>
   </url>
   <url>
+    <loc>https://teaphuket.com/blog/boat-avenue-friday-market/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/boat-avenue-friday-market/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://teaphuket.com/ru/blog/boat-avenue-friday-market/"/>
+  </url>
+  <url>
+    <loc>https://teaphuket.com/ru/blog/boat-avenue-friday-market/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://teaphuket.com/ru/blog/boat-avenue-friday-market/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/boat-avenue-friday-market/"/>
+  </url>
+  <url>
+    <loc>https://teaphuket.com/blog/phuket-in-february/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/phuket-in-february/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://teaphuket.com/ru/blog/phuket-in-february/"/>
+  </url>
+  <url>
+    <loc>https://teaphuket.com/ru/blog/phuket-in-february/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://teaphuket.com/ru/blog/phuket-in-february/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/phuket-in-february/"/>
+  </url>
+  <url>
+    <loc>https://teaphuket.com/blog/phuket-old-town-guide/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/phuket-old-town-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://teaphuket.com/ru/blog/phuket-old-town-guide/"/>
+  </url>
+  <url>
+    <loc>https://teaphuket.com/ru/blog/phuket-old-town-guide/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://teaphuket.com/ru/blog/phuket-old-town-guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/phuket-old-town-guide/"/>
+  </url>
+  <url>
+    <loc>https://teaphuket.com/blog/phuket-with-kids/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/phuket-with-kids/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://teaphuket.com/ru/blog/phuket-with-kids/"/>
+  </url>
+  <url>
+    <loc>https://teaphuket.com/ru/blog/phuket-with-kids/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://teaphuket.com/ru/blog/phuket-with-kids/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/phuket-with-kids/"/>
+  </url>
+  <url>
+    <loc>https://teaphuket.com/blog/thai-iced-tea-cha-yen/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/thai-iced-tea-cha-yen/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://teaphuket.com/ru/blog/thai-iced-tea-cha-yen/"/>
+  </url>
+  <url>
+    <loc>https://teaphuket.com/ru/blog/thai-iced-tea-cha-yen/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://teaphuket.com/ru/blog/thai-iced-tea-cha-yen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/thai-iced-tea-cha-yen/"/>
+  </url>
+  <url>
     <loc>https://teaphuket.com/blog/phuket-in-december-and-january/</loc>
     <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/phuket-in-december-and-january/"/>
@@ -718,10 +778,10 @@
   </url>
   <url>
     <loc>https://teaphuket.com/blog/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://teaphuket.com/ru/blog/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
 </urlset>
