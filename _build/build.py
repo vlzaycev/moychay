@@ -859,7 +859,7 @@ def build_blog():
     for d in ("blog", "ru/blog", "_preview"):            # generated output only: rebuilt from _content every time
         for dp, _, fs in os.walk(os.path.join(ROOT, d)):
             for f in fs:
-                if f.endswith(".html"):
+                if f == "index.html":                    # skip iCloud conflict copies ("index 2.html"): reading them can hang
                     full = os.path.join(dp, f)
                     PREV_HTML[os.path.relpath(full, ROOT)] = open(full, encoding="utf-8").read()
         shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)

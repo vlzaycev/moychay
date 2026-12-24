@@ -6,7 +6,7 @@ language: en
 author: Moychay Phuket
 reviewer:
 published_at: 2026-11-26
-updated_at:
+updated_at: 2026-12-24
 hero_image: interior/9_shop
 image_alt: Shelves of pu-erh and loose-leaf tea at Moychay
 category: guide
@@ -17,6 +17,8 @@ status: published
 verify: []
 photos: []
 ---
+Yes, you can order Chinese tea with delivery to Bangkok: Moychay Phuket ships it from Phuket to anywhere in Thailand. Delivery costs 250฿ and is free on orders from 3000฿. Orders are usually processed within 1–3 working days, and you get a tracking number by email.
+
 Bangkok has plenty of places that sell tea, from Chinatown shops to tea counters in malls. But finding good Chinese loose-leaf tea with a clear origin, delivered to your door, is not that easy. Moychay Phuket ships tea across Thailand, including to Bangkok.
 
 ## Who we are
@@ -41,9 +43,16 @@ Not sure where to start? Read [sheng vs shou pu-erh](/blog/sheng-vs-shou-pu-erh/
 
 ## Delivery and discount
 
-- **Free delivery across Thailand** on orders from 3000฿.
-- **10% off your first order** in the online store with the code MOYCHAY.
-- **Delivery time and cost** for orders under 3000฿ are shown at checkout.
+| | |
+|---|---|
+| Orders under 3000฿ | delivery 250฿ |
+| Orders from 3000฿ | free delivery |
+| First order in the online store | 10% off with the code MOYCHAY |
+| Processing | usually 1–3 working days, a little longer on holidays |
+| Tracking | tracking number by email once shipped |
+| Returns | within 14 days of delivery |
+
+Time in transit depends on the address. If you need the tea by a certain date, message us on [WhatsApp](https://wa.me/66817959110) before you order.
 
 ## How to choose tea without tasting it
 
@@ -61,9 +70,27 @@ Bangkok is hot and humid, and tea easily absorbs moisture and smells. Keep it ti
 
 If you are choosing tea for a venue in Bangkok, get in touch. More on working with businesses on our [tea for business](/wholesale/) page and in [how to choose tea for a café or restaurant](/blog/how-to-choose-tea-for-a-cafe-or-restaurant/).
 
+## FAQ
+
+### How much does tea delivery to Bangkok cost?
+
+250฿ for orders under 3000฿. From 3000฿ delivery is free.
+
+### When will my order arrive?
+
+We usually process it within 1–3 working days, then it travels to you. The tracking number comes by email.
+
+### Can I order tea to a hotel?
+
+Yes. Put the hotel name, the name on your booking and your phone number in the address, and tell the reception to expect a parcel. Leave some spare time before you check out.
+
+### What if my parcel arrives damaged?
+
+Email info@phuket.moychay.asia with your order number and photos, and we will resolve it.
+
 ## If you are in Phuket
 
-Visit the tea house on the 2nd floor of Boat Avenue in Bangtao – you can taste any tea before you buy. Open daily 11:00-22:00.
+Visit the tea house on the 2nd floor of Boat Avenue in Bangtao – you can taste any tea before you buy. Open daily 11:00–22:00. There is also a collection of [antiques](/antiques/).
 
 ## Order online
 
