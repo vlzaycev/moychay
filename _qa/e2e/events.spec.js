@@ -85,6 +85,21 @@ for (const p of PAGES) {
       expect(ld[0].offers).toBeUndefined();               // "Donation" → no invented price
     });
 
+    test('the same event on several dates → one card with all dates; schema.org keeps every date', async ({ page }) => {
+      const thu = (d) => `${d},,English Thursday,English Thursday,Talk,Разговор,Donation,Донат,,yes\n`;
+      await mockEvents(page, HEADER + thu('2099-01-15') + thu('2099-01-22') + thu('2099-01-29') + thu('2099-02-05') +
+        '2099-01-17,19:00,Tea evening,Вечер чая,t,т,380,380,,yes\n' +
+        '2099-01-24,19:00,Tea evening,Вечер чая,other text,другой текст,380,380,,yes\n');
+      await page.goto(p.path + 'events/');
+      const cards = page.locator('#evRow .evc:not(.evc-skel)');
+      await expect(cards).toHaveCount(3);                 // a different text is a different event
+      await expect(cards.nth(0).locator('h3')).toHaveText('English Thursday');
+      await expect(cards.nth(0).locator('.evc-when')).toHaveText(p.lang === 'en' ? 'Thu, January 15, 22, 29, February 5' : 'Чт, 15, 22, 29 января, 5 февраля');
+      await expect(cards.nth(1).locator('.evc-when')).toHaveText(p.lang === 'en' ? 'Sat, January 17, 19:00' : 'Сб, 17 января, 19:00');
+      const ld = JSON.parse(await page.locator('#ev-ld').textContent())['@graph'];
+      expect(ld.map((e) => e.startDate)).toEqual(['2099-01-15', '2099-01-17T19:00:00+07:00', '2099-01-22', '2099-01-24T19:00:00+07:00', '2099-01-29', '2099-02-05']);
+    });
+
     test('event without photo (image = none) renders cleanly', async ({ page }) => {
       await mockEvents(page, HEADER.replace('show', 'show,image') + '2099-11-01,18:00,No photo,Без фото,t,т,,,,yes,none');
       await page.goto(p.path + '#events');

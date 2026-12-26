@@ -1147,6 +1147,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     });
   }
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt) e.textContent = txt; return e; }
+  // The same event on several dates (same title, text, price, time, link, photo and weekday) → one card listing all the dates left
+  function mergeRepeats(rows) {
+    var seen = {}, out = [];
+    rows.forEach(function (r) {
+      var k = JSON.stringify([r.title, r.text, r.price, r.time, r.link, r.image, new Date(r.date + 'T12:00:00').getDay()]);
+      if (seen[k]) { if (seen[k].dates.indexOf(r.date) < 0) seen[k].dates.push(r.date); }
+      else { seen[k] = r; r.dates = [r.date]; out.push(r); }
+    });
+    return out;
+  }
+  // "Thu, January 7" for one date; "Thu, January 7, 14, 21, February 4" for several (RU: "чт, 7, 14, 21 января, 4 февраля")
+  function whenText(dates) {
+    var at = function (s) { return new Date(s + 'T12:00:00'); };
+    if (dates.length < 2) return new Intl.DateTimeFormat(L, { weekday: 'short', day: 'numeric', month: 'long' }).format(at(dates[0]));
+    var months = [];
+    dates.forEach(function (s) {
+      var m = months[months.length - 1];
+      if (m && m.key === s.slice(0, 7)) m.days.push(s); else months.push({ key: s.slice(0, 7), days: [s] });
+    });
+    return new Intl.DateTimeFormat(L, { weekday: 'short' }).format(at(dates[0])) + ', ' + months.map(function (m) {
+      var days = m.days.map(function (s) { return +s.slice(8); });
+      var dm = new Intl.DateTimeFormat(L, { day: 'numeric', month: 'long' }).format(at(m.days[0]));
+      return dm.replace(/\d+/, days.join(', '));
+    }).join(', ');
+  }
   // Home shows the nearest few with a link to /events/; the events page shows the whole schedule
   var allLink = $('#evAll'), LIMIT = +row.getAttribute('data-limit') || 6;
   function renderEmpty() { row.innerHTML = ''; row.appendChild(el('p', 'ev-empty', I18N.evEmpty)); if (allLink) allLink.hidden = true; }
@@ -1155,7 +1180,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     if (!rows.length) return renderEmpty();
     pickImages(rows);
     rows.forEach(function (r, i) {
-      var d = new Date(r.date + 'T12:00:00');
       var card = el('article', 'evc');
       var ph = el('div', 'evc-ph');
       if (r.src) {
@@ -1166,7 +1190,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         ph.appendChild(img);
       } else card.classList.add('no-ph');
       var body = el('div', 'evc-in');
-      var when = new Intl.DateTimeFormat(L, { weekday: 'short', day: 'numeric', month: 'long' }).format(d);
+      var when = whenText(r.dates);
       body.appendChild(el('p', 'evc-when', [when.charAt(0).toUpperCase() + when.slice(1), r.time].filter(Boolean).join(', ')));
       body.appendChild(el('h3', '', r.title));
       body.appendChild(el('p', 'evc-text', r.text));  // always present: keeps rows aligned across cards
@@ -1187,12 +1211,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     if (allLink) allLink.hidden = false;
     if (row.hasAttribute('data-ld')) eventsLD(rows);
   }
-  // schema.org Event for each upcoming event (events page only; real rows from the sheet)
+  // schema.org Event for each date of each upcoming event (events page only; real rows from the sheet)
   function eventsLD(rows) {
     var place = { '@type': 'Place', name: 'Moychay Phuket', address: { '@type': 'PostalAddress',
       streetAddress: 'Boat Avenue, 2nd floor', addressLocality: 'Bang Tao, Choeng Thale', addressRegion: 'Phuket',
       postalCode: '83110', addressCountry: 'TH' } };
-    var list = rows.map(function (r) {
+    var all = [];
+    rows.forEach(function (r) { r.dates.forEach(function (d) { all.push(Object.assign({}, r, { date: d })); }); });
+    all.sort(function (a, b) { return (a.date + a.time).localeCompare(b.date + b.time); });
+    var list = all.map(function (r) {
       var t = (r.time.match(/(\d{1,2})[:.](\d{2})/) || []);
       var e = { '@type': 'Event', name: r.title, startDate: r.date + (t[0] ? 'T' + pad(+t[1]) + ':' + t[2] + ':00+07:00' : ''),
         eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
@@ -1224,8 +1251,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         return { date: e.date || '', time: e.time || '', title: title, text: t(e.text), price: t(e.price),
           link: e.details_url || '', image: e.image || '', hay: [e.title && e.title.en, e.title && e.title.ru, e.text && e.text.en].join(' ') };
       }).filter(function (r) { return /^\d{4}-\d{2}-\d{2}$/.test(r.date) && r.title && r.date >= today; })
-        .sort(function (a, b) { return (a.date + a.time).localeCompare(b.date + b.time); }).slice(0, LIMIT);
-      render(rows);
+        .sort(function (a, b) { return (a.date + a.time).localeCompare(b.date + b.time); });
+      render(mergeRepeats(rows).slice(0, LIMIT));
     }).catch(function () { clearTimeout(to); if (!finished) renderEmpty(); finished = true; });
   }
   loadEvents();   // start right away
