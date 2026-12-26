@@ -141,6 +141,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://teaphuket.com/privacy/"/>
   </url>
   <url>
+    <loc>https://teaphuket.com/blog/tea-in-bangkok-chinatown/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/tea-in-bangkok-chinatown/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://teaphuket.com/ru/blog/tea-in-bangkok-chinatown/"/>
+  </url>
+  <url>
+    <loc>https://teaphuket.com/ru/blog/tea-in-bangkok-chinatown/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://teaphuket.com/ru/blog/tea-in-bangkok-chinatown/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/tea-in-bangkok-chinatown/"/>
+  </url>
+  <url>
     <loc>https://teaphuket.com/blog/boat-avenue-friday-market/</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/boat-avenue-friday-market/"/>
@@ -742,13 +754,13 @@
   </url>
   <url>
     <loc>https://teaphuket.com/blog/thai-tea-guide/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/thai-tea-guide/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://teaphuket.com/ru/blog/thai-tea-guide/"/>
   </url>
   <url>
     <loc>https://teaphuket.com/ru/blog/thai-tea-guide/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://teaphuket.com/ru/blog/thai-tea-guide/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://teaphuket.com/blog/thai-tea-guide/"/>
   </url>

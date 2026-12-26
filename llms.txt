@@ -23,6 +23,7 @@
 
 ## Tea guides and articles
 
+- [Tea in Bangkok – What to Buy in Chinatown](https://teaphuket.com/blog/tea-in-bangkok-chinatown/): Which tea to buy in Bangkok Chinatown, how to check the leaf before you pay and what is easier to order online with delivery across Thailand.
 - [Boat Avenue Night Market – Friday Hours, Food, Tips](https://teaphuket.com/blog/boat-avenue-friday-market/): Boat Avenue night market in Bang Tao runs every Friday from 4 pm to about 10 pm. What to eat, when to come and what to do nearby.
 - [Buy Pu-erh Tea in Thailand – Choice and Delivery](https://teaphuket.com/blog/buy-pu-erh-in-thailand/): Where to buy pu-erh in Thailand: delivery nationwide, free from 3000฿, or taste it first in Phuket. How to choose sheng or shu and store it.
 - [Phuket in February 2027 – Weather, Sea and Events](https://teaphuket.com/blog/phuket-in-february/): Phuket weather in February: about 33°C, sea 28–29°C and the least rain of the year. Events in February 2027, beaches, islands and tips.
@@ -73,7 +74,7 @@
 - [Rainy Day in Bang Tao – Things to Do Near the Beach](https://teaphuket.com/blog/rainy-day-in-bang-tao/): Rain in Bang Tao: where to go near the beach. Boat Avenue, Porto de Phuket, spas, Muay Thai, cooking classes, a tea ceremony and Central Phuket.
 - [Tea as a Gift from Phuket – Choosing Tea and Teaware](https://teaphuket.com/blog/tea-as-a-gift-from-phuket/): Tea as a gift from Phuket: which tea to choose, teaware, how to pack it and where to find good loose-leaf tea on the island.
 - [Tea Ceremony in Phuket – Formats, Prices, Booking](https://teaphuket.com/blog/tea-ceremony-in-phuket/): Chinese tea ceremony in Phuket, Bangtao: walk-in tasting, gong fu cha for 600฿ and group ceremonies. How to choose and how to book.
-- [Thai Tea Guide – What to Try and Bring Home](https://teaphuket.com/blog/thai-tea-guide/): Thai tea beyond the orange iced drink: Mae Salong oolongs, GABA oolong, butterfly pea tea, bael tea and cha yen. What they are and what to bring home.
+- [Thai Tea – What It Is, Types and What to Buy](https://teaphuket.com/blog/thai-tea-guide/): What Thai tea is, why it is orange and which types to buy in Thailand: Mae Salong oolong, GABA, butterfly pea, bael tea and cha yen.
 - [Where to Buy Real Tea in Phuket](https://teaphuket.com/blog/where-to-buy-real-tea-in-phuket/): Where to buy good Chinese loose-leaf tea in Phuket: how to tell it from souvenir tea, where to taste before you buy, delivery across Thailand.
 - [How to Choose Tea for a Café or Restaurant](https://teaphuket.com/blog/how-to-choose-tea-for-a-cafe-or-restaurant/): Build a short tea list, pair tea with food, brew it the same way every time and store it well in Phuket's humidity. A practical guide for venues.
 - [Sheng vs Shou Pu-erh: The Difference Explained](https://teaphuket.com/blog/sheng-vs-shou-pu-erh/): Raw (sheng) and ripe (shou) pu-erh compared – production, dry leaf, liquor, taste and ageing. Plus which pu-erh to try first.
@@ -91,6 +92,7 @@
 - [Чай оптом и решения для бизнеса на Пхукете](https://teaphuket.com/ru/wholesale/): Поставщик чая для ресторанов, кафе, отелей и SPA на Пхукете: китайский чай, матча, чайное меню, обучение персонала, подарки и выездные церемонии.
 - [Антиквариат на Пхукете – коллекция чайной](https://teaphuket.com/ru/antiques/): Антиквариат из чайной Moychay Phuket на Бангтао: каллиграфические свитки, нефритовые браслеты, китайская и японская керамика. Купить в чайной или с доставкой.
 - [Политика конфиденциальности – Moychay Phuket](https://teaphuket.com/ru/privacy/): Как сайт teaphuket.com и чайная Moychay Phuket обрабатывают персональные данные: формы, чат Ча, аналитика, ваши права по PDPA Таиланда.
+- [Чай в Бангкоке – что купить в Чайна-тауне](https://teaphuket.com/ru/blog/tea-in-bangkok-chinatown/): Какой чай купить в Чайна-тауне Бангкока, как проверить лист до покупки и что проще заказать онлайн с доставкой по Таиланду.
 - [Рынок Boat Avenue на Бангтао – часы, еда, советы](https://teaphuket.com/ru/blog/boat-avenue-friday-market/): Ночной рынок на Boat Avenue работает по пятницам с 16:00 примерно до 22:00. Что попробовать, когда приехать и куда сходить рядом.
 - [Купить пуэр в Таиланде – выбор и доставка](https://teaphuket.com/ru/blog/buy-pu-erh-in-thailand/): Где купить пуэр в Таиланде: доставка по стране, бесплатно от 3000฿, или дегустация на Пхукете. Как выбрать шэн и шу и хранить пуэр.
 - [Пхукет в феврале 2027 – погода, море, праздники](https://teaphuket.com/ru/blog/phuket-in-february/): Погода на Пхукете в феврале: около 33°C, море 28–29°C и меньше всего дождей в году. Праздники февраля 2027, пляжи, острова, советы.
@@ -141,7 +143,7 @@
 - [Чем заняться на Бангтао в дождь – идеи рядом с пляжем](https://teaphuket.com/ru/blog/rainy-day-in-bang-tao/): Дождь на Бангтао: куда пойти рядом с пляжем. Boat Avenue, Porto de Phuket, спа, муай-тай, кулинарные классы, чайная церемония и Central Phuket.
 - [Чай в подарок с Пхукета – как выбрать чай и посуду](https://teaphuket.com/ru/blog/tea-as-a-gift-from-phuket/): Чай в подарок с Пхукета: какой чай выбрать, чайная посуда, как довезти и где выбрать хороший листовой чай на острове.
 - [Чайная церемония на Пхукете – форматы, цены, запись](https://teaphuket.com/ru/blog/tea-ceremony-in-phuket/): Китайская чайная церемония на Пхукете на Бангтао: дегустация без записи, гунфу ча за 600฿ и групповые церемонии. Как выбрать и записаться.
-- [Тайский чай – какой попробовать и привезти из Таиланда](https://teaphuket.com/ru/blog/thai-tea-guide/): Тайский чай без мифов: улуны из Мэсалонга, ГАБА-улун, анчан, матум и ча йен. Что это такое, чем отличается и что привезти домой с Пхукета.
+- [Тайский чай – что это, из чего делают и какой купить](https://teaphuket.com/ru/blog/thai-tea-guide/): Что такое тайский чай, почему он оранжевый и какой купить в Таиланде: улун, ГАБА, анчан, матум и ча йен. Сравнение и советы чайной на Пхукете.
 - [Где купить настоящий чай на Пхукете](https://teaphuket.com/ru/blog/where-to-buy-real-tea-in-phuket/): Где купить хороший китайский листовой чай на Пхукете: как отличить его от сувенирного, где попробовать перед покупкой, доставка по Таиланду.
 - [Как подобрать чай для кафе или ресторана](https://teaphuket.com/ru/blog/how-to-choose-tea-for-a-cafe-or-restaurant/): Короткая чайная карта, сочетания с блюдами, одинаковое заваривание и хранение во влажном климате Пхукета. Руководство для заведений.
 - [Шэн и шу пуэр – в чём разница](https://teaphuket.com/ru/blog/sheng-vs-shou-pu-erh/): Шэн (сырой) и шу (тёмный) пуэр: производство, сухой лист, настой, вкус и выдержка. И какой пуэр попробовать первым.

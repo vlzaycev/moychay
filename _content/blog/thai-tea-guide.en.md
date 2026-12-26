@@ -6,18 +6,29 @@ language: en
 author: Moychay Phuket
 reviewer:
 published_at: 2026-11-26
-updated_at:
+updated_at: 2026-12-26
 hero_image: tea/thai-tea-cakes
 image_alt: Thai Tea Forest Project tea cakes
 category: guide
 related_pages: [tea, contact, shop]
-seo_title: Thai Tea Guide – What to Try and Bring Home | Moychay Phuket
-seo_description: Thai tea beyond the orange iced drink: Mae Salong oolongs, GABA oolong, butterfly pea tea, bael tea and cha yen. What they are and what to bring home.
+seo_title: Thai Tea – What It Is, Types and What to Buy | Moychay Phuket
+seo_description: What Thai tea is, why it is orange and which types to buy in Thailand: Mae Salong oolong, GABA, butterfly pea, bael tea and cha yen.
 status: published
 verify: []
 photos: []
 ---
-"Thai tea" usually means the orange iced drink with condensed milk. But Thailand also has a real tea-growing region in the north and its own herbal drinks you won't find anywhere else in quite the same way. Here is what is worth trying and what to take home.
+Thai tea usually means cha yen: strong black tea with sugar, condensed milk and ice. Its orange colour comes from the colouring in the ready-made mix. The name also covers tea grown in northern Thailand, such as Mae Salong oolongs, and local herbal drinks like blue butterfly pea tea.
+
+Here is how they differ, what is worth trying and which tea to take home.
+
+## In short
+
+| Question | Answer |
+|---|---|
+| What is orange Thai tea made of? | Black tea, sugar, condensed milk, ice and a mix with colouring |
+| Which tea grows in Thailand? | Oolong, red and green tea in the north |
+| Which Thai tea has no caffeine? | Anchan (butterfly pea) and matum (bael) |
+| Which one makes a good gift? | A Mae Salong oolong or GABA oolong |
 
 ## Where tea grows in Thailand
 
@@ -53,7 +64,7 @@ Dried slices of bael fruit, brewed like a herbal tea and drunk hot or cold. Also
 
 ### Cha yen
 
-The famous orange Thai iced tea: strong black tea with sugar and condensed milk. The bright colour in many ready-made mixes comes from food colouring. Worth trying while you are here, but it is more of a dessert than a tea.
+The famous orange Thai iced tea: strong black tea with sugar and condensed milk. The bright colour in many ready-made mixes comes from food colouring. Worth trying while you are here, but it is more of a dessert than a tea. For the ingredients and a recipe, see [Thai iced tea, cha yen](/blog/thai-iced-tea-cha-yen/).
 
 ## What to bring home
 
@@ -71,8 +82,26 @@ Our [online store](https://phuket.moychay.asia/collections/thai-tea) carries Tha
 
 Not sure which to choose? Message us on WhatsApp, tell us what you like and we will help.
 
+## FAQ
+
+### What is Thai tea?
+
+Usually cha yen, iced black tea with milk and sugar. More broadly, any tea or herbal drink from Thailand.
+
+### Why is Thai tea orange?
+
+Because of the colouring added to many ready-made mixes. Without it, black tea with milk is light brown.
+
+### What are the types of Thai tea?
+
+The main ones are cha yen, northern oolongs, GABA oolong, butterfly pea tea and bael tea.
+
+### Where can I buy Thai tea in Phuket?
+
+Supermarkets sell cha yen mixes and butterfly pea flowers. Thai loose-leaf tea is available at the Moychay Phuket tea house on Boat Avenue and in our online store, with delivery across Thailand.
+
 ## Where to try them in Phuket
 
 Our tea house, Moychay Phuket on the 2nd floor of Boat Avenue in Bangtao, has more than 200 teas. Moychay works directly with suppliers and tea farmers, including in Thailand. Ask the tea master which Thai teas are on the shelves right now – you can taste any tea before you buy.
 
-A walk-in tasting is 300฿ plus tea by weight. Open daily 11:00-22:00. You can also order tea from our [online store](https://phuket.moychay.asia/) with delivery across Thailand.
+A walk-in tasting is 300฿ plus tea by weight. Open daily 11:00-22:00. You can also order tea from our [online store](https://phuket.moychay.asia/) with delivery across Thailand. The tea house also has a collection of [antiques](/antiques/).
