@@ -59,6 +59,7 @@ window.SITE = {
     message:     "{{cfg_ads_message}}"
   },
   YM_ID:         "{{cfg_ym}}",    // Yandex Metrika counter, e.g. "98765432"
+  CLARITY_ID:    "{{cfg_clarity}}", // Microsoft Clarity project, e.g. "abcdefghij"
   PIXEL_ID:      "{{cfg_pixel}}", // Meta (Facebook) Pixel, e.g. "123456789012345"
   EVENTS_API:    "{{cfg_events_api}}", // public events schedule (chat Worker, filtered from the Google Sheet)
   CHAT: { endpoint: "{{cfg_chat_endpoint}}", sitekey: "{{cfg_turnstile_sitekey}}", src: "{{cha_src}}", lang: "{{lang}}" }  // Cha assistant; empty endpoint = off
@@ -91,6 +92,14 @@ window.SITE = {
     })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=' + S.YM_ID, 'ym');
     ym(Number(S.YM_ID), 'init', { ssr: true, webvisor: true, clickmap: true, ecommerce: 'dataLayer', referrer: document.referrer,
       url: location.href, accurateTrackBounce: true, trackLinks: true });
+  }
+  // Microsoft Clarity (official snippet). The chat and the forms carry data-clarity-mask: their text never leaves the browser
+  if (S.CLARITY_ID && !bot) {
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, 'clarity', 'script', S.CLARITY_ID);
   }
   // Meta Pixel
   if (S.PIXEL_ID && !bot) {

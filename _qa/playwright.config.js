@@ -18,7 +18,7 @@ module.exports = defineConfig({
   use: { baseURL: BASE_URL, trace: 'off', screenshot: 'only-on-failure' },
   outputDir: 'results/artifacts',
   webServer: isLocal ? {
-    command: 'python3 -m http.server 8811 -d ..',
+    command: 'python3 serve.py 8811',
     url: 'http://localhost:8811/',
     reuseExistingServer: true, stdout: 'ignore', stderr: 'ignore',
   } : undefined,

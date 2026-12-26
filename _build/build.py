@@ -36,6 +36,7 @@ CONFIG = {
     "cfg_ads_directions": "",   # conversion label for "Get directions"
     "cfg_ads_message": "",      # conversion label for WhatsApp / Telegram
     "cfg_ym": "113664767",      # Yandex Metrika counter ID
+    "cfg_clarity": "zz215m3hmn",  # Microsoft Clarity project ID (heatmaps, session replay)
     "cfg_pixel": "2041380899914040",  # Meta Pixel ID (loaded in window.SITE below; skipped for automated browsers)
     "cfg_fb_verify": "2xbz3ulgnxnpw9oo6wmnhndoz5n8xl",  # Meta Business domain verification
     "cfg_events_api": "/api/events",  # events schedule: the chat Worker reads the Google Sheet (EVENTS_SHEET_ID / EVENTS_CSV_URL in its wrangler.toml)

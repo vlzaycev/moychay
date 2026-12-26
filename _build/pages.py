@@ -251,7 +251,7 @@ def form(L, kind, endpoint, sitekey=""):
       </div>
     </div>
 '''
-    return f'''<form class="form ym-hide-content" id="{kind}-form" data-form="{kind}" data-endpoint="{escape(endpoint)}" data-sitekey="{escape(sitekey)}" novalidate>
+    return f'''<form class="form ym-hide-content" data-clarity-mask="true" id="{kind}-form" data-form="{kind}" data-endpoint="{escape(endpoint)}" data-sitekey="{escape(sitekey)}" novalidate>
 {notice}    <fieldset{" disabled" if off else ""}>
 {chr(10).join(rows)}
       <div class="hp" aria-hidden="true"><label for="{kind}-website">{F["hp"]}</label><input id="{kind}-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>

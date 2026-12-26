@@ -112,9 +112,10 @@ window.SITE = {
     message:     ""
   },
   YM_ID:         "113664767",    // Yandex Metrika counter, e.g. "98765432"
+  CLARITY_ID:    "zz215m3hmn", // Microsoft Clarity project, e.g. "abcdefghij"
   PIXEL_ID:      "2041380899914040", // Meta (Facebook) Pixel, e.g. "123456789012345"
   EVENTS_API:    "/api/events", // public events schedule (chat Worker, filtered from the Google Sheet)
-  CHAT: { endpoint: "/api/chat", sitekey: "0x4AAAAAAFYnqNdF-cMkUD1N", src: "../../js/cha.js?v=e20b1cae26", lang: "ru" }  // Cha assistant; empty endpoint = off
+  CHAT: { endpoint: "/api/chat", sitekey: "0x4AAAAAAFYnqNdF-cMkUD1N", src: "../../js/cha.js?v=3f3bb5d86d", lang: "ru" }  // Cha assistant; empty endpoint = off
 };
 (function (S) {
   // Google tag (GA4 + Google Ads)
@@ -144,6 +145,14 @@ window.SITE = {
     })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=' + S.YM_ID, 'ym');
     ym(Number(S.YM_ID), 'init', { ssr: true, webvisor: true, clickmap: true, ecommerce: 'dataLayer', referrer: document.referrer,
       url: location.href, accurateTrackBounce: true, trackLinks: true });
+  }
+  // Microsoft Clarity (official snippet). The chat and the forms carry data-clarity-mask: their text never leaves the browser
+  if (S.CLARITY_ID && !bot) {
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, 'clarity', 'script', S.CLARITY_ID);
   }
   // Meta Pixel
   if (S.PIXEL_ID && !bot) {
@@ -935,7 +944,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p class="muted">Расскажите о бизнесе и о том, что вам нужно. Ответим на email и предложим следующие шаги.</p>
       <div class="muted more"><p>Удобнее позвонить или написать на почту? Для официальных запросов:</p><ul class="clinks"><li><a href="tel:+66817959110" data-track="phone_call" data-place="wholesale"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>+66 81 795 9110</a></li><li><!--email_off--><a href="mailto:info@phuket.moychay.asia" data-track="email_click" data-place="wholesale"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>info@phuket.moychay.asia</a><!--/email_off--></li></ul></div><p class="sbp"><svg class="pay-logo" viewBox="0 0 97 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M0 26.12l14.532 25.975v15.844L.017 93.863 0 26.12z" fill="#5B57A2"/><path d="M55.797 42.643l13.617-8.346 27.868-.026-41.485 25.414V42.643z" fill="#D90751"/><path d="M55.72 25.967l.077 34.39-14.566-8.95V0l14.49 25.967z" fill="#FAB718"/><path d="M97.282 34.271l-27.869.026-13.693-8.33L41.231 0l56.05 34.271z" fill="#ED6F26"/><path d="M55.797 94.007V77.322l-14.566-8.78.008 51.458 14.558-25.993z" fill="#63B22F"/><path d="M69.38 85.737L14.531 52.095 0 26.12l97.223 59.583-27.844.034z" fill="#1487C9"/><path d="M41.24 120l14.556-25.993 13.583-8.27 27.843-.034L41.24 120z" fill="#017F36"/><path d="M.017 93.863l41.333-25.32-13.896-8.526-12.922 7.922L.017 93.863z" fill="#984995"/></svg><span>Принимаем рубли по СБП</span></p>
     </div>
-  <form class="form ym-hide-content" id="wholesale-form" data-form="wholesale" data-endpoint="/api/contact" data-sitekey="0x4AAAAAAFYnqNdF-cMkUD1N" novalidate>
+  <form class="form ym-hide-content" data-clarity-mask="true" id="wholesale-form" data-form="wholesale" data-endpoint="/api/contact" data-sitekey="0x4AAAAAAFYnqNdF-cMkUD1N" novalidate>
     <fieldset>
       <div class="fld"><label for="wholesale-name">Имя <span aria-hidden="true">*</span></label><input class="ym-disable-keys" id="wholesale-name" name="name" type="text" required aria-describedby="wholesale-name-err" autocomplete="name" maxlength="100"><span class="fld-err" id="wholesale-name-err"></span></div>
       <div class="fld"><label for="wholesale-company">Название компании <span aria-hidden="true">*</span></label><input class="ym-disable-keys" id="wholesale-company" name="company" type="text" required aria-describedby="wholesale-company-err" autocomplete="organization" maxlength="150"><span class="fld-err" id="wholesale-company-err"></span></div>

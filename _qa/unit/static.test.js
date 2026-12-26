@@ -245,6 +245,20 @@ test('privacy policy: EN/RU pages, linked from every footer, covers the chat, PD
   }
 });
 
+test('Microsoft Clarity: on every page, skipped for bots; chat and forms are masked', () => {
+  for (const f of [...Object.values(PAGES), '404.html', 'privacy/index.html', 'ru/privacy/index.html']) {
+    const h = read(f);
+    assert.match(h, /CLARITY_ID:\s+"zz215m3hmn"/, f);
+    assert.match(h, /if \(S\.CLARITY_ID && !bot\)/, f);
+    assert.equal((h.match(/www\.clarity\.ms\/tag\//g) || []).length, 1, f);
+    for (const form of h.match(/<form class="form[^>]*>/g) || []) assert.match(form, /data-clarity-mask="true"/, f);
+  }
+  const cha = read('js/cha.js');
+  assert.match(cha, /cha-log ym-hide-content" data-clarity-mask="true"/);
+  assert.match(cha, /<form class="cha-form" data-clarity-mask="true">/);
+  assert.match(cha, /f\.setAttribute\('data-clarity-mask', 'true'\)/);
+});
+
 test('Yandex Metrica: official counter on every page, skipped for bots; Webvisor never records chat or form input', () => {
   for (const f of [...Object.values(PAGES), '404.html', 'privacy/index.html', 'ru/privacy/index.html']) {
     const h = read(f);
